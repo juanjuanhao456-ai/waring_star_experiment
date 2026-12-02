@@ -1,0 +1,67 @@
+{
+  "counts": {
+    "total": 24,
+    "valid": 24,
+    "at_lower_bound": 18,
+    "gap": 6,
+    "hybrid_improved": 0,
+    "delete_improved": 0,
+    "verified": 40
+  },
+  "arms": [
+    {
+      "index": 1,
+      "original": 4,
+      "lb": 3,
+      "hybrid": 4,
+      "hybrid_seconds": 0.20888490001379978,
+      "delete_vp": 4,
+      "delete_vp_seconds": 0.8150635000056354
+    },
+    {
+      "index": 5,
+      "original": 4,
+      "lb": 3,
+      "hybrid": 4,
+      "hybrid_seconds": 0.2879467000020668,
+      "delete_vp": 4,
+      "delete_vp_seconds": 0.41197030000330415
+    },
+    {
+      "index": 9,
+      "original": 4,
+      "lb": 3,
+      "hybrid": 4,
+      "hybrid_seconds": 0.2830367000133265,
+      "delete_vp": 4,
+      "delete_vp_seconds": 0.05876880000869278
+    },
+    {
+      "index": 13,
+      "original": 4,
+      "lb": 3,
+      "hybrid": 4,
+      "hybrid_seconds": 0.23845530000107829,
+      "delete_vp": 4,
+      "delete_vp_seconds": 0.7120598999899812
+    },
+    {
+      "index": 17,
+      "original": 4,
+      "lb": 3,
+      "hybrid": 4,
+      "hybrid_seconds": 0.21742539999831934,
+      "delete_vp": 4,
+      "delete_vp_seconds": 0.03419019999273587
+    },
+    {
+      "index": 21,
+      "original": 4,
+      "lb": 3,
+      "hybrid": 4,
+      "hybrid_seconds": 0.23201270001300145,
+      "delete_vp": 4,
+      "delete_vp_seconds": 0.04775579999841284
+    }
+  ]
+}

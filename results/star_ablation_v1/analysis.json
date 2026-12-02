@@ -1,0 +1,564 @@
+{
+  "counts": {
+    "cases": 12,
+    "no_change": 5,
+    "projection_extra": 1,
+    "random_extra": 1,
+    "random_first_extra": 1,
+    "all_projection": 5,
+    "all_random": 6,
+    "accepted_rechecked_60_digits": 63
+  },
+  "cases": [
+    {
+      "group": "archive",
+      "index": 0,
+      "R": 5,
+      "k": 4,
+      "no_change": true,
+      "projection_after": false,
+      "random_after": true,
+      "random_first_after": true,
+      "no_change_hits": [
+        {
+          "label": "projection",
+          "step": 0,
+          "absolute": 3.963447551279714e-16,
+          "relative": 5.933541795160144e-16
+        }
+      ],
+      "projection_hits": [],
+      "random_hits": [
+        {
+          "label": "random_0",
+          "step": 200,
+          "absolute": 3.064770933775986e-13,
+          "relative": 5.068833526645895e-13
+        },
+        {
+          "label": "random_0",
+          "step": 1000,
+          "absolute": 2.2804256608325097e-14,
+          "relative": 2.3471157110793715e-14
+        }
+      ]
+    },
+    {
+      "group": "archive",
+      "index": 3,
+      "R": 4,
+      "k": 3,
+      "no_change": true,
+      "projection_after": true,
+      "random_after": true,
+      "random_first_after": true,
+      "no_change_hits": [
+        {
+          "label": "projection",
+          "step": 0,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        }
+      ],
+      "projection_hits": [
+        {
+          "label": "projection",
+          "step": 50,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        },
+        {
+          "label": "projection",
+          "step": 200,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        },
+        {
+          "label": "projection",
+          "step": 1000,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        }
+      ],
+      "random_hits": [
+        {
+          "label": "random_0",
+          "step": 50,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        },
+        {
+          "label": "random_1",
+          "step": 50,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        },
+        {
+          "label": "random_2",
+          "step": 50,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        },
+        {
+          "label": "random_0",
+          "step": 200,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        },
+        {
+          "label": "random_1",
+          "step": 200,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        },
+        {
+          "label": "random_2",
+          "step": 200,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        },
+        {
+          "label": "random_0",
+          "step": 1000,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        },
+        {
+          "label": "random_1",
+          "step": 1000,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        },
+        {
+          "label": "random_2",
+          "step": 1000,
+          "absolute": 7.430840408013624e-16,
+          "relative": 1.229413451289705e-15
+        }
+      ]
+    },
+    {
+      "group": "restricted",
+      "index": 4,
+      "R": 5,
+      "k": 4,
+      "no_change": true,
+      "projection_after": true,
+      "random_after": true,
+      "random_first_after": true,
+      "no_change_hits": [
+        {
+          "label": "projection",
+          "step": 0,
+          "absolute": 1.3608425229541863e-15,
+          "relative": 6.033284576777243e-16
+        }
+      ],
+      "projection_hits": [
+        {
+          "label": "projection",
+          "step": 50,
+          "absolute": 1.3356258680329237e-14,
+          "relative": 6.105026107361767e-15
+        },
+        {
+          "label": "projection",
+          "step": 200,
+          "absolute": 2.8341188128556932e-15,
+          "relative": 1.2745500135597952e-15
+        },
+        {
+          "label": "projection",
+          "step": 1000,
+          "absolute": 1.487256036597605e-15,
+          "relative": 4.925056315539258e-16
+        }
+      ],
+      "random_hits": [
+        {
+          "label": "random_0",
+          "step": 50,
+          "absolute": 1.2344627985440345e-12,
+          "relative": 5.729799049501371e-13
+        },
+        {
+          "label": "random_1",
+          "step": 50,
+          "absolute": 6.4691694839975994e-15,
+          "relative": 2.410646410958515e-15
+        },
+        {
+          "label": "random_2",
+          "step": 50,
+          "absolute": 1.390711575702708e-15,
+          "relative": 8.223760687945151e-16
+        },
+        {
+          "label": "random_0",
+          "step": 200,
+          "absolute": 2.848900387752527e-14,
+          "relative": 9.383039362160116e-15
+        },
+        {
+          "label": "random_1",
+          "step": 200,
+          "absolute": 3.2736144271916094e-15,
+          "relative": 1.5671786553106802e-15
+        },
+        {
+          "label": "random_2",
+          "step": 200,
+          "absolute": 1.0644226346685733e-15,
+          "relative": 4.734208275385565e-16
+        },
+        {
+          "label": "random_0",
+          "step": 1000,
+          "absolute": 1.7188807175140304e-15,
+          "relative": 8.079567279841409e-16
+        },
+        {
+          "label": "random_1",
+          "step": 1000,
+          "absolute": 1.8651859848458713e-15,
+          "relative": 8.024919430508444e-16
+        },
+        {
+          "label": "random_2",
+          "step": 1000,
+          "absolute": 1.0593323019986214e-14,
+          "relative": 4.793739632944004e-15
+        }
+      ]
+    },
+    {
+      "group": "restricted",
+      "index": 8,
+      "R": 5,
+      "k": 4,
+      "no_change": false,
+      "projection_after": true,
+      "random_after": true,
+      "random_first_after": true,
+      "no_change_hits": [],
+      "projection_hits": [
+        {
+          "label": "projection",
+          "step": 1000,
+          "absolute": 9.608388394974545e-14,
+          "relative": 9.417840353279153e-14
+        }
+      ],
+      "random_hits": [
+        {
+          "label": "random_0",
+          "step": 50,
+          "absolute": 1.7019624901231788e-13,
+          "relative": 1.969803787632263e-13
+        },
+        {
+          "label": "random_2",
+          "step": 50,
+          "absolute": 2.4264328774875395e-14,
+          "relative": 2.5019851583187315e-14
+        },
+        {
+          "label": "random_0",
+          "step": 200,
+          "absolute": 4.251101462108469e-15,
+          "relative": 7.877308758287224e-15
+        },
+        {
+          "label": "random_1",
+          "step": 200,
+          "absolute": 4.4684874177900716e-13,
+          "relative": 4.753147977311705e-13
+        },
+        {
+          "label": "random_2",
+          "step": 200,
+          "absolute": 1.768960181855414e-16,
+          "relative": 1.0925363226995834e-16
+        },
+        {
+          "label": "random_0",
+          "step": 1000,
+          "absolute": 3.733502249738903e-16,
+          "relative": 5.90736916251749e-16
+        },
+        {
+          "label": "random_2",
+          "step": 1000,
+          "absolute": 9.978280250955382e-13,
+          "relative": 9.765508572412195e-13
+        }
+      ]
+    },
+    {
+      "group": "restricted",
+      "index": 15,
+      "R": 9,
+      "k": 8,
+      "no_change": true,
+      "projection_after": true,
+      "random_after": true,
+      "random_first_after": true,
+      "no_change_hits": [
+        {
+          "label": "projection",
+          "step": 0,
+          "absolute": 4.122421381331622e-14,
+          "relative": 1.0695800826573164e-14
+        }
+      ],
+      "projection_hits": [
+        {
+          "label": "projection",
+          "step": 50,
+          "absolute": 2.1892609659397047e-15,
+          "relative": 7.675989347646e-16
+        },
+        {
+          "label": "projection",
+          "step": 200,
+          "absolute": 4.699693910946781e-15,
+          "relative": 8.840678147191102e-16
+        },
+        {
+          "label": "projection",
+          "step": 1000,
+          "absolute": 3.4216831180233617e-15,
+          "relative": 7.434345564043362e-16
+        }
+      ],
+      "random_hits": [
+        {
+          "label": "random_0",
+          "step": 50,
+          "absolute": 3.675306709855646e-14,
+          "relative": 1.057196901852325e-14
+        },
+        {
+          "label": "random_1",
+          "step": 50,
+          "absolute": 5.38880068108185e-11,
+          "relative": 1.7129403179238178e-11
+        },
+        {
+          "label": "random_2",
+          "step": 50,
+          "absolute": 1.266725963286214e-12,
+          "relative": 4.2393747743721135e-13
+        },
+        {
+          "label": "random_0",
+          "step": 200,
+          "absolute": 4.281743030850712e-13,
+          "relative": 1.1812618870815463e-13
+        },
+        {
+          "label": "random_1",
+          "step": 200,
+          "absolute": 2.1179974994737172e-13,
+          "relative": 6.044780531405287e-14
+        },
+        {
+          "label": "random_2",
+          "step": 200,
+          "absolute": 2.5937038104610306e-13,
+          "relative": 9.467004489517862e-14
+        },
+        {
+          "label": "random_0",
+          "step": 1000,
+          "absolute": 5.151376977802225e-15,
+          "relative": 1.454772758359057e-15
+        },
+        {
+          "label": "random_1",
+          "step": 1000,
+          "absolute": 1.1274678760420768e-12,
+          "relative": 3.8781737084997696e-13
+        },
+        {
+          "label": "random_2",
+          "step": 1000,
+          "absolute": 8.652186702837898e-13,
+          "relative": 2.5591723945465117e-13
+        }
+      ]
+    },
+    {
+      "group": "restricted",
+      "index": 19,
+      "R": 9,
+      "k": 8,
+      "no_change": true,
+      "projection_after": true,
+      "random_after": true,
+      "random_first_after": true,
+      "no_change_hits": [
+        {
+          "label": "projection",
+          "step": 0,
+          "absolute": 7.653650260264702e-15,
+          "relative": 1.4110043871491768e-15
+        }
+      ],
+      "projection_hits": [
+        {
+          "label": "projection",
+          "step": 50,
+          "absolute": 4.81995950866727e-13,
+          "relative": 1.2314387534901906e-13
+        },
+        {
+          "label": "projection",
+          "step": 200,
+          "absolute": 4.672989135501724e-13,
+          "relative": 1.3355184634519506e-13
+        },
+        {
+          "label": "projection",
+          "step": 1000,
+          "absolute": 9.839240884801304e-12,
+          "relative": 1.7147590802628348e-12
+        }
+      ],
+      "random_hits": [
+        {
+          "label": "random_0",
+          "step": 50,
+          "absolute": 1.923624399885088e-11,
+          "relative": 6.920451976119293e-12
+        },
+        {
+          "label": "random_1",
+          "step": 50,
+          "absolute": 1.7908975269755612e-13,
+          "relative": 4.9492209872694005e-14
+        },
+        {
+          "label": "random_2",
+          "step": 50,
+          "absolute": 9.448937584399136e-13,
+          "relative": 2.4203547146138405e-13
+        },
+        {
+          "label": "random_0",
+          "step": 200,
+          "absolute": 7.598372416142191e-14,
+          "relative": 1.998080589382883e-14
+        },
+        {
+          "label": "random_1",
+          "step": 200,
+          "absolute": 6.810265593200953e-14,
+          "relative": 1.8473318100774735e-14
+        },
+        {
+          "label": "random_2",
+          "step": 200,
+          "absolute": 2.6385014044486217e-14,
+          "relative": 8.470656503616307e-15
+        },
+        {
+          "label": "random_0",
+          "step": 1000,
+          "absolute": 2.9959095068797827e-13,
+          "relative": 9.294757272938501e-14
+        },
+        {
+          "label": "random_1",
+          "step": 1000,
+          "absolute": 4.990189864551775e-13,
+          "relative": 1.9217243809137327e-13
+        },
+        {
+          "label": "random_2",
+          "step": 1000,
+          "absolute": 1.3869300608972536e-12,
+          "relative": 3.051972994268888e-13
+        }
+      ]
+    },
+    {
+      "group": "strong",
+      "index": 1,
+      "R": 4,
+      "k": 3,
+      "no_change": false,
+      "projection_after": false,
+      "random_after": false,
+      "random_first_after": false,
+      "no_change_hits": [],
+      "projection_hits": [],
+      "random_hits": []
+    },
+    {
+      "group": "strong",
+      "index": 5,
+      "R": 4,
+      "k": 3,
+      "no_change": false,
+      "projection_after": false,
+      "random_after": false,
+      "random_first_after": false,
+      "no_change_hits": [],
+      "projection_hits": [],
+      "random_hits": []
+    },
+    {
+      "group": "strong",
+      "index": 9,
+      "R": 4,
+      "k": 3,
+      "no_change": false,
+      "projection_after": false,
+      "random_after": false,
+      "random_first_after": false,
+      "no_change_hits": [],
+      "projection_hits": [],
+      "random_hits": []
+    },
+    {
+      "group": "strong",
+      "index": 13,
+      "R": 4,
+      "k": 3,
+      "no_change": false,
+      "projection_after": false,
+      "random_after": false,
+      "random_first_after": false,
+      "no_change_hits": [],
+      "projection_hits": [],
+      "random_hits": []
+    },
+    {
+      "group": "strong",
+      "index": 17,
+      "R": 4,
+      "k": 3,
+      "no_change": false,
+      "projection_after": false,
+      "random_after": false,
+      "random_first_after": false,
+      "no_change_hits": [],
+      "projection_hits": [],
+      "random_hits": []
+    },
+    {
+      "group": "strong",
+      "index": 21,
+      "R": 4,
+      "k": 3,
+      "no_change": false,
+      "projection_after": false,
+      "random_after": false,
+      "random_first_after": false,
+      "no_change_hits": [],
+      "projection_hits": [],
+      "random_hits": []
+    }
+  ]
+}

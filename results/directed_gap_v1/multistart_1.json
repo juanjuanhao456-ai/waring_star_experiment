@@ -1,0 +1,1280 @@
+{
+  "index": 1,
+  "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_affine_balanced_i0023",
+  "R": 13,
+  "r": 4,
+  "order": 4,
+  "seed": 20261017,
+  "scale_levels": [
+    0.03,
+    0.1,
+    0.3,
+    1.0
+  ],
+  "starts_per_scale": 6,
+  "trials": [
+    {
+      "index": 0,
+      "sigma": 0.03,
+      "star_distance_before": 0.6961228461484363,
+      "star_distance_after": 34.00641849424893,
+      "optimizer_nfev": 642,
+      "seconds": 0.3297508999985439,
+      "before": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.06191603333040501,
+        "rank_objective": 0.00011389349479769547,
+        "success": false,
+        "polynomial_relative": 0.0005574482352546103,
+        "moment_absolute": 0.0005477278382981846,
+        "nodes": [
+          [
+            2.4364385658014056,
+            -2.6619171736224345
+          ],
+          [
+            0.6425351037973884,
+            1.9312955289739426
+          ],
+          [
+            0.878813928181977,
+            -1.0056579913527406
+          ],
+          [
+            0.6425455587625272,
+            1.9312366714865261
+          ]
+        ],
+        "weights": [
+          -0.003901631080524393,
+          29.422023332199565,
+          -0.08448934223821453,
+          -29.37838323678011
+        ],
+        "nfev": 71
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.0040420830899271275,
+        "rank_objective": 9.422796637225671e-09,
+        "success": false,
+        "polynomial_relative": 0.0005940771740221103,
+        "moment_absolute": 0.0005681020614977313,
+        "nodes": [
+          [
+            -898.0778842893561,
+            178.7552951459122
+          ],
+          [
+            0.6358610128600438,
+            1.9687517628576456
+          ],
+          [
+            2.436539619433934,
+            -2.6610888523985787
+          ],
+          [
+            0.8783867256485879,
+            -1.0055643934999925
+          ]
+        ],
+        "weights": [
+          -6.623102557457186e-19,
+          0.04372291442508219,
+          -0.0039050674255141204,
+          -0.08452950858512856
+        ],
+        "nfev": 169
+      }
+    },
+    {
+      "index": 1,
+      "sigma": 0.03,
+      "star_distance_before": 0.5297395360841781,
+      "star_distance_after": 0.16638386701762847,
+      "optimizer_nfev": 196,
+      "seconds": 1.0744145000007848,
+      "before": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.06374017107996442,
+        "rank_objective": 7.443593344080755e-05,
+        "success": false,
+        "polynomial_relative": 0.0003887647641633956,
+        "moment_absolute": 0.0003541121561288616,
+        "nodes": [
+          [
+            -463.38582106690245,
+            870.2616526808599
+          ],
+          [
+            0.6354608504315418,
+            1.9693428623985494
+          ],
+          [
+            2.4424757865206175,
+            -2.6713091903510575
+          ],
+          [
+            0.8802369301126935,
+            -1.0059508220017352
+          ]
+        ],
+        "weights": [
+          -7.738559138156966e-18,
+          0.04369484461672064,
+          -0.003849442069110884,
+          -0.08456030009266033
+        ],
+        "nfev": 30
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.0006670871956632453,
+        "rank_objective": 3.727321381234948e-10,
+        "success": false,
+        "polynomial_relative": 0.0006038811116702794,
+        "moment_absolute": 0.000575240882771725,
+        "nodes": [
+          [
+            2.436308046689899,
+            -2.6610111146304285
+          ],
+          [
+            0.6358650973310587,
+            1.9687241942212643
+          ],
+          [
+            -38.13190535557643,
+            1.5189306011730372
+          ],
+          [
+            0.8784095869632067,
+            -1.0054912219555268
+          ]
+        ],
+        "weights": [
+          -0.0039060949861484187,
+          0.043725096613001356,
+          -3.860756033621723e-12,
+          -0.0845304178831623
+        ],
+        "nfev": 776
+      }
+    },
+    {
+      "index": 2,
+      "sigma": 0.03,
+      "star_distance_before": 0.6031360667516136,
+      "star_distance_after": 0.21619935613709487,
+      "optimizer_nfev": 198,
+      "seconds": 0.14038729999992938,
+      "before": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.20662628080995085,
+        "rank_objective": 6.157910253220645e-05,
+        "success": false,
+        "polynomial_relative": 0.0003887637388535014,
+        "moment_absolute": 0.00035411215455643656,
+        "nodes": [
+          [
+            -463.3857922659334,
+            870.2660773750888
+          ],
+          [
+            0.6354608514868417,
+            1.969342867878356
+          ],
+          [
+            2.442475658772909,
+            -2.6713090310251992
+          ],
+          [
+            0.8802369011793529,
+            -1.0059508051716486
+          ]
+        ],
+        "weights": [
+          -7.738323879423021e-18,
+          0.04369484416003811,
+          -0.0038494430981178464,
+          -0.08456029935291848
+        ],
+        "nfev": 33
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.0014947557962285646,
+        "rank_objective": 3.953534888189959e-10,
+        "success": false,
+        "polynomial_relative": 8.46258581508564e-05,
+        "moment_absolute": 0.00010391974337379047,
+        "nodes": [
+          [
+            0.8175035349713298,
+            -0.9942633442206952
+          ],
+          [
+            0.6357297928548731,
+            1.9690942082781944
+          ],
+          [
+            2.4308635719809923,
+            -2.653255290453976
+          ],
+          [
+            0.817488709528961,
+            -0.994261089317184
+          ]
+        ],
+        "weights": [
+          -352.52863291236685,
+          0.04369926464310344,
+          -0.0039668158524122825,
+          352.4441811391107
+        ],
+        "nfev": 48
+      }
+    },
+    {
+      "index": 3,
+      "sigma": 0.03,
+      "star_distance_before": 0.796681637683743,
+      "star_distance_after": 0.23301631724526212,
+      "optimizer_nfev": 501,
+      "seconds": 0.2796856000004482,
+      "before": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.11482459334503052,
+        "rank_objective": 8.896316983072626e-05,
+        "success": false,
+        "polynomial_relative": 0.00038876491873936106,
+        "moment_absolute": 0.0003541121580020352,
+        "nodes": [
+          [
+            2.442475806438021,
+            -2.6713092150730136
+          ],
+          [
+            -463.3839460869111,
+            870.2574716708455
+          ],
+          [
+            0.63546085026868,
+            1.9693428616077602
+          ],
+          [
+            0.8802369347619209,
+            -1.0059508248513982
+          ]
+        ],
+        "weights": [
+          -0.0038494419078358225,
+          -7.738750881038939e-18,
+          0.04369484468309277,
+          -0.08456030019034538
+        ],
+        "nfev": 34
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.0011369633409227897,
+        "rank_objective": 3.3153860249898004e-10,
+        "success": false,
+        "polynomial_relative": 0.0005940784063709791,
+        "moment_absolute": 0.0005681020646651078,
+        "nodes": [
+          [
+            -898.0787033321425,
+            178.69248661380368
+          ],
+          [
+            0.8783867232781227,
+            -1.0055643529441656
+          ],
+          [
+            2.4365394778673974,
+            -2.6610887659836293
+          ],
+          [
+            0.635861012402718,
+            1.9687517539601824
+          ]
+        ],
+        "weights": [
+          -6.622641402295502e-19,
+          -0.08452950881359807,
+          -0.0039050682517371657,
+          0.043722915168159855
+        ],
+        "nfev": 138
+      }
+    },
+    {
+      "index": 4,
+      "sigma": 0.03,
+      "star_distance_before": 0.800912467558842,
+      "star_distance_after": 0.3196184502394017,
+      "optimizer_nfev": 342,
+      "seconds": 0.20229119999930845,
+      "before": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.02392210667262419,
+        "rank_objective": 0.00011051869197824893,
+        "success": true,
+        "polynomial_relative": 1.0354541192928354e-15,
+        "moment_absolute": 1.4678015984078985e-15,
+        "nodes": [
+          [
+            2.4294078153583922,
+            -2.6508962750696847
+          ],
+          [
+            0.6356881601139861,
+            1.969099857501466
+          ],
+          [
+            0.9743919514832746,
+            -1.0329084575722722
+          ],
+          [
+            0.9194974493169903,
+            -1.0159078173557008
+          ]
+        ],
+        "weights": [
+          -0.003987231523499516,
+          0.0437001043352532,
+          0.06224184217711017,
+          -0.14667499225622263
+        ],
+        "nfev": 56
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.0008840482226603498,
+        "rank_objective": 3.9171483214582877e-10,
+        "success": false,
+        "polynomial_relative": 0.0002777398668151662,
+        "moment_absolute": 0.00025308559507177637,
+        "nodes": [
+          [
+            2.567426763797043,
+            -2.869982356875777
+          ],
+          [
+            0.6355705568703162,
+            1.9691907572295781
+          ],
+          [
+            0.8816439868236295,
+            -1.0063335778776945
+          ],
+          [
+            2.5676142989415145,
+            -2.8702836040715582
+          ]
+        ],
+        "weights": [
+          -2.034413861732407,
+          0.043698644826842555,
+          -0.08467880405196285,
+          2.030678047776843
+        ],
+        "nfev": 57
+      }
+    },
+    {
+      "index": 5,
+      "sigma": 0.03,
+      "star_distance_before": 0.7047786802296039,
+      "star_distance_after": 0.35810222753966636,
+      "optimizer_nfev": 642,
+      "seconds": 0.24675829999978305,
+      "before": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.060857900639692174,
+        "rank_objective": 9.265849522604183e-05,
+        "success": false,
+        "polynomial_relative": 8.46225290801277e-05,
+        "moment_absolute": 0.00010391974325099334,
+        "nodes": [
+          [
+            0.6357297919213908,
+            1.9690942105946547
+          ],
+          [
+            0.817486026467369,
+            -0.9942606096770672
+          ],
+          [
+            0.8175057358997189,
+            -0.9942636074228451
+          ],
+          [
+            2.4308635366195053,
+            -2.653255236297051
+          ]
+        ],
+        "weights": [
+          0.04369926449606993,
+          265.0990669795651,
+          -265.1835187609148,
+          -0.003966816384762952
+        ],
+        "nfev": 47
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.00100126133461728,
+        "rank_objective": 2.585906441134073e-10,
+        "success": false,
+        "polynomial_relative": 8.46237562202664e-05,
+        "moment_absolute": 0.00010391974777716113,
+        "nodes": [
+          [
+            0.8174684384024976,
+            -0.9942579502597712
+          ],
+          [
+            0.8175236003023507,
+            -0.9942663402356959
+          ],
+          [
+            2.43086356927804,
+            -2.6532552821090793
+          ],
+          [
+            0.6357297931974504,
+            1.9690942089591799
+          ]
+        ],
+        "weights": [
+          94.69298761681013,
+          -94.77743939455351,
+          -0.003966815978226259,
+          0.04369926458901974
+        ],
+        "nfev": 51
+      }
+    },
+    {
+      "index": 6,
+      "sigma": 0.1,
+      "star_distance_before": 1.9767344838063943,
+      "star_distance_after": 0.711939842073313,
+      "optimizer_nfev": 581,
+      "seconds": 0.17644509999990987,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.0004990145043908738,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.0013211334523417135,
+        "rank_objective": 3.8601015822383155e-10,
+        "success": true,
+        "polynomial_relative": 1.394227577522537e-15,
+        "moment_absolute": 1.779633528861375e-15,
+        "nodes": [
+          [
+            2.42940781535839,
+            -2.6508962750696816
+          ],
+          [
+            0.635688160113986,
+            1.9690998575014662
+          ],
+          [
+            0.9194974493168289,
+            -1.0159078173556573
+          ],
+          [
+            0.9743919514836522,
+            -1.0329084575724048
+          ]
+        ],
+        "weights": [
+          -0.003987231523499545,
+          0.04370010433525316,
+          -0.14667499225536362,
+          0.062241842176251165
+        ],
+        "nfev": 68
+      }
+    },
+    {
+      "index": 7,
+      "sigma": 0.1,
+      "star_distance_before": 1.6106493586100712,
+      "star_distance_after": 36.77421045093493,
+      "optimizer_nfev": 646,
+      "seconds": 0.1582032000005711,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.00046268259423646875,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.3977196469523474,
+        "rank_objective": 3.960199189861351e-06,
+        "success": false,
+        "polynomial_relative": 8.462133371513323e-05,
+        "moment_absolute": 0.00010391974521775187,
+        "nodes": [
+          [
+            0.8175166283792538,
+            -0.9942651743421677
+          ],
+          [
+            0.6357297944749916,
+            1.9690942056453506
+          ],
+          [
+            2.430863611856049,
+            -2.653255338425884
+          ],
+          [
+            0.8174756018902778,
+            -0.9942589342529885
+          ]
+        ],
+        "weights": [
+          -127.41765204099532,
+          0.043699264826250445,
+          -0.003966815576142062,
+          127.33320026123246
+        ],
+        "nfev": 53
+      }
+    },
+    {
+      "index": 8,
+      "sigma": 0.1,
+      "star_distance_before": 1.932992717930882,
+      "star_distance_after": 0.14042778439982803,
+      "optimizer_nfev": 648,
+      "seconds": 0.1503857000006974,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.0006445687258237029,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.0006860993381642644,
+        "rank_objective": 3.8252972046647534e-10,
+        "success": false,
+        "polynomial_relative": 0.0005574509461545752,
+        "moment_absolute": 0.0005477278413533905,
+        "nodes": [
+          [
+            2.4364388205497143,
+            -2.661917454279914
+          ],
+          [
+            0.6425527556941854,
+            1.9312059550434966
+          ],
+          [
+            0.8788140137365358,
+            -1.005658051501869
+          ],
+          [
+            0.642530550353823,
+            1.9313309299587358
+          ]
+        ],
+        "weights": [
+          -0.003901628791213828,
+          -13.823404917892763,
+          -0.08448934478002514,
+          13.867045027865688
+        ],
+        "nfev": 62
+      }
+    },
+    {
+      "index": 9,
+      "sigma": 0.1,
+      "star_distance_before": 1.7970853671181568,
+      "star_distance_after": 5.18635806694319,
+      "optimizer_nfev": 646,
+      "seconds": 0.31413029999930586,
+      "before": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.38966197940344255,
+        "rank_objective": 0.0006276119838044193,
+        "success": false,
+        "polynomial_relative": 8.462165473454138e-05,
+        "moment_absolute": 0.0001039197430489214,
+        "nodes": [
+          [
+            0.6357297955945663,
+            1.9690942062612526
+          ],
+          [
+            0.817486941200768,
+            -0.994261010847255
+          ],
+          [
+            2.430863680118936,
+            -2.653255432004876
+          ],
+          [
+            0.8175061379984867,
+            -0.9942639305610511
+          ]
+        ],
+        "weights": [
+          0.04369926472698143,
+          272.17657708681804,
+          -0.003966814754523651,
+          -272.2610288666841
+        ],
+        "nfev": 57
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.0007711897817365832,
+        "rank_objective": 4.946728926850287e-10,
+        "success": false,
+        "polynomial_relative": 0.00059407244118917,
+        "moment_absolute": 0.0005681020628786032,
+        "nodes": [
+          [
+            -898.0659984774965,
+            178.99320214099325
+          ],
+          [
+            0.6358610145618822,
+            1.9687517967410824
+          ],
+          [
+            2.4365401561214655,
+            -2.6610891784227393
+          ],
+          [
+            0.8783867332125962,
+            -1.0055645466915928
+          ]
+        ],
+        "weights": [
+          -6.625184736239962e-19,
+          0.043722911597061626,
+          -0.0039050643047002596,
+          -0.08452950778395864
+        ],
+        "nfev": 119
+      }
+    },
+    {
+      "index": 10,
+      "sigma": 0.1,
+      "star_distance_before": 1.9452742139264345,
+      "star_distance_after": 0.4698657096657191,
+      "optimizer_nfev": 646,
+      "seconds": 0.1422817999991821,
+      "before": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.2755683543153356,
+        "rank_objective": 0.0005211834315983326,
+        "success": false,
+        "polynomial_relative": 0.00038876480555977524,
+        "moment_absolute": 0.000354112165148474,
+        "nodes": [
+          [
+            2.442475791426694,
+            -2.6713091961496547
+          ],
+          [
+            -463.37551884349443,
+            870.242207278893
+          ],
+          [
+            0.8802369314651726,
+            -1.0059508230005332
+          ],
+          [
+            0.6354608503802598,
+            1.9693428622680604
+          ]
+        ],
+        "weights": [
+          -0.0038494420280412583,
+          -7.739424670555819e-18,
+          -0.084560300095225,
+          0.04369484462911446
+        ],
+        "nfev": 44
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.0011060244261428959,
+        "rank_objective": 2.5417894234180273e-10,
+        "success": false,
+        "polynomial_relative": 0.00038876481550033647,
+        "moment_absolute": 0.0003541121509786962,
+        "nodes": [
+          [
+            -463.39184215049204,
+            870.2726814875481
+          ],
+          [
+            0.8802369320623338,
+            -1.0059508232257803
+          ],
+          [
+            2.442475794822217,
+            -2.6713092007954145
+          ],
+          [
+            0.6354608503727369,
+            1.9693428621145856
+          ]
+        ],
+        "weights": [
+          -7.738071591576289e-18,
+          -0.08456030012804415,
+          -0.003849442001883634,
+          0.0436948446401024
+        ],
+        "nfev": 49
+      }
+    },
+    {
+      "index": 11,
+      "sigma": 0.1,
+      "star_distance_before": 2.4512792300188577,
+      "star_distance_after": 8.413518340962604,
+      "optimizer_nfev": 650,
+      "seconds": 0.136437000001024,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.0006319428648696592,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.0012808379360533591,
+        "rank_objective": 3.963407069216867e-10,
+        "success": false,
+        "polynomial_relative": 0.00038876488568420213,
+        "moment_absolute": 0.0003541121511057894,
+        "nodes": [
+          [
+            -463.39182825806085,
+            870.2723368041098
+          ],
+          [
+            2.4424758044896917,
+            -2.671309212795423
+          ],
+          [
+            0.6354608502991426,
+            1.9693428617426816
+          ],
+          [
+            0.8802369343502618,
+            -1.0059508246507651
+          ]
+        ],
+        "weights": [
+          -7.738089761240789e-18,
+          -0.0038494419235086054,
+          0.04369484467109433,
+          -0.084560300170551
+        ],
+        "nfev": 76
+      }
+    },
+    {
+      "index": 12,
+      "sigma": 0.3,
+      "star_distance_before": 12.079435092525896,
+      "star_distance_after": 18.788288684346206,
+      "optimizer_nfev": 661,
+      "seconds": 0.08074579999993148,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.00741860022932866,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 9.287647981866651e-06,
+        "success": false
+      }
+    },
+    {
+      "index": 13,
+      "sigma": 0.3,
+      "star_distance_before": 6.214478388560538,
+      "star_distance_after": 222.46501209174576,
+      "optimizer_nfev": 644,
+      "seconds": 0.109364199999618,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.007356191639966354,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.4148544779179928,
+        "rank_objective": 3.3846484859380477e-06,
+        "success": false,
+        "polynomial_relative": 0.00038876458897214633,
+        "moment_absolute": 0.0003541121514467294,
+        "nodes": [
+          [
+            -463.39089181424873,
+            870.2718989685427
+          ],
+          [
+            0.6354608506100022,
+            1.9693428633134435
+          ],
+          [
+            2.442475765592876,
+            -2.6713091643681794
+          ],
+          [
+            0.8802369253472826,
+            -1.0059508192250102
+          ]
+        ],
+        "weights": [
+          -7.738097554316516e-18,
+          0.04369484454007768,
+          -0.0038494422378629505,
+          -0.08456029997163948
+        ],
+        "nfev": 43
+      }
+    },
+    {
+      "index": 14,
+      "sigma": 0.3,
+      "star_distance_before": 6.980556145599757,
+      "star_distance_after": 115.5596426200616,
+      "optimizer_nfev": 644,
+      "seconds": 0.09451550000085263,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.010249834613461793,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.46126584052873587,
+        "rank_objective": 3.691883317191261e-06,
+        "success": false,
+        "polynomial_relative": 0.0006415526267971554,
+        "moment_absolute": 0.0006125244714827885,
+        "nodes": [
+          [
+            -107.10749108702593,
+            105.4583755591295
+          ],
+          [
+            0.6359060482249937,
+            1.9686293046166738
+          ],
+          [
+            2.43257614175957,
+            -2.657725394744002
+          ],
+          [
+            0.8780390657074668,
+            -1.004639661651526
+          ]
+        ],
+        "weights": [
+          2.2879420396347624e-14,
+          0.04373227020728258,
+          -0.003931719001557027,
+          -0.08452521904947873
+        ],
+        "nfev": 25
+      }
+    },
+    {
+      "index": 15,
+      "sigma": 0.3,
+      "star_distance_before": 9.733048903011728,
+      "star_distance_after": 62.81718304335413,
+      "optimizer_nfev": 649,
+      "seconds": 0.32666880000033416,
+      "before": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.6149088295452971,
+        "rank_objective": 0.00721659717727368,
+        "success": false,
+        "polynomial_relative": 0.0005940784372920662,
+        "moment_absolute": 0.000568102064229476,
+        "nodes": [
+          [
+            -898.0808198139858,
+            178.6911211990405
+          ],
+          [
+            2.4365394733928434,
+            -2.661088763041287
+          ],
+          [
+            0.6358610123814474,
+            1.9687517536979156
+          ],
+          [
+            0.8783867230135182,
+            -1.005564351584478
+          ]
+        ],
+        "weights": [
+          -6.622551144902611e-19,
+          -0.0039050682793608025,
+          0.04372291519038763,
+          -0.08452950883036836
+        ],
+        "nfev": 241
+      },
+      "after": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 6.757686463995873e-06,
+        "success": false
+      }
+    },
+    {
+      "index": 16,
+      "sigma": 0.3,
+      "star_distance_before": 6.865829276843806,
+      "star_distance_after": 48.77402461864436,
+      "optimizer_nfev": 660,
+      "seconds": 0.26543169999968086,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.004650046578736831,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.013304168093536262,
+        "rank_objective": 7.443931850716066e-08,
+        "success": false,
+        "polynomial_relative": 0.000594067011153219,
+        "moment_absolute": 0.0005681020882745449,
+        "nodes": [
+          [
+            -898.0456425821039,
+            179.26664187849303
+          ],
+          [
+            0.6358610165653115,
+            1.9687518358731242
+          ],
+          [
+            2.4365407777582,
+            -2.6610895568679225
+          ],
+          [
+            0.8783867425465934,
+            -1.0055647242404806
+          ]
+        ],
+        "weights": [
+          -6.627834349214911e-19,
+          0.043722908329708196,
+          -0.0039050606848591365,
+          -0.08452950684072087
+        ],
+        "nfev": 177
+      }
+    },
+    {
+      "index": 17,
+      "sigma": 0.3,
+      "star_distance_before": 6.012241880268639,
+      "star_distance_after": 3.532165163843297,
+      "optimizer_nfev": 641,
+      "seconds": 0.13487849999910395,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.0048875680590406805,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.0038841981021293472,
+        "rank_objective": 3.775181620481785e-09,
+        "success": false,
+        "polynomial_relative": 0.000594077518274015,
+        "moment_absolute": 0.0005681020620827275,
+        "nodes": [
+          [
+            -898.0789332228069,
+            178.73719258915366
+          ],
+          [
+            2.4365395770094778,
+            -2.6610888259246566
+          ],
+          [
+            0.6358610127089481,
+            1.9687517602490627
+          ],
+          [
+            0.8783867244420821,
+            -1.0055643811722257
+          ]
+        ],
+        "weights": [
+          -6.62293845616396e-19,
+          -0.0039050676771620212,
+          0.04372291464369421,
+          -0.0845295086744903
+        ],
+        "nfev": 47
+      }
+    },
+    {
+      "index": 18,
+      "sigma": 1.0,
+      "star_distance_before": 21.88944241348403,
+      "star_distance_after": 125.85639984870001,
+      "optimizer_nfev": 660,
+      "seconds": 0.07452379999995173,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.057662557340096524,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 7.271594275064204e-06,
+        "success": false
+      }
+    },
+    {
+      "index": 19,
+      "sigma": 1.0,
+      "star_distance_before": 31.694929917427228,
+      "star_distance_after": 23.743256021225303,
+      "optimizer_nfev": 641,
+      "seconds": 0.16310999999950582,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.04560700640265662,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.10402430802925988,
+        "rank_objective": 1.066704142228333e-05,
+        "success": false,
+        "polynomial_relative": 0.0005940777559713885,
+        "moment_absolute": 0.000568102062817231,
+        "nodes": [
+          [
+            -898.0785913800372,
+            178.72459755762873
+          ],
+          [
+            0.6358610126125572,
+            1.968751758479122
+          ],
+          [
+            2.4365395485016674,
+            -2.6610888083541626
+          ],
+          [
+            0.8783867238411741,
+            -1.0055643729782022
+          ]
+        ],
+        "weights": [
+          -6.622865331616306e-19,
+          0.04372291479169346,
+          -0.0039050678446567724,
+          -0.08452950872321766
+        ],
+        "nfev": 100
+      }
+    },
+    {
+      "index": 20,
+      "sigma": 1.0,
+      "star_distance_before": 16.190052000836367,
+      "star_distance_after": 260.88553726984173,
+      "optimizer_nfev": 647,
+      "seconds": 0.07248240000080841,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.040005911414002025,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 8.108894097343777e-06,
+        "success": false
+      }
+    },
+    {
+      "index": 21,
+      "sigma": 1.0,
+      "star_distance_before": 14.344019246303915,
+      "star_distance_after": 141.9393089736638,
+      "optimizer_nfev": 644,
+      "seconds": 0.13138009999966016,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.05871232566774792,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.08745949044523506,
+        "rank_objective": 9.30219909188199e-06,
+        "success": false,
+        "polynomial_relative": 0.0002777439847012205,
+        "moment_absolute": 0.00025308559683889705,
+        "nodes": [
+          [
+            2.5676421176192146,
+            -2.87032443338769
+          ],
+          [
+            0.6355705502886813,
+            1.9691907497775352
+          ],
+          [
+            2.56741347660082,
+            -2.869957162223423
+          ],
+          [
+            0.8816442512896351,
+            -1.006333750504584
+          ]
+        ],
+        "weights": [
+          1.6653291062250744,
+          0.043698645734190224,
+          -1.6690649058977056,
+          -0.0846788145918029
+        ],
+        "nfev": 66
+      }
+    },
+    {
+      "index": 22,
+      "sigma": 1.0,
+      "star_distance_before": 17.68428586096741,
+      "star_distance_after": 5.370027506990355,
+      "optimizer_nfev": 649,
+      "seconds": 0.12200409999968542,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.02648653919351242,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.01822403533544356,
+        "rank_objective": 7.536680886832106e-08,
+        "success": true,
+        "polynomial_relative": 8.612187567999429e-13,
+        "moment_absolute": 1.2607300750535786e-12,
+        "nodes": [
+          [
+            0.9743919516162619,
+            -1.0329084576116654
+          ],
+          [
+            0.9194974492103235,
+            -1.0159078173226523
+          ],
+          [
+            2.429407815358662,
+            -2.650896275069958
+          ],
+          [
+            0.6356881601139918,
+            1.9690998575014669
+          ]
+        ],
+        "weights": [
+          0.0622418417518238,
+          -0.1466749918313378,
+          -0.003987231523492902,
+          0.04370010433525502
+        ],
+        "nfev": 40
+      }
+    },
+    {
+      "index": 23,
+      "sigma": 1.0,
+      "star_distance_before": 26.55440070251216,
+      "star_distance_after": 113.05392455537684,
+      "optimizer_nfev": 654,
+      "seconds": 1.0760848999998416,
+      "before": {
+        "recovery_reason": "nonreal_nodes",
+        "recovery_error": null,
+        "rank_objective": 0.04676396231603154,
+        "success": false
+      },
+      "after": {
+        "recovery_reason": "reconstruction_or_structure_failed",
+        "recovery_error": 0.06246030238098085,
+        "rank_objective": 1.3321596001326728e-06,
+        "success": false,
+        "polynomial_relative": 0.0006424127866543029,
+        "moment_absolute": 0.0006120183378778269,
+        "nodes": [
+          [
+            4.768087289228287,
+            -4.990103045265101
+          ],
+          [
+            0.6359055239103831,
+            1.9686268686934858
+          ],
+          [
+            2.4269719388044217,
+            -2.6520644538021787
+          ],
+          [
+            0.8777146808091201,
+            -1.0042365322316347
+          ]
+        ],
+        "weights": [
+          -8.147089415755795e-07,
+          0.04373251456886893,
+          -0.0039584317941997425,
+          -0.0845016096196894
+        ],
+        "nfev": 1000
+      }
+    }
+  ]
+}

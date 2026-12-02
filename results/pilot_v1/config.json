@@ -1,0 +1,13 @@
+{
+  "seed": 20261013,
+  "starts": 6,
+  "max_iterations": 3000,
+  "numpy": "2.5.1",
+  "scipy": "1.18.0",
+  "method": "alternating SVD rank projection and observed Hankel projection",
+  "node_domain": "real",
+  "weights": "signed or complex; no PSD constraint",
+  "acceptance": "relative moment and polynomial errors <= 1e-8; completed-moment consistency <= 1e-6",
+  "controls": "planted completion is recovery-only oracle, never a blind start",
+  "baseline": "supplied representation; old solver comparison is separate"
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "index": 1,
+    "degree": 3,
+    "original_terms": 4,
+    "final_terms": 4,
+    "lower_bound": 3,
+    "reduced": false,
+    "final_validation": {
+      "success": true,
+      "moment_absolute": 6.277908723237625e-14,
+      "moment_relative": 1.4195646315615282e-14,
+      "polynomial_relative": 1.8940408671668882e-14,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 4,
+    "degree": 3,
+    "original_terms": 5,
+    "final_terms": 3,
+    "lower_bound": 3,
+    "reduced": true,
+    "final_validation": {
+      "success": true,
+      "moment_absolute": 5.966496600606432e-15,
+      "moment_relative": 2.044541467650336e-15,
+      "polynomial_relative": 2.6243277432048143e-15,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 5,
+    "degree": 3,
+    "original_terms": 4,
+    "final_terms": 4,
+    "lower_bound": 3,
+    "reduced": false,
+    "final_validation": {
+      "success": true,
+      "moment_absolute": 5.176302477707694e-11,
+      "moment_relative": 1.59051620697517e-11,
+      "polynomial_relative": 2.0956082153100512e-11,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 7,
+    "degree": 4,
+    "original_terms": 9,
+    "final_terms": 9,
+    "lower_bound": 4,
+    "reduced": false,
+    "final_validation": {
+      "success": true,
+      "moment_absolute": 1.3241565874765235e-10,
+      "moment_relative": 2.4078120420990713e-11,
+      "polynomial_relative": 5.636856321653164e-11,
+      "terms": 9,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 8,
+    "degree": 3,
+    "original_terms": 5,
+    "final_terms": 3,
+    "lower_bound": 3,
+    "reduced": true,
+    "final_validation": {
+      "success": true,
+      "moment_absolute": 1.5293652497959225e-13,
+      "moment_relative": 1.4147424333450878e-13,
+      "polynomial_relative": 2.3994116908054913e-13,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 9,
+    "degree": 3,
+    "original_terms": 4,
+    "final_terms": 4,
+    "lower_bound": 3,
+    "reduced": false,
+    "final_validation": {
+      "success": true,
+      "moment_absolute": 3.929001567866135e-12,
+      "moment_relative": 6.937339816894162e-13,
+      "polynomial_relative": 1.3308507463676716e-12,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 13,
+    "degree": 3,
+    "original_terms": 4,
+    "final_terms": 4,
+    "lower_bound": 3,
+    "reduced": false,
+    "final_validation": {
+      "success": true,
+      "moment_absolute": 3.7232407533583473e-10,
+      "moment_relative": 7.561326368392115e-11,
+      "polynomial_relative": 1.030954453836111e-10,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 15,
+    "degree": 4,
+    "original_terms": 9,
+    "final_terms": 7,
+    "lower_bound": 4,
+    "reduced": true,
+    "final_validation": {
+      "success": true,
+      "moment_absolute": 4.798809795838079e-14,
+      "moment_relative": 1.0170923388085738e-14,
+      "polynomial_relative": 1.48727882200431e-14,
+      "terms": 7,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 17,
+    "degree": 3,
+    "original_terms": 4,
+    "final_terms": 4,
+    "lower_bound": 3,
+    "reduced": false,
+    "final_validation": {
+      "success": true,
+      "moment_absolute": 1.6132930489645184e-11,
+      "moment_relative": 7.705969388580306e-12,
+      "polynomial_relative": 1.0026102906409815e-11,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 19,
+    "degree": 4,
+    "original_terms": 9,
+    "final_terms": 7,
+    "lower_bound": 4,
+    "reduced": true,
+    "final_validation": {
+      "success": true,
+      "moment_absolute": 5.733631338432523e-12,
+      "moment_relative": 1.005058391697152e-12,
+      "polynomial_relative": 2.2004426185434552e-12,
+      "terms": 7,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 21,
+    "degree": 3,
+    "original_terms": 4,
+    "final_terms": 4,
+    "lower_bound": 3,
+    "reduced": false,
+    "final_validation": {
+      "success": true,
+      "moment_absolute": 2.4502058735224458e-15,
+      "moment_relative": 5.828739045258335e-16,
+      "polynomial_relative": 1.0841193221784383e-15,
+      "terms": 4,
+      "reason": "verified"
+    }
+  }
+]

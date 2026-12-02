@@ -1,0 +1,67 @@
+[
+  {
+    "index": 0,
+    "case_id": "dv5000_v1_G1_d03_r03_closer_linear_forms_standard_affine_balanced_i0004",
+    "archived": 5,
+    "baseline": 5,
+    "lower_bound": 3,
+    "baseline_seconds": 27.51274249999551,
+    "arms": {
+      "hybrid": {
+        "terms": 3,
+        "seconds": 0.5179093000042485,
+        "error": 5.056751810936966e-16
+      },
+      "delete_vp": {
+        "terms": 4,
+        "seconds": 2.668385400000261,
+        "error": 1.0902317980510902e-11
+      }
+    },
+    "accepted_iterations": [
+      0,
+      0
+    ]
+  },
+  {
+    "index": 1,
+    "case_id": "dv5000_v1_G1_d03_r03_closer_linear_forms_broad_affine_balanced_i0014",
+    "archived": 5,
+    "baseline": 3,
+    "lower_bound": 3,
+    "baseline_seconds": 24.351342599999043,
+    "arms": {}
+  },
+  {
+    "index": 2,
+    "case_id": "dv5000_v1_G1_d03_r03_closer_linear_forms_broad_anisotropic_i0017",
+    "archived": 5,
+    "baseline": 3,
+    "lower_bound": 3,
+    "baseline_seconds": 33.18100470000354,
+    "arms": {}
+  },
+  {
+    "index": 3,
+    "case_id": "dv5000_v1_G1_d03_r03_closer_linear_forms_standard_affine_balanced_i0022",
+    "archived": 4,
+    "baseline": 4,
+    "lower_bound": 3,
+    "baseline_seconds": 32.20157419999305,
+    "arms": {
+      "hybrid": {
+        "terms": 3,
+        "seconds": 0.00681829999666661,
+        "error": 1.1887267766686446e-15
+      },
+      "delete_vp": {
+        "terms": 3,
+        "seconds": 0.7032420999894384,
+        "error": 2.3140074078611338e-15
+      }
+    },
+    "accepted_iterations": [
+      0
+    ]
+  }
+]

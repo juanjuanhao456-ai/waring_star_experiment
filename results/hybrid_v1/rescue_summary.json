@@ -1,0 +1,82 @@
+[
+  {
+    "case": "linear_two_to_one",
+    "available": 6,
+    "before_success": 6,
+    "after_success": 6,
+    "rescued": 0,
+    "target": 1
+  },
+  {
+    "case": "quadratic_four_to_three",
+    "available": 6,
+    "before_success": 3,
+    "after_success": 6,
+    "rescued": 3,
+    "target": 3
+  },
+  {
+    "case": "cubic_two",
+    "available": 6,
+    "before_success": 6,
+    "after_success": 6,
+    "rescued": 0,
+    "target": 2
+  },
+  {
+    "case": "cubic_three",
+    "available": 6,
+    "before_success": 6,
+    "after_success": 6,
+    "rescued": 0,
+    "target": 3
+  },
+  {
+    "case": "quartic_three",
+    "available": 6,
+    "before_success": 6,
+    "after_success": 6,
+    "rescued": 0,
+    "target": 3
+  },
+  {
+    "case": "quartic_four",
+    "available": 6,
+    "before_success": 0,
+    "after_success": 6,
+    "rescued": 6,
+    "target": 4
+  },
+  {
+    "case": "shared_b_three",
+    "available": 6,
+    "before_success": 3,
+    "after_success": 6,
+    "rescued": 3,
+    "target": 3
+  },
+  {
+    "case": "signed_three",
+    "available": 6,
+    "before_success": 6,
+    "after_success": 6,
+    "rescued": 0,
+    "target": 3
+  },
+  {
+    "case": "complex_weights_two",
+    "available": 6,
+    "before_success": 6,
+    "after_success": 6,
+    "rescued": 0,
+    "target": 2
+  },
+  {
+    "case": "close_nodes_three",
+    "available": 6,
+    "before_success": 0,
+    "after_success": 2,
+    "rescued": 2,
+    "target": 3
+  }
+]

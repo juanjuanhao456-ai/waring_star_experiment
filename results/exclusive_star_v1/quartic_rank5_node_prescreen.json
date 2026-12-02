@@ -1,0 +1,77 @@
+[
+  {
+    "index": 0,
+    "success": 16,
+    "best_error": 4.700660651986956e-16
+  },
+  {
+    "index": 1,
+    "success": 14,
+    "best_error": 8.979157043577276e-16
+  },
+  {
+    "index": 2,
+    "success": 14,
+    "best_error": 6.838856667347551e-16
+  },
+  {
+    "index": 3,
+    "success": 14,
+    "best_error": 3.756598145273037e-16
+  },
+  {
+    "index": 4,
+    "success": 13,
+    "best_error": 7.233281400669306e-16
+  },
+  {
+    "index": 5,
+    "success": 15,
+    "best_error": 9.673956984468115e-16
+  },
+  {
+    "index": 7,
+    "success": 8,
+    "best_error": 1.9716873113757987e-15
+  },
+  {
+    "index": 9,
+    "success": 10,
+    "best_error": 2.787613975934765e-16
+  },
+  {
+    "index": 10,
+    "success": 10,
+    "best_error": 3.8307024659343083e-16
+  },
+  {
+    "index": 11,
+    "success": 14,
+    "best_error": 1.6623255018533596e-15
+  },
+  {
+    "index": 12,
+    "success": 13,
+    "best_error": 5.625252511622952e-16
+  },
+  {
+    "index": 13,
+    "success": 2,
+    "best_error": 2.923706467242732e-13
+  },
+  {
+    "index": 15,
+    "success": 13,
+    "best_error": 5.459889653274104e-16
+  },
+  {
+    "index": 16,
+    "success": 18,
+    "best_error": 9.042883146557502e-16
+  },
+  {
+    "index": 17,
+    "success": 9,
+    "best_error": 2.8739070427968444e-16
+  }
+]

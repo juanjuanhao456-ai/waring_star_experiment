@@ -1,0 +1,218 @@
+{
+  "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_affine_balanced_i0023",
+  "archive_row": {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_affine_balanced_i0023",
+    "structure_class": "general_waring",
+    "degree": "5",
+    "true_m": "4",
+    "true_n": "4",
+    "true_nnz": "4",
+    "selected_m": "4",
+    "selected_n": "4",
+    "recovered_nnz": "13",
+    "success": "True",
+    "moment_residual": "3.3962536539076383e-15",
+    "polynomial_residual": "3.4452916624747688e-15",
+    "runtime_seconds": "116.21776654198766",
+    "successful_grid_count": "1",
+    "support_recovery_evaluable": "False",
+    "support_recovered": "",
+    "node_match_error": "2.9858036941287507",
+    "weight_match_error": "",
+    "message": "Selected successful grid (4, 4) from 11 candidates: Automatic initialization 5 selected: A nonempty sparse support was recovered and independently reconstructed within residual tolerance.",
+    "failure_reason": "",
+    "difficulty_class": "closer_linear_forms",
+    "replicate": "23",
+    "rank_lower_bound": "4",
+    "rank_gap": "9",
+    "certified_optimal": "False",
+    "scale_class": "",
+    "benchmark_layer": "G1",
+    "profile_id": "G1_closer_linear_forms_broad_affine_balanced",
+    "cost_class": "expensive",
+    "search_max_m": "4",
+    "search_max_n": "4",
+    "planted_term_count": "4",
+    "chart_compatible": "True",
+    "selected_grid_matches_matching_grid": "True",
+    "initial_n_starts": "8",
+    "retry_n_starts": "16",
+    "first_stage_success": "True",
+    "retry_executed": "False",
+    "final_success": "True",
+    "first_stage_runtime_seconds": "116.21776654198766",
+    "retry_runtime_seconds": ""
+  },
+  "degree": 5,
+  "lower_bound": 4,
+  "baseline_terms": 13,
+  "baseline_valid": {
+    "success": true,
+    "moment_absolute": 3.2645412608456934e-15,
+    "moment_relative": 1.4101707861950113e-15,
+    "polynomial_relative": 3.4477952129269574e-15,
+    "terms": 13,
+    "reason": "verified"
+  },
+  "nodes": [
+    [
+      2.435497095219925,
+      -1.004542513490831
+    ],
+    [
+      2.435497095219925,
+      3.165749113085839
+    ],
+    [
+      2.435497095219925,
+      -2.658965885654596
+    ],
+    [
+      -0.6700325854875178,
+      3.165749113085839
+    ],
+    [
+      -0.6700325854875178,
+      -2.658965885654596
+    ],
+    [
+      0.632149618267186,
+      1.9698970137356335
+    ],
+    [
+      0.632149618267186,
+      -1.004542513490831
+    ],
+    [
+      0.632149618267186,
+      3.165749113085839
+    ],
+    [
+      0.632149618267186,
+      -2.658965885654596
+    ],
+    [
+      0.8696052700605316,
+      1.9698970137356335
+    ],
+    [
+      0.8696052700605316,
+      -1.004542513490831
+    ],
+    [
+      0.8696052700605316,
+      3.165749113085839
+    ],
+    [
+      0.8696052700605316,
+      -2.658965885654596
+    ]
+  ],
+  "weights": [
+    3.4272433307133697e-06,
+    -1.3924196959324922e-06,
+    -0.003920556148309039,
+    -6.519080581519652e-06,
+    -3.053593496376787e-06,
+    0.04311260274066168,
+    0.003677191701339899,
+    3.7144045926870783e-07,
+    2.3092789788285077e-05,
+    0.0005796350151619874,
+    -0.08815770021109773,
+    -2.153096662601792e-06,
+    -2.5223648257660556e-05
+  ],
+  "target": [
+    {
+      "real": -0.044720277267358666,
+      "imag": 0.0
+    },
+    {
+      "real": -0.05612630369848424,
+      "imag": 0.0
+    },
+    {
+      "real": 0.18133775245689915,
+      "imag": 0.0
+    },
+    {
+      "real": -0.07078878864308492,
+      "imag": 0.0
+    },
+    {
+      "real": 0.15474802996757617,
+      "imag": 0.0
+    },
+    {
+      "real": 0.05644865471310554,
+      "imag": 0.0
+    },
+    {
+      "real": -0.10239028056680899,
+      "imag": 0.0
+    },
+    {
+      "real": 0.16209878455845597,
+      "imag": 0.0
+    },
+    {
+      "real": -0.03484575740783681,
+      "imag": 0.0
+    },
+    {
+      "real": 0.4931176677681172,
+      "imag": 0.0
+    },
+    {
+      "real": -0.18049513546627696,
+      "imag": 0.0
+    },
+    {
+      "real": 0.2300223384970123,
+      "imag": 0.0
+    },
+    {
+      "real": -0.16183812159130803,
+      "imag": 0.0
+    },
+    {
+      "real": 0.4671137768909007,
+      "imag": 0.0
+    },
+    {
+      "real": 0.37469862625603223,
+      "imag": 0.0
+    },
+    {
+      "real": -0.3746226323851869,
+      "imag": 0.0
+    },
+    {
+      "real": 0.43079846420224976,
+      "imag": 0.0
+    },
+    {
+      "real": -0.41447589768205084,
+      "imag": 0.0
+    },
+    {
+      "real": 0.6381056830132883,
+      "imag": 0.0
+    },
+    {
+      "real": -0.13533304024364606,
+      "imag": 0.0
+    },
+    {
+      "real": 1.9011591920750333,
+      "imag": 0.0
+    }
+  ],
+  "baseline_seconds": 238.34425969999938,
+  "selected_grid": [
+    4,
+    4
+  ],
+  "success": true
+}

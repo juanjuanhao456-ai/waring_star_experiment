@@ -1,0 +1,120 @@
+{
+  "case_id": "dv5000_v1_G1_d03_r03_closer_linear_forms_broad_affine_balanced_i0014",
+  "archive_row": {
+    "case_id": "dv5000_v1_G1_d03_r03_closer_linear_forms_broad_affine_balanced_i0014",
+    "structure_class": "general_waring",
+    "degree": "3",
+    "true_m": "3",
+    "true_n": "3",
+    "true_nnz": "3",
+    "selected_m": "3",
+    "selected_n": "3",
+    "recovered_nnz": "5",
+    "success": "True",
+    "moment_residual": "8.095445031630537e-15",
+    "polynomial_residual": "5.115647962416802e-15",
+    "runtime_seconds": "13.484075259417295",
+    "successful_grid_count": "1",
+    "support_recovery_evaluable": "False",
+    "support_recovered": "",
+    "node_match_error": "5.868954583337427",
+    "weight_match_error": "",
+    "message": "Selected successful grid (3, 3) from 6 candidates: Automatic initialization 3 selected: A nonempty sparse support was recovered and independently reconstructed within residual tolerance.",
+    "failure_reason": "",
+    "difficulty_class": "closer_linear_forms",
+    "replicate": "14",
+    "rank_lower_bound": "3",
+    "rank_gap": "2",
+    "certified_optimal": "False",
+    "scale_class": "",
+    "benchmark_layer": "G1",
+    "profile_id": "G1_closer_linear_forms_broad_affine_balanced",
+    "cost_class": "medium",
+    "search_max_m": "3",
+    "search_max_n": "3",
+    "planted_term_count": "3",
+    "chart_compatible": "True",
+    "selected_grid_matches_matching_grid": "True",
+    "initial_n_starts": "8",
+    "retry_n_starts": "16",
+    "first_stage_success": "True",
+    "retry_executed": "False",
+    "final_success": "True",
+    "first_stage_runtime_seconds": "13.484075259417295",
+    "retry_runtime_seconds": ""
+  },
+  "target": [
+    {
+      "real": -0.22552437716991397,
+      "imag": 0.0
+    },
+    {
+      "real": 0.42703462786166885,
+      "imag": 0.0
+    },
+    {
+      "real": 0.01652108232030998,
+      "imag": 0.0
+    },
+    {
+      "real": -0.8169039118747635,
+      "imag": 0.0
+    },
+    {
+      "real": 0.028568277317708418,
+      "imag": 0.0
+    },
+    {
+      "real": -0.43464249884709116,
+      "imag": 0.0
+    },
+    {
+      "real": 1.5756639822248144,
+      "imag": 0.0
+    },
+    {
+      "real": -0.14812866071172448,
+      "imag": 0.0
+    },
+    {
+      "real": 0.6798275035796659,
+      "imag": 0.0
+    },
+    {
+      "real": 1.0682904706834986,
+      "imag": 0.0
+    }
+  ],
+  "degree": 3,
+  "lower_bound": 3,
+  "nodes": [
+    [
+      -1.5403005076975054,
+      -2.9618078499975153
+    ],
+    [
+      -1.4695714748065818,
+      -2.987543736173153
+    ],
+    [
+      -1.984817161903073,
+      0.5880853180957932
+    ]
+  ],
+  "weights": [
+    -0.013461439946534466,
+    -0.028348014340766926,
+    -0.18371492288259592
+  ],
+  "baseline_terms": 3,
+  "baseline_validation": {
+    "success": true,
+    "moment_absolute": 1.0830389562464766e-13,
+    "moment_relative": 4.7500684923278786e-14,
+    "polynomial_relative": 8.405182715834213e-14,
+    "terms": 3,
+    "reason": "verified"
+  },
+  "baseline_seconds": 24.351342599999043,
+  "arms": {}
+}

@@ -1,0 +1,5968 @@
+{
+  "summary": [
+    {
+      "case": "linear_two_to_one",
+      "supplied_terms": 2,
+      "target": 1,
+      "completion_verified_starts": 6,
+      "coefficient_verified_starts": 6,
+      "starts": 6,
+      "known_entries_unchanged": true
+    },
+    {
+      "case": "quadratic_four_to_three",
+      "supplied_terms": 4,
+      "target": 3,
+      "completion_verified_starts": 3,
+      "coefficient_verified_starts": 3,
+      "starts": 6,
+      "known_entries_unchanged": true
+    },
+    {
+      "case": "cubic_two",
+      "supplied_terms": 2,
+      "target": 2,
+      "completion_verified_starts": 6,
+      "coefficient_verified_starts": 6,
+      "starts": 6,
+      "known_entries_unchanged": true
+    },
+    {
+      "case": "cubic_three",
+      "supplied_terms": 3,
+      "target": 3,
+      "completion_verified_starts": 0,
+      "coefficient_verified_starts": 6,
+      "starts": 6,
+      "known_entries_unchanged": true
+    },
+    {
+      "case": "quartic_three",
+      "supplied_terms": 3,
+      "target": 3,
+      "completion_verified_starts": 3,
+      "coefficient_verified_starts": 6,
+      "starts": 6,
+      "known_entries_unchanged": true
+    },
+    {
+      "case": "quartic_four",
+      "supplied_terms": 4,
+      "target": 4,
+      "completion_verified_starts": 0,
+      "coefficient_verified_starts": 0,
+      "starts": 6,
+      "known_entries_unchanged": true
+    },
+    {
+      "case": "shared_b_three",
+      "supplied_terms": 3,
+      "target": 3,
+      "completion_verified_starts": 3,
+      "coefficient_verified_starts": 3,
+      "starts": 6,
+      "known_entries_unchanged": true
+    },
+    {
+      "case": "signed_three",
+      "supplied_terms": 3,
+      "target": 3,
+      "completion_verified_starts": 6,
+      "coefficient_verified_starts": 6,
+      "starts": 6,
+      "known_entries_unchanged": true
+    },
+    {
+      "case": "complex_weights_two",
+      "supplied_terms": 2,
+      "target": 2,
+      "completion_verified_starts": 6,
+      "coefficient_verified_starts": 6,
+      "starts": 6,
+      "known_entries_unchanged": true
+    },
+    {
+      "case": "close_nodes_three",
+      "supplied_terms": 3,
+      "target": 3,
+      "completion_verified_starts": 0,
+      "coefficient_verified_starts": 0,
+      "starts": 6,
+      "known_entries_unchanged": true
+    }
+  ],
+  "recovery_details": [
+    {
+      "case": "linear_two_to_one",
+      "recoveries": [
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "interior_singular_values": [
+            1.0
+          ],
+          "rank_tolerance": 1e-10,
+          "interior_rank_tolerance": 1e-10,
+          "extended_rank": 1,
+          "interior_rank": 1,
+          "basis": [
+            [
+              0,
+              0
+            ]
+          ],
+          "basis_condition": 1.0,
+          "commutator_relative": 0.0,
+          "joint_diagonalization_error": 0.0,
+          "node_imag_max": 0.0,
+          "weight_rank": 1,
+          "weight_singular_values": [
+            1.0
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.0,
+          "moment_absolute_error": 0.0,
+          "polynomial_relative_error": 0.0,
+          "completion_relative_error": 0.0,
+          "nodes": [
+            [
+              {
+                "real": 0.0,
+                "imag": 0.0
+              },
+              {
+                "real": 0.0,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 1,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "interior_singular_values": [
+            1.0
+          ],
+          "rank_tolerance": 1e-10,
+          "interior_rank_tolerance": 1e-10,
+          "extended_rank": 1,
+          "interior_rank": 1,
+          "basis": [
+            [
+              0,
+              0
+            ]
+          ],
+          "basis_condition": 1.0,
+          "commutator_relative": 0.0,
+          "joint_diagonalization_error": 0.0,
+          "node_imag_max": 0.0,
+          "weight_rank": 1,
+          "weight_singular_values": [
+            1.0
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.0,
+          "moment_absolute_error": 0.0,
+          "polynomial_relative_error": 0.0,
+          "completion_relative_error": 0.0,
+          "nodes": [
+            [
+              {
+                "real": 0.0,
+                "imag": 0.0
+              },
+              {
+                "real": 0.0,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 1,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "interior_singular_values": [
+            1.0
+          ],
+          "rank_tolerance": 1e-10,
+          "interior_rank_tolerance": 1e-10,
+          "extended_rank": 1,
+          "interior_rank": 1,
+          "basis": [
+            [
+              0,
+              0
+            ]
+          ],
+          "basis_condition": 1.0,
+          "commutator_relative": 0.0,
+          "joint_diagonalization_error": 0.0,
+          "node_imag_max": 0.0,
+          "weight_rank": 1,
+          "weight_singular_values": [
+            1.0
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.0,
+          "moment_absolute_error": 0.0,
+          "polynomial_relative_error": 0.0,
+          "completion_relative_error": 0.0,
+          "nodes": [
+            [
+              {
+                "real": 0.0,
+                "imag": 0.0
+              },
+              {
+                "real": 0.0,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 1,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "interior_singular_values": [
+            1.0
+          ],
+          "rank_tolerance": 1e-10,
+          "interior_rank_tolerance": 1e-10,
+          "extended_rank": 1,
+          "interior_rank": 1,
+          "basis": [
+            [
+              0,
+              0
+            ]
+          ],
+          "basis_condition": 1.0,
+          "commutator_relative": 0.0,
+          "joint_diagonalization_error": 0.0,
+          "node_imag_max": 0.0,
+          "weight_rank": 1,
+          "weight_singular_values": [
+            1.0
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.0,
+          "moment_absolute_error": 0.0,
+          "polynomial_relative_error": 0.0,
+          "completion_relative_error": 0.0,
+          "nodes": [
+            [
+              {
+                "real": 0.0,
+                "imag": 0.0
+              },
+              {
+                "real": 0.0,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 1,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "interior_singular_values": [
+            1.0
+          ],
+          "rank_tolerance": 1e-10,
+          "interior_rank_tolerance": 1e-10,
+          "extended_rank": 1,
+          "interior_rank": 1,
+          "basis": [
+            [
+              0,
+              0
+            ]
+          ],
+          "basis_condition": 1.0,
+          "commutator_relative": 0.0,
+          "joint_diagonalization_error": 0.0,
+          "node_imag_max": 0.0,
+          "weight_rank": 1,
+          "weight_singular_values": [
+            1.0
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.0,
+          "moment_absolute_error": 0.0,
+          "polynomial_relative_error": 0.0,
+          "completion_relative_error": 0.0,
+          "nodes": [
+            [
+              {
+                "real": 0.0,
+                "imag": 0.0
+              },
+              {
+                "real": 0.0,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 1,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "interior_singular_values": [
+            1.0
+          ],
+          "rank_tolerance": 1e-10,
+          "interior_rank_tolerance": 1e-10,
+          "extended_rank": 1,
+          "interior_rank": 1,
+          "basis": [
+            [
+              0,
+              0
+            ]
+          ],
+          "basis_condition": 1.0,
+          "commutator_relative": 0.0,
+          "joint_diagonalization_error": 0.0,
+          "node_imag_max": 0.0,
+          "weight_rank": 1,
+          "weight_singular_values": [
+            1.0
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.0,
+          "moment_absolute_error": 0.0,
+          "polynomial_relative_error": 0.0,
+          "completion_relative_error": 0.0,
+          "nodes": [
+            [
+              {
+                "real": 0.0,
+                "imag": 0.0
+              },
+              {
+                "real": 0.0,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 1,
+          "decomposition_verified": true
+        }
+      ]
+    },
+    {
+      "case": "quadratic_four_to_three",
+      "recoveries": [
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            5.162779410442153,
+            1.845438653496806,
+            1.441828875058829,
+            3.821720248797685e-11,
+            2.4815523188646922e-11,
+            1.2381731751137677e-11
+          ],
+          "interior_singular_values": [
+            4.02474300349019,
+            1.7009588787749634,
+            0.967298117734846
+          ],
+          "rank_tolerance": 5.162779410442153e-10,
+          "interior_rank_tolerance": 4.0247430034901907e-10,
+          "extended_rank": 3,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 4.160809299324457,
+          "commutator_relative": 5.509572461999942e-11,
+          "joint_diagonalization_error": 6.108269975578036e-11,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0171895282154293,
+            1.2232746330309179,
+            1.0562388819060784
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 2.2793359328879066e-11,
+          "moment_absolute_error": 1.004509681402489e-10,
+          "polynomial_relative_error": 2.2004738352445765e-11,
+          "completion_relative_error": 2.959695138172957e-11,
+          "nodes": [
+            [
+              {
+                "real": -0.27493819890951404,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7854709905773655,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6089968810397963,
+                "imag": 0.0
+              },
+              {
+                "real": 0.5927219140239381,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6614735975560847,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6590593985873411,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.2001039113775254,
+              "imag": 0.0
+            },
+            {
+              "real": 1.369348643869092,
+              "imag": 0.0
+            },
+            {
+              "real": 1.2305474448019533,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            4.9482483567080715,
+            2.6600633294405744,
+            1.9270510183953589,
+            0.9672981177348458,
+            2.5744261693189153e-16,
+            1.2093657164897922e-16
+          ],
+          "interior_singular_values": [
+            4.02474300349019,
+            1.7009588787749634,
+            0.967298117734846
+          ],
+          "rank_tolerance": 4.948248356708072e-10,
+          "interior_rank_tolerance": 4.0247430034901907e-10,
+          "extended_rank": 4,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 4.160809299324457,
+          "commutator_relative": 0.38924483418489725,
+          "joint_diagonalization_error": 0.5535039024555992,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            1.84365025668113,
+            0.9786727295892782,
+            0.560519549165018
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.23475652663661223,
+          "moment_absolute_error": 1.0345785383206838,
+          "polynomial_relative_error": 0.26641744554046276,
+          "completion_relative_error": 0.43400700039262324,
+          "nodes": [
+            [
+              {
+                "real": 0.32085453827125743,
+                "imag": 0.0
+              },
+              {
+                "real": -0.3766748973440043,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.009731618833660798,
+                "imag": 0.0
+              },
+              {
+                "real": 0.8350006683838898,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.4076339279851702,
+                "imag": 0.0
+              },
+              {
+                "real": -0.05528580831672123,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 0.99614129318876,
+              "imag": 0.0
+            },
+            {
+              "real": 1.5980479006585049,
+              "imag": 0.0
+            },
+            {
+              "real": 1.380421629893658,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": false
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            5.207718852533537,
+            2.0489205988248473,
+            1.4970531896833141,
+            4.0188148419686404e-11,
+            2.464192427210304e-11,
+            1.2460708331408461e-11
+          ],
+          "interior_singular_values": [
+            4.02474300349019,
+            1.7009588787749634,
+            0.967298117734846
+          ],
+          "rank_tolerance": 5.207718852533537e-10,
+          "interior_rank_tolerance": 4.0247430034901907e-10,
+          "extended_rank": 3,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 4.160809299324457,
+          "commutator_relative": 5.373511604333321e-11,
+          "joint_diagonalization_error": 4.8619857633172894e-11,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.161132634121657,
+            1.386982439966321,
+            1.0072122527092178
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 2.184455407375409e-11,
+          "moment_absolute_error": 9.626955700735352e-11,
+          "polynomial_relative_error": 2.392861472402253e-11,
+          "completion_relative_error": 2.8320703443857427e-11,
+          "nodes": [
+            [
+              {
+                "real": 0.9207341571606092,
+                "imag": 0.0
+              },
+              {
+                "real": 0.7108240441843521,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.18375107128505683,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7828391149618348,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.4748911977115573,
+                "imag": 0.0
+              },
+              {
+                "real": 0.5834018669415715,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 0.8202780410588192,
+              "imag": 0.0
+            },
+            {
+              "real": 1.2014342492165628,
+              "imag": 0.0
+            },
+            {
+              "real": 1.7782877097707468,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            5.160093852512741,
+            2.1151097350911723,
+            1.6784613068221133,
+            7.030944550794596e-11,
+            6.040277778180005e-11,
+            9.28515814689426e-12
+          ],
+          "interior_singular_values": [
+            4.02474300349019,
+            1.7009588787749634,
+            0.967298117734846
+          ],
+          "rank_tolerance": 5.160093852512741e-10,
+          "interior_rank_tolerance": 4.0247430034901907e-10,
+          "extended_rank": 3,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 4.160809299324457,
+          "commutator_relative": 8.359023591601519e-11,
+          "joint_diagonalization_error": 8.444649240137189e-11,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.165566375067701,
+            1.508461047687702,
+            1.0219620869395745
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.179747103862516e-11,
+          "moment_absolute_error": 1.4013233872878635e-10,
+          "polynomial_relative_error": 3.7111436691396385e-11,
+          "completion_relative_error": 3.284206927656391e-11,
+          "nodes": [
+            [
+              {
+                "real": 0.5655662280079916,
+                "imag": 0.0
+              },
+              {
+                "real": 0.7601746794929137,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6312029952700963,
+                "imag": 0.0
+              },
+              {
+                "real": 0.2548691982711038,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.08667673270031906,
+                "imag": 0.0
+              },
+              {
+                "real": -1.1191870261210357,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.3265917265414955,
+              "imag": 0.0
+            },
+            {
+              "real": 1.775593288067363,
+              "imag": 0.0
+            },
+            {
+              "real": 0.6978149854600659,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            4.855487259860251,
+            1.9136725211614123,
+            1.8396185804674319,
+            0.9672981177348459,
+            1.7133884114768896e-16,
+            2.3468843901356228e-17
+          ],
+          "interior_singular_values": [
+            4.02474300349019,
+            1.7009588787749634,
+            0.967298117734846
+          ],
+          "rank_tolerance": 4.855487259860251e-10,
+          "interior_rank_tolerance": 4.0247430034901907e-10,
+          "extended_rank": 4,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 4.160809299324457,
+          "commutator_relative": 0.4345749193138243,
+          "joint_diagonalization_error": 0.6084533677590029,
+          "node_imag_max": 4.985143630082873e-17,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            1.7941416255293154,
+            0.9274936247015386,
+            0.2818929676821112
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.3570082145359318,
+          "moment_absolute_error": 1.5733451250741828,
+          "polynomial_relative_error": 0.39286216539893326,
+          "completion_relative_error": 0.44857090248066167,
+          "nodes": [
+            [
+              {
+                "real": -0.6486767605230561,
+                "imag": 0.0
+              },
+              {
+                "real": -0.3568208454971096,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.43517117644647874,
+                "imag": 0.0
+              },
+              {
+                "real": 0.24995843829550918,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.009417991189788526,
+                "imag": 0.0
+              },
+              {
+                "real": 0.2385839080290339,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.2415817617659153,
+              "imag": 0.0
+            },
+            {
+              "real": 1.44011492431959,
+              "imag": 0.0
+            },
+            {
+              "real": 1.3090876446666955,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            4.902714973161601,
+            1.8117866445456443,
+            1.6685654952432591,
+            0.9672981177348461,
+            3.1081585071283887e-16,
+            1.1688665187064028e-16
+          ],
+          "interior_singular_values": [
+            4.02474300349019,
+            1.7009588787749634,
+            0.967298117734846
+          ],
+          "rank_tolerance": 4.9027149731616e-10,
+          "interior_rank_tolerance": 4.0247430034901907e-10,
+          "extended_rank": 4,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 4.160809299324457,
+          "commutator_relative": 0.4470625648538565,
+          "joint_diagonalization_error": 0.5695251949240007,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            1.8159289039009687,
+            0.9793309825058394,
+            0.3593414004764981
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.34568736866839594,
+          "moment_absolute_error": 1.5234538426549347,
+          "polynomial_relative_error": 0.3738433770090916,
+          "completion_relative_error": 0.4472728705357651,
+          "nodes": [
+            [
+              {
+                "real": -0.6728456308118939,
+                "imag": 0.0
+              },
+              {
+                "real": -0.4711089501849872,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.4444699731904854,
+                "imag": 0.0
+              },
+              {
+                "real": 0.1674872361104865,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.07011065100161826,
+                "imag": 0.0
+              },
+              {
+                "real": 0.27316341646012254,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0089008055258175,
+              "imag": 0.0
+            },
+            {
+              "real": 1.0075872148551874,
+              "imag": 0.0
+            },
+            {
+              "real": 2.005100668889939,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": false
+        }
+      ]
+    },
+    {
+      "case": "cubic_two",
+      "recoveries": [
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.15837540817166,
+            1.510364591816118,
+            3.04828423245514e-11,
+            5.915765325499822e-13,
+            4.190305991847151e-13,
+            3.145512730089613e-17
+          ],
+          "interior_singular_values": [
+            2.9713404987968794,
+            1.3586595012031208,
+            9.150285042449699e-17
+          ],
+          "rank_tolerance": 4.158375408171661e-10,
+          "interior_rank_tolerance": 2.9713404987968796e-10,
+          "extended_rank": 2,
+          "interior_rank": 2,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 2.4625753186902033,
+          "commutator_relative": 1.6363683911176807e-16,
+          "joint_diagonalization_error": 4.1763088906212626e-16,
+          "node_imag_max": 0.0,
+          "weight_rank": 2,
+          "weight_singular_values": [
+            1.874569291080976,
+            1.3092711609655836
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.514101788602497e-16,
+          "moment_absolute_error": 1.1116099371267112e-15,
+          "polynomial_relative_error": 3.485751270470452e-16,
+          "completion_relative_error": 9.831796457125977e-12,
+          "nodes": [
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8000000000000002,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.20000000000000004,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.4,
+              "imag": 0.0
+            },
+            {
+              "real": 1.0000000000000009,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.158375408170393,
+            1.5103645918161115,
+            3.3660249626378317e-11,
+            6.531229064760565e-13,
+            4.628265472465768e-13,
+            1.4181585017575514e-16
+          ],
+          "interior_singular_values": [
+            2.9713404987968794,
+            1.3586595012031208,
+            9.150285042449699e-17
+          ],
+          "rank_tolerance": 4.158375408170393e-10,
+          "interior_rank_tolerance": 2.9713404987968796e-10,
+          "extended_rank": 2,
+          "interior_rank": 2,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 2.4625753186902033,
+          "commutator_relative": 1.6363683911176807e-16,
+          "joint_diagonalization_error": 4.1763088906212626e-16,
+          "node_imag_max": 0.0,
+          "weight_rank": 2,
+          "weight_singular_values": [
+            1.874569291080976,
+            1.3092711609655836
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.514101788602497e-16,
+          "moment_absolute_error": 1.1116099371267112e-15,
+          "polynomial_relative_error": 3.485751270470452e-16,
+          "completion_relative_error": 1.0856617860702515e-11,
+          "nodes": [
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8000000000000002,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.20000000000000004,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.4,
+              "imag": 0.0
+            },
+            {
+              "real": 1.0000000000000009,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.158375408172303,
+            1.5103645918161217,
+            2.8871192469867384e-11,
+            5.603698154191762e-13,
+            3.9698724726198606e-13,
+            1.371461211852851e-16
+          ],
+          "interior_singular_values": [
+            2.9713404987968794,
+            1.3586595012031208,
+            9.150285042449699e-17
+          ],
+          "rank_tolerance": 4.158375408172303e-10,
+          "interior_rank_tolerance": 2.9713404987968796e-10,
+          "extended_rank": 2,
+          "interior_rank": 2,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 2.4625753186902033,
+          "commutator_relative": 1.6363683911176807e-16,
+          "joint_diagonalization_error": 4.1763088906212626e-16,
+          "node_imag_max": 0.0,
+          "weight_rank": 2,
+          "weight_singular_values": [
+            1.874569291080976,
+            1.3092711609655836
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.514101788602497e-16,
+          "moment_absolute_error": 1.1116099371267112e-15,
+          "polynomial_relative_error": 3.485751270470452e-16,
+          "completion_relative_error": 9.312030904071687e-12,
+          "nodes": [
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8000000000000002,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.20000000000000004,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.4,
+              "imag": 0.0
+            },
+            {
+              "real": 1.0000000000000009,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.158375408167929,
+            1.510364591816099,
+            3.9838250161959456e-11,
+            7.731301856502131e-13,
+            5.475602564404384e-13,
+            1.9166277688961317e-16
+          ],
+          "interior_singular_values": [
+            2.9713404987968794,
+            1.3586595012031208,
+            9.150285042449699e-17
+          ],
+          "rank_tolerance": 4.158375408167929e-10,
+          "interior_rank_tolerance": 2.9713404987968796e-10,
+          "extended_rank": 2,
+          "interior_rank": 2,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 2.4625753186902033,
+          "commutator_relative": 1.6363683911176807e-16,
+          "joint_diagonalization_error": 4.1763088906212626e-16,
+          "node_imag_max": 0.0,
+          "weight_rank": 2,
+          "weight_singular_values": [
+            1.874569291080976,
+            1.3092711609655836
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.514101788602497e-16,
+          "moment_absolute_error": 1.1116099371267112e-15,
+          "polynomial_relative_error": 3.485751270470452e-16,
+          "completion_relative_error": 1.284923432738974e-11,
+          "nodes": [
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8000000000000002,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.20000000000000004,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.4,
+              "imag": 0.0
+            },
+            {
+              "real": 1.0000000000000009,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.1583754081700235,
+            1.510364591816109,
+            3.458872052670559e-11,
+            6.712161954116266e-13,
+            4.755518974346562e-13,
+            1.3992045743788453e-16
+          ],
+          "interior_singular_values": [
+            2.9713404987968794,
+            1.3586595012031208,
+            9.150285042449699e-17
+          ],
+          "rank_tolerance": 4.1583754081700235e-10,
+          "interior_rank_tolerance": 2.9713404987968796e-10,
+          "extended_rank": 2,
+          "interior_rank": 2,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 2.4625753186902033,
+          "commutator_relative": 1.6363683911176807e-16,
+          "joint_diagonalization_error": 4.1763088906212626e-16,
+          "node_imag_max": 0.0,
+          "weight_rank": 2,
+          "weight_singular_values": [
+            1.874569291080976,
+            1.3092711609655836
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.514101788602497e-16,
+          "moment_absolute_error": 1.1116099371267112e-15,
+          "polynomial_relative_error": 3.485751270470452e-16,
+          "completion_relative_error": 1.1156052363087386e-11,
+          "nodes": [
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8000000000000002,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.20000000000000004,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.4,
+              "imag": 0.0
+            },
+            {
+              "real": 1.0000000000000009,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.158375408169684,
+            1.5103645918161086,
+            3.543663538477517e-11,
+            6.87831843059175e-13,
+            4.870457943366709e-13,
+            1.586499402075641e-16
+          ],
+          "interior_singular_values": [
+            2.9713404987968794,
+            1.3586595012031208,
+            9.150285042449699e-17
+          ],
+          "rank_tolerance": 4.1583754081696843e-10,
+          "interior_rank_tolerance": 2.9713404987968796e-10,
+          "extended_rank": 2,
+          "interior_rank": 2,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 2.4625753186902033,
+          "commutator_relative": 1.6363683911176807e-16,
+          "joint_diagonalization_error": 4.1763088906212626e-16,
+          "node_imag_max": 0.0,
+          "weight_rank": 2,
+          "weight_singular_values": [
+            1.874569291080976,
+            1.3092711609655836
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.514101788602497e-16,
+          "moment_absolute_error": 1.1116099371267112e-15,
+          "polynomial_relative_error": 3.485751270470452e-16,
+          "completion_relative_error": 1.1429576734922978e-11,
+          "nodes": [
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8000000000000002,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.20000000000000004,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.4,
+              "imag": 0.0
+            },
+            {
+              "real": 1.0000000000000009,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": true
+        }
+      ]
+    },
+    {
+      "case": "cubic_three",
+      "recoveries": [
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            6.694208213859326,
+            4.308995867090017,
+            1.9157183866662633,
+            0.5890433053875817,
+            0.08430995858441952,
+            0.013742583326146416
+          ],
+          "interior_singular_values": [
+            3.4216919924174785,
+            1.7914716069224164,
+            0.4938364006601064
+          ],
+          "rank_tolerance": 6.694208213859326e-10,
+          "interior_rank_tolerance": 3.4216919924174785e-10,
+          "extended_rank": 6,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 6.928796637598474,
+          "commutator_relative": 1.0405720124701806e-16,
+          "joint_diagonalization_error": 2.2346146398970534e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0067245250394645,
+            1.4911553698234576,
+            0.947161202568917
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.2553028656480599e-15,
+          "moment_absolute_error": 4.878121377038454e-15,
+          "polynomial_relative_error": 1.5113811965892959e-15,
+          "completion_relative_error": 0.9168270695381225,
+          "nodes": [
+            [
+              {
+                "real": -0.7000000000000002,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6999999999999998,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4000000000000026,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9000000000000007,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            6.746123061800062,
+            4.308057414835727,
+            1.9157108602687938,
+            0.5889700002617189,
+            0.08430246574273942,
+            0.01364463032003888
+          ],
+          "interior_singular_values": [
+            3.4216919924174785,
+            1.7914716069224164,
+            0.4938364006601064
+          ],
+          "rank_tolerance": 6.746123061800062e-10,
+          "interior_rank_tolerance": 3.4216919924174785e-10,
+          "extended_rank": 6,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 6.928796637598474,
+          "commutator_relative": 1.0405720124701806e-16,
+          "joint_diagonalization_error": 2.2346146398970534e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0067245250394645,
+            1.4911553698234576,
+            0.947161202568917
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.2553028656480599e-15,
+          "moment_absolute_error": 4.878121377038454e-15,
+          "polynomial_relative_error": 1.5113811965892959e-15,
+          "completion_relative_error": 0.9183368262090477,
+          "nodes": [
+            [
+              {
+                "real": -0.7000000000000002,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6999999999999998,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4000000000000026,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9000000000000007,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            6.686561506927933,
+            4.309134875576144,
+            1.9157195041211728,
+            0.5890541865620403,
+            0.08431106848098237,
+            0.01375713109435909
+          ],
+          "interior_singular_values": [
+            3.4216919924174785,
+            1.7914716069224164,
+            0.4938364006601064
+          ],
+          "rank_tolerance": 6.686561506927933e-10,
+          "interior_rank_tolerance": 3.4216919924174785e-10,
+          "extended_rank": 6,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 6.928796637598474,
+          "commutator_relative": 1.0405720124701806e-16,
+          "joint_diagonalization_error": 2.2346146398970534e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0067245250394645,
+            1.4911553698234576,
+            0.947161202568917
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.2553028656480599e-15,
+          "moment_absolute_error": 4.878121377038454e-15,
+          "polynomial_relative_error": 1.5113811965892959e-15,
+          "completion_relative_error": 0.9166021868880141,
+          "nodes": [
+            [
+              {
+                "real": -0.7000000000000002,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6999999999999998,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4000000000000026,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9000000000000007,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            6.75846786517559,
+            4.307835606153419,
+            1.915709086017122,
+            0.5889527136995507,
+            0.08430069488182305,
+            0.01362154492055778
+          ],
+          "interior_singular_values": [
+            3.4216919924174785,
+            1.7914716069224164,
+            0.4938364006601064
+          ],
+          "rank_tolerance": 6.75846786517559e-10,
+          "interior_rank_tolerance": 3.4216919924174785e-10,
+          "extended_rank": 6,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 6.928796637598474,
+          "commutator_relative": 1.0405720124701806e-16,
+          "joint_diagonalization_error": 2.2346146398970534e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0067245250394645,
+            1.4911553698234576,
+            0.947161202568917
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.2553028656480599e-15,
+          "moment_absolute_error": 4.878121377038454e-15,
+          "polynomial_relative_error": 1.5113811965892959e-15,
+          "completion_relative_error": 0.9186915118004239,
+          "nodes": [
+            [
+              {
+                "real": -0.7000000000000002,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6999999999999998,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4000000000000026,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9000000000000007,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            6.704446408666271,
+            4.308810063861805,
+            1.915716894076451,
+            0.589028770441477,
+            0.08430847506019715,
+            0.013723153793303229
+          ],
+          "interior_singular_values": [
+            3.4216919924174785,
+            1.7914716069224164,
+            0.4938364006601064
+          ],
+          "rank_tolerance": 6.704446408666272e-10,
+          "interior_rank_tolerance": 3.4216919924174785e-10,
+          "extended_rank": 6,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 6.928796637598474,
+          "commutator_relative": 1.0405720124701806e-16,
+          "joint_diagonalization_error": 2.2346146398970534e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0067245250394645,
+            1.4911553698234576,
+            0.947161202568917
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.2553028656480599e-15,
+          "moment_absolute_error": 4.878121377038454e-15,
+          "polynomial_relative_error": 1.5113811965892959e-15,
+          "completion_relative_error": 0.9171271519573692,
+          "nodes": [
+            [
+              {
+                "real": -0.7000000000000002,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6999999999999998,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4000000000000026,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9000000000000007,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            6.691931156147391,
+            4.309037240504407,
+            1.9157187191809761,
+            0.5890465433480379,
+            0.08431028892317072,
+            0.013746912157712817
+          ],
+          "interior_singular_values": [
+            3.4216919924174785,
+            1.7914716069224164,
+            0.4938364006601064
+          ],
+          "rank_tolerance": 6.691931156147392e-10,
+          "interior_rank_tolerance": 3.4216919924174785e-10,
+          "extended_rank": 6,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 6.928796637598474,
+          "commutator_relative": 1.0405720124701806e-16,
+          "joint_diagonalization_error": 2.2346146398970534e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0067245250394645,
+            1.4911553698234576,
+            0.947161202568917
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.2553028656480599e-15,
+          "moment_absolute_error": 4.878121377038454e-15,
+          "polynomial_relative_error": 1.5113811965892959e-15,
+          "completion_relative_error": 0.9167601711527801,
+          "nodes": [
+            [
+              {
+                "real": -0.7000000000000002,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6999999999999998,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4000000000000026,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9000000000000007,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        }
+      ]
+    },
+    {
+      "case": "quartic_three",
+      "recoveries": [
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.057676392505024,
+            4.825647629206278,
+            2.2373855600776498,
+            0.7482416600922971,
+            0.0783058845478195,
+            0.0610584060448549,
+            0.03956489511236979,
+            0.025064433190000512,
+            0.021026726265041238,
+            0.0019250568785850253
+          ],
+          "interior_singular_values": [
+            4.641994867121009,
+            1.915835718140804,
+            0.7230794147381876,
+            2.2232102258182997e-16,
+            4.7823022526668236e-17,
+            3.933120083767576e-17
+          ],
+          "rank_tolerance": 5.057676392505024e-10,
+          "interior_rank_tolerance": 4.6419948671210096e-10,
+          "extended_rank": 10,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 6.928796637598474,
+          "commutator_relative": 1.0405720124701806e-16,
+          "joint_diagonalization_error": 2.2346146398970534e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.090283172488199,
+            1.5190948410626628,
+            0.978824490227677
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.424878009290311e-16,
+          "moment_absolute_error": 1.3813976752360208e-15,
+          "polynomial_relative_error": 3.8774647373139766e-16,
+          "completion_relative_error": 0.7947334442564346,
+          "nodes": [
+            [
+              {
+                "real": -0.7000000000000002,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6999999999999998,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 0.9999999999999989,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4000000000000008,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9000000000000006,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.057639904457555,
+            4.829984127670161,
+            2.237347632190716,
+            0.7482402363207684,
+            0.07830411689879857,
+            0.06105145028898154,
+            0.039551035672440706,
+            0.025058587245422547,
+            0.02102616551992562,
+            0.0019242148479261742
+          ],
+          "interior_singular_values": [
+            4.641994867121009,
+            1.915835718140804,
+            0.7230794147381876,
+            2.2232102258182997e-16,
+            4.7823022526668236e-17,
+            3.933120083767576e-17
+          ],
+          "rank_tolerance": 5.057639904457555e-10,
+          "interior_rank_tolerance": 4.6419948671210096e-10,
+          "extended_rank": 10,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 6.928796637598474,
+          "commutator_relative": 1.0405720124701806e-16,
+          "joint_diagonalization_error": 2.2346146398970534e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.090283172488199,
+            1.5190948410626628,
+            0.978824490227677
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.424878009290311e-16,
+          "moment_absolute_error": 1.3813976752360208e-15,
+          "polynomial_relative_error": 3.8774647373139766e-16,
+          "completion_relative_error": 0.7950379389246763,
+          "nodes": [
+            [
+              {
+                "real": -0.7000000000000002,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6999999999999998,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 0.9999999999999989,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4000000000000008,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9000000000000006,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            5.082406337788863,
+            2.348980567634328,
+            0.8477949945497776,
+            4.693499387820003e-11,
+            1.6649350087998393e-11,
+            3.736293555362172e-12,
+            1.021000803722105e-12,
+            6.977702631666297e-13,
+            5.506864026315191e-13,
+            1.6338332265111655e-13
+          ],
+          "interior_singular_values": [
+            4.641994867121009,
+            1.915835718140804,
+            0.7230794147381876,
+            2.2232102258182997e-16,
+            4.7823022526668236e-17,
+            3.933120083767576e-17
+          ],
+          "rank_tolerance": 5.082406337788863e-10,
+          "interior_rank_tolerance": 4.6419948671210096e-10,
+          "extended_rank": 3,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 6.928796637598474,
+          "commutator_relative": 1.0405720124701806e-16,
+          "joint_diagonalization_error": 2.2346146398970534e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.090283172488199,
+            1.5190948410626628,
+            0.978824490227677
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.424878009290311e-16,
+          "moment_absolute_error": 1.3813976752360208e-15,
+          "polynomial_relative_error": 3.8774647373139766e-16,
+          "completion_relative_error": 1.255747610135742e-11,
+          "nodes": [
+            [
+              {
+                "real": -0.7000000000000002,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6999999999999998,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 0.9999999999999989,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4000000000000008,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9000000000000006,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            5.082406337786849,
+            2.34898056763328,
+            0.8477949945495933,
+            5.257058155917161e-11,
+            1.8648342374472425e-11,
+            4.185052166817701e-12,
+            1.1436159349036996e-12,
+            7.815796867605592e-13,
+            6.167132096333955e-13,
+            1.830028543055075e-13
+          ],
+          "interior_singular_values": [
+            4.641994867121009,
+            1.915835718140804,
+            0.7230794147381876,
+            2.2232102258182997e-16,
+            4.7823022526668236e-17,
+            3.933120083767576e-17
+          ],
+          "rank_tolerance": 5.082406337786849e-10,
+          "interior_rank_tolerance": 4.6419948671210096e-10,
+          "extended_rank": 3,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 6.928796637598474,
+          "commutator_relative": 1.0405720124701806e-16,
+          "joint_diagonalization_error": 2.2346146398970534e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.090283172488199,
+            1.5190948410626628,
+            0.978824490227677
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.424878009290311e-16,
+          "moment_absolute_error": 1.3813976752360208e-15,
+          "polynomial_relative_error": 3.8774647373139766e-16,
+          "completion_relative_error": 1.4065324252627522e-11,
+          "nodes": [
+            [
+              {
+                "real": -0.7000000000000002,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6999999999999998,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 0.9999999999999989,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4000000000000008,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9000000000000006,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.057705412719886,
+            4.831686154567365,
+            2.2374549314733714,
+            0.7482370035258694,
+            0.07830351108567254,
+            0.06106142496900777,
+            0.03953761460547353,
+            0.025114494907330424,
+            0.021035844924531658,
+            0.0019302049209783123
+          ],
+          "interior_singular_values": [
+            4.641994867121009,
+            1.915835718140804,
+            0.7230794147381876,
+            2.2232102258182997e-16,
+            4.7823022526668236e-17,
+            3.933120083767576e-17
+          ],
+          "rank_tolerance": 5.057705412719886e-10,
+          "interior_rank_tolerance": 4.6419948671210096e-10,
+          "extended_rank": 10,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 6.928796637598474,
+          "commutator_relative": 1.0405720124701806e-16,
+          "joint_diagonalization_error": 2.2346146398970534e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.090283172488199,
+            1.5190948410626628,
+            0.978824490227677
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.424878009290311e-16,
+          "moment_absolute_error": 1.3813976752360208e-15,
+          "polynomial_relative_error": 3.8774647373139766e-16,
+          "completion_relative_error": 0.7950081756682279,
+          "nodes": [
+            [
+              {
+                "real": -0.7000000000000002,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6999999999999998,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 0.9999999999999989,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4000000000000008,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9000000000000006,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            5.082406337786821,
+            2.3489805676332662,
+            0.847794994549591,
+            5.264766164321096e-11,
+            1.8675711814671793e-11,
+            4.190060650717648e-12,
+            1.1449015889223997e-12,
+            7.82616002752318e-13,
+            6.177578360221391e-13,
+            1.8330257016543366e-13
+          ],
+          "interior_singular_values": [
+            4.641994867121009,
+            1.915835718140804,
+            0.7230794147381876,
+            2.2232102258182997e-16,
+            4.7823022526668236e-17,
+            3.933120083767576e-17
+          ],
+          "rank_tolerance": 5.082406337786821e-10,
+          "interior_rank_tolerance": 4.6419948671210096e-10,
+          "extended_rank": 3,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 6.928796637598474,
+          "commutator_relative": 1.0405720124701806e-16,
+          "joint_diagonalization_error": 2.2346146398970534e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.090283172488199,
+            1.5190948410626628,
+            0.978824490227677
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.424878009290311e-16,
+          "moment_absolute_error": 1.3813976752360208e-15,
+          "polynomial_relative_error": 3.8774647373139766e-16,
+          "completion_relative_error": 1.4085839937337735e-11,
+          "nodes": [
+            [
+              {
+                "real": -0.7000000000000002,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6999999999999998,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 0.9999999999999989,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4000000000000008,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9000000000000006,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        }
+      ]
+    },
+    {
+      "case": "quartic_four",
+      "recoveries": [
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.498816216755822,
+            2.457544354668197,
+            1.4584914015621169,
+            1.2655315647429413,
+            0.23739616015879814,
+            0.03686188297391749,
+            0.03196567746020596,
+            0.027463690080904466,
+            0.01796399742601275,
+            0.0002000685338390812
+          ],
+          "interior_singular_values": [
+            5.217346782759055,
+            2.053372490883927,
+            1.1702344799145914,
+            0.23262624644242555,
+            2.2444226970439004e-16,
+            6.596422016831614e-17
+          ],
+          "rank_tolerance": 5.498816216755822e-10,
+          "interior_rank_tolerance": 5.217346782759055e-10,
+          "extended_rank": 10,
+          "interior_rank": 4,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "basis_condition": 21.677646492613658,
+          "commutator_relative": 0.07210942971414397,
+          "joint_diagonalization_error": 0.07474429389918756,
+          "node_imag_max": 0.0,
+          "weight_rank": 4,
+          "weight_singular_values": [
+            2.368893456000912,
+            1.6547622859605882,
+            1.4101823664342088,
+            0.6261265858954738
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.03259935719993691,
+          "moment_absolute_error": 0.15265299372694893,
+          "polynomial_relative_error": 0.07757888596158173,
+          "completion_relative_error": 0.2710892473013454,
+          "nodes": [
+            [
+              {
+                "real": 0.3171858858676869,
+                "imag": 0.0
+              },
+              {
+                "real": 0.888016635366952,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.7820172252495995,
+                "imag": 0.0
+              },
+              {
+                "real": -0.4125387460817487,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.3323239839543595,
+                "imag": 0.0
+              },
+              {
+                "real": 0.45281144689014563,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6036867648464465,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7025706292493874,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.3246902684995432,
+              "imag": 0.0
+            },
+            {
+              "real": 1.0356784720403198,
+              "imag": 0.0
+            },
+            {
+              "real": 0.8404946719088826,
+              "imag": 0.0
+            },
+            {
+              "real": 0.649709761313561,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 4,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.496494546810174,
+            2.45184870907757,
+            1.4584627104741883,
+            1.3308095430369702,
+            0.2374104084503116,
+            0.03680614230045636,
+            0.031986586083357485,
+            0.027112090721434844,
+            0.017935900588074444,
+            0.00019681214469100412
+          ],
+          "interior_singular_values": [
+            5.217346782759055,
+            2.053372490883927,
+            1.1702344799145914,
+            0.23262624644242555,
+            2.2444226970439004e-16,
+            6.596422016831614e-17
+          ],
+          "rank_tolerance": 5.496494546810175e-10,
+          "interior_rank_tolerance": 5.217346782759055e-10,
+          "extended_rank": 10,
+          "interior_rank": 4,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "basis_condition": 21.677646492613658,
+          "commutator_relative": 0.07212322897856924,
+          "joint_diagonalization_error": 0.07481126957582049,
+          "node_imag_max": 0.0,
+          "weight_rank": 4,
+          "weight_singular_values": [
+            2.3689284151623253,
+            1.6547918969585422,
+            1.4101311706241157,
+            0.6261142372411367
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.032603357553211,
+          "moment_absolute_error": 0.1526717261792335,
+          "polynomial_relative_error": 0.07758752960624275,
+          "completion_relative_error": 0.2838035336510441,
+          "nodes": [
+            [
+              {
+                "real": 0.3172227585564805,
+                "imag": 0.0
+              },
+              {
+                "real": 0.888038308024002,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.7819943216836495,
+                "imag": 0.0
+              },
+              {
+                "real": -0.4125050042189888,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.3322098766806081,
+                "imag": 0.0
+              },
+              {
+                "real": 0.4529187321946652,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6036902970641403,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7025628901018177,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.3245118339315847,
+              "imag": 0.0
+            },
+            {
+              "real": 1.0357982571560982,
+              "imag": 0.0
+            },
+            {
+              "real": 0.8405643144590981,
+              "imag": 0.0
+            },
+            {
+              "real": 0.6497070549281458,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 4,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.514492511271745,
+            2.4620170526477994,
+            1.4565384110164707,
+            1.1799861947663037,
+            0.23684761806624013,
+            0.03603300246740723,
+            0.032528663555979664,
+            0.0320562394694021,
+            0.021243056129143886,
+            0.0001642652147496622
+          ],
+          "interior_singular_values": [
+            5.217346782759055,
+            2.053372490883927,
+            1.1702344799145914,
+            0.23262624644242555,
+            2.2444226970439004e-16,
+            6.596422016831614e-17
+          ],
+          "rank_tolerance": 5.514492511271745e-10,
+          "interior_rank_tolerance": 5.217346782759055e-10,
+          "extended_rank": 10,
+          "interior_rank": 4,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "basis_condition": 21.677646492613658,
+          "commutator_relative": 0.07388895034008999,
+          "joint_diagonalization_error": 0.0753414885184623,
+          "node_imag_max": 0.0,
+          "weight_rank": 4,
+          "weight_singular_values": [
+            2.3671784660295567,
+            1.653362076146811,
+            1.4107122167862656,
+            0.6255568652226776
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.03341812300935285,
+          "moment_absolute_error": 0.15648702797498787,
+          "polynomial_relative_error": 0.07970917866673359,
+          "completion_relative_error": 0.23439203086066487,
+          "nodes": [
+            [
+              {
+                "real": 0.316741264155008,
+                "imag": 0.0
+              },
+              {
+                "real": 0.8871249788519966,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.7820814908840616,
+                "imag": 0.0
+              },
+              {
+                "real": -0.413769398393386,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.3332755213120354,
+                "imag": 0.0
+              },
+              {
+                "real": 0.44870707936819615,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6036962050353184,
+                "imag": 0.0
+              },
+              {
+                "real": -0.702839914978499,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.3301072252669588,
+              "imag": 0.0
+            },
+            {
+              "real": 1.033811301930213,
+              "imag": 0.0
+            },
+            {
+              "real": 0.8393114017803829,
+              "imag": 0.0
+            },
+            {
+              "real": 0.648324226863711,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 4,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.498468672590255,
+            2.4528656223086176,
+            1.4584335652893332,
+            1.3113933826812587,
+            0.23733615301655472,
+            0.03673117961272124,
+            0.032009741579125416,
+            0.02766067380742066,
+            0.018337275067473072,
+            0.000192007567333573
+          ],
+          "interior_singular_values": [
+            5.217346782759055,
+            2.053372490883927,
+            1.1702344799145914,
+            0.23262624644242555,
+            2.2444226970439004e-16,
+            6.596422016831614e-17
+          ],
+          "rank_tolerance": 5.498468672590255e-10,
+          "interior_rank_tolerance": 5.217346782759055e-10,
+          "extended_rank": 10,
+          "interior_rank": 4,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "basis_condition": 21.677646492613658,
+          "commutator_relative": 0.07234101763543964,
+          "joint_diagonalization_error": 0.07489157651865821,
+          "node_imag_max": 0.0,
+          "weight_rank": 4,
+          "weight_singular_values": [
+            2.3687280508516966,
+            1.654630124571948,
+            1.410180633686599,
+            0.626040686031215
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.032704366233169635,
+          "moment_absolute_error": 0.15314471947457747,
+          "polynomial_relative_error": 0.07784965353958778,
+          "completion_relative_error": 0.27784229894621654,
+          "nodes": [
+            [
+              {
+                "real": 0.3171806182119377,
+                "imag": 0.0
+              },
+              {
+                "real": 0.8879359988099758,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.7819949854256317,
+                "imag": 0.0
+              },
+              {
+                "real": -0.412642812683839,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.3322896628132754,
+                "imag": 0.0
+              },
+              {
+                "real": 0.4524548396061624,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6036933327459885,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7025933900781304,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.3251166071292984,
+              "imag": 0.0
+            },
+            {
+              "real": 1.0356104329634057,
+              "imag": 0.0
+            },
+            {
+              "real": 0.8404401227281991,
+              "imag": 0.0
+            },
+            {
+              "real": 0.6495369937626538,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 4,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.522564782065675,
+            2.4740949576011197,
+            1.45488857666434,
+            1.0661765609021132,
+            0.2367460903652042,
+            0.0359128701311137,
+            0.03385710983844425,
+            0.0329107678940396,
+            0.02195618758057539,
+            0.0001623172327890165
+          ],
+          "interior_singular_values": [
+            5.217346782759055,
+            2.053372490883927,
+            1.1702344799145914,
+            0.23262624644242555,
+            2.2444226970439004e-16,
+            6.596422016831614e-17
+          ],
+          "rank_tolerance": 5.522564782065675e-10,
+          "interior_rank_tolerance": 5.217346782759055e-10,
+          "extended_rank": 10,
+          "interior_rank": 4,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "basis_condition": 21.677646492613658,
+          "commutator_relative": 0.07424089353018178,
+          "joint_diagonalization_error": 0.07525706826784037,
+          "node_imag_max": 0.0,
+          "weight_rank": 4,
+          "weight_singular_values": [
+            2.3666531398708375,
+            1.6529205061039192,
+            1.4110551378311735,
+            0.6254872271251799
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.03358217173422951,
+          "moment_absolute_error": 0.157255218857278,
+          "polynomial_relative_error": 0.08014309145182712,
+          "completion_relative_error": 0.2073243759387343,
+          "nodes": [
+            [
+              {
+                "real": 0.31647453111963864,
+                "imag": 0.0
+              },
+              {
+                "real": 0.8868317119920591,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.7822003482442452,
+                "imag": 0.0
+              },
+              {
+                "real": -0.4142032441138645,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.33400410101547107,
+                "imag": 0.0
+              },
+              {
+                "real": 0.44729781201504615,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6036768856313324,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7029333943299679,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.3321077313319507,
+              "imag": 0.0
+            },
+            {
+              "real": 1.0328397845689992,
+              "imag": 0.0
+            },
+            {
+              "real": 0.8387535921410773,
+              "imag": 0.0
+            },
+            {
+              "real": 0.6480327913432096,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 4,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.49486929864246,
+            2.443218380952621,
+            1.4583954303051334,
+            1.4244683887897205,
+            0.2373452201279585,
+            0.03662993316535214,
+            0.03204416923543418,
+            0.027189366920265613,
+            0.01836733834801062,
+            0.00018591170449254395
+          ],
+          "interior_singular_values": [
+            5.217346782759055,
+            2.053372490883927,
+            1.1702344799145914,
+            0.23262624644242555,
+            2.2444226970439004e-16,
+            6.596422016831614e-17
+          ],
+          "rank_tolerance": 5.49486929864246e-10,
+          "interior_rank_tolerance": 5.217346782759055e-10,
+          "extended_rank": 10,
+          "interior_rank": 4,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "basis_condition": 21.677646492613658,
+          "commutator_relative": 0.07240559089629402,
+          "joint_diagonalization_error": 0.07501719027855458,
+          "node_imag_max": 0.0,
+          "weight_rank": 4,
+          "weight_singular_values": [
+            2.3687473057187876,
+            1.6546480362251959,
+            1.4101053813910869,
+            0.6260060859897605
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.03273042602936052,
+          "moment_absolute_error": 0.15326674966922377,
+          "polynomial_relative_error": 0.07791443423228649,
+          "completion_relative_error": 0.2990693293801423,
+          "nodes": [
+            [
+              {
+                "real": 0.3172336304736111,
+                "imag": 0.0
+              },
+              {
+                "real": 0.8879521928854631,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.7819571602132549,
+                "imag": 0.0
+              },
+              {
+                "real": -0.4126133318503124,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.33211592297890014,
+                "imag": 0.0
+              },
+              {
+                "real": 0.45254348664582966,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6036998184921041,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7025864441948859,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.3249374297143528,
+              "imag": 0.0
+            },
+            {
+              "real": 1.0357729454423357,
+              "imag": 0.0
+            },
+            {
+              "real": 0.8405313285452193,
+              "imag": 0.0
+            },
+            {
+              "real": 0.6494997543928813,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 4,
+          "decomposition_verified": false
+        }
+      ]
+    },
+    {
+      "case": "shared_b_three",
+      "recoveries": [
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            3.8207944045532045,
+            1.693635987947258,
+            0.3891589706021986,
+            0.13043248064002122,
+            0.0022637876399921575,
+            0.000143255159914396,
+            8.504368221229386e-05,
+            3.51702720739676e-05,
+            2.0142692320260634e-05,
+            1.0613895813466017e-17
+          ],
+          "interior_singular_values": [
+            3.784225182887022,
+            1.370615705145036,
+            0.13042786196794293,
+            1.3929509818713972e-17,
+            2.873046947873477e-18,
+            1.4119996005966621e-18
+          ],
+          "rank_tolerance": 3.8207944045532046e-10,
+          "interior_rank_tolerance": 3.784225182887022e-10,
+          "extended_rank": 9,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "basis_condition": 27.805109862054316,
+          "commutator_relative": 0.23039606539259486,
+          "joint_diagonalization_error": 0.22682969836307712,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            1.9493978979586621,
+            1.2574847279935952,
+            0.4708739976900906
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.05171641351015823,
+          "moment_absolute_error": 0.17853946441182317,
+          "polynomial_relative_error": 0.08999559101756945,
+          "completion_relative_error": 0.15147167191197444,
+          "nodes": [
+            [
+              {
+                "real": 0.23378250124597175,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8053341996594048,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.09408311469346203,
+                "imag": 0.0
+              },
+              {
+                "real": 0.04732548477562767,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.21485162650491235,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6875129456216618,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.005754283086469,
+              "imag": 0.0
+            },
+            {
+              "real": 0.5949475310313952,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4139937179620246,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            3.819161838614134,
+            1.6168629690697216,
+            1.0247528797450538,
+            0.13062098243482967,
+            0.005094015643532725,
+            0.004354539679157402,
+            0.00047412900841866507,
+            0.00014334478376564231,
+            7.901236172108704e-06,
+            2.7456079075362187e-17
+          ],
+          "interior_singular_values": [
+            3.784225182887022,
+            1.370615705145036,
+            0.13042786196794293,
+            1.3929509818713972e-17,
+            2.873046947873477e-18,
+            1.4119996005966621e-18
+          ],
+          "rank_tolerance": 3.819161838614134e-10,
+          "interior_rank_tolerance": 3.784225182887022e-10,
+          "extended_rank": 9,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "basis_condition": 27.805109862054316,
+          "commutator_relative": 0.22226607732392398,
+          "joint_diagonalization_error": 0.21913623448663777,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            1.9499442790886905,
+            1.2584122965508338,
+            0.4702451260552445
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.0500762590992236,
+          "moment_absolute_error": 0.17287719454031633,
+          "polynomial_relative_error": 0.0871433191827264,
+          "completion_relative_error": 0.3311453612880504,
+          "nodes": [
+            [
+              {
+                "real": 0.23432652427352013,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8050969530537723,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.09952213293865714,
+                "imag": 0.0
+              },
+              {
+                "real": 0.04972741625226779,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2161829737956067,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6881154254646094,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0050984404275367,
+              "imag": 0.0
+            },
+            {
+              "real": 0.601677434507851,
+              "imag": 0.0
+            },
+            {
+              "real": 1.408329949713254,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            3.820674121357659,
+            1.6719205030932947,
+            0.5149808445620909,
+            0.130434960933473,
+            0.0019431152952507087,
+            0.00030199077091369424,
+            0.0001319107562185801,
+            3.8071792330314445e-05,
+            9.519956811838266e-06,
+            1.9656182260745364e-17
+          ],
+          "interior_singular_values": [
+            3.784225182887022,
+            1.370615705145036,
+            0.13042786196794293,
+            1.3929509818713972e-17,
+            2.873046947873477e-18,
+            1.4119996005966621e-18
+          ],
+          "rank_tolerance": 3.820674121357659e-10,
+          "interior_rank_tolerance": 3.784225182887022e-10,
+          "extended_rank": 9,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "basis_condition": 27.805109862054316,
+          "commutator_relative": 0.23101500486885113,
+          "joint_diagonalization_error": 0.22736081395474483,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            1.949292632325473,
+            1.2574900480067046,
+            0.47081846715649384
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.051873035047940635,
+          "moment_absolute_error": 0.1790801655852627,
+          "polynomial_relative_error": 0.09032292851231016,
+          "completion_relative_error": 0.1920859100136679,
+          "nodes": [
+            [
+              {
+                "real": 0.2337638692084384,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8052796439411876,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.09372014075423764,
+                "imag": 0.0
+              },
+              {
+                "real": 0.047744217392399,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.21467638494532074,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6875535943393822,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0060638191875664,
+              "imag": 0.0
+            },
+            {
+              "real": 0.594692925298016,
+              "imag": 0.0
+            },
+            {
+              "real": 1.4139146938465723,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": false
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            3.8223971555780594,
+            1.8554713417296889,
+            0.3894568645327319,
+            5.673287601383757e-10,
+            4.770155900918677e-10,
+            9.334672908964773e-11,
+            4.926475717966484e-12,
+            1.5225235701281194e-12,
+            3.543537105962173e-14,
+            3.488594903248811e-18
+          ],
+          "interior_singular_values": [
+            3.784225182887022,
+            1.370615705145036,
+            0.13042786196794293,
+            1.3929509818713972e-17,
+            2.873046947873477e-18,
+            1.4119996005966621e-18
+          ],
+          "rank_tolerance": 3.82239715557806e-10,
+          "interior_rank_tolerance": 3.784225182887022e-10,
+          "extended_rank": 5,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "basis_condition": 27.805109862054316,
+          "commutator_relative": 6.790927362828637e-09,
+          "joint_diagonalization_error": 2.981483557086377e-09,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            8.748169268371598,
+            1.6113334338153238,
+            0.9753857861768985
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 3.918546994526834e-10,
+          "moment_absolute_error": 1.3527915688468238e-09,
+          "polynomial_relative_error": 1.0503076146508492e-09,
+          "completion_relative_error": 4.2817615282664875e-10,
+          "nodes": [
+            [
+              {
+                "real": 0.25000000008608264,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7497487541787924,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.25000000027580593,
+                "imag": 0.0
+              },
+              {
+                "real": 0.5567820282846406,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.25000000574777387,
+                "imag": 0.0
+              },
+              {
+                "real": 1.6150359575516904,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.1621787120601383,
+              "imag": 0.0
+            },
+            {
+              "real": 1.8112906258808499,
+              "imag": 0.0
+            },
+            {
+              "real": 0.02653066184499231,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            3.8228687959061842,
+            1.891928180983253,
+            0.47262333114793353,
+            1.5573037040626452e-09,
+            1.3261926087507608e-09,
+            2.487680506290196e-10,
+            1.2350540304830907e-11,
+            3.2616002911157106e-12,
+            7.131885883071307e-14,
+            1.934712534073514e-17
+          ],
+          "interior_singular_values": [
+            3.784225182887022,
+            1.370615705145036,
+            0.13042786196794293,
+            1.3929509818713972e-17,
+            2.873046947873477e-18,
+            1.4119996005966621e-18
+          ],
+          "rank_tolerance": 3.8228687959061843e-10,
+          "interior_rank_tolerance": 3.784225182887022e-10,
+          "extended_rank": 5,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "basis_condition": 27.805109862054316,
+          "commutator_relative": 1.9967302237407532e-08,
+          "joint_diagonalization_error": 7.696179064249713e-09,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            14.073591061587408,
+            1.6195102982981489,
+            1.0057663438888338
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 8.845384684438964e-10,
+          "moment_absolute_error": 3.05367317044535e-09,
+          "polynomial_relative_error": 2.308219234294639e-09,
+          "completion_relative_error": 1.0406547267648872e-09,
+          "nodes": [
+            [
+              {
+                "real": 0.249999999781635,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7465883816601975,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.24999999942434534,
+                "imag": 0.0
+              },
+              {
+                "real": 0.5659736522648835,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.24999998177941482,
+                "imag": 0.0
+              },
+              {
+                "real": 1.8511181117495323,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.1707872193188524,
+              "imag": 0.0
+            },
+            {
+              "real": 1.8145763742850187,
+              "imag": 0.0
+            },
+            {
+              "real": 0.014636406847574168,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            3.8234663161747897,
+            1.9321176825254032,
+            0.5484881119578098,
+            3.012413515182047e-09,
+            2.5885940250704147e-09,
+            4.6755622507608e-10,
+            2.254158834847867e-11,
+            5.4416746929894545e-12,
+            1.0858947712717253e-13,
+            2.855802875477727e-18
+          ],
+          "interior_singular_values": [
+            3.784225182887022,
+            1.370615705145036,
+            0.13042786196794293,
+            1.3929509818713972e-17,
+            2.873046947873477e-18,
+            1.4119996005966621e-18
+          ],
+          "rank_tolerance": 3.82346631617479e-10,
+          "interior_rank_tolerance": 3.784225182887022e-10,
+          "extended_rank": 6,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "basis_condition": 27.805109862054316,
+          "commutator_relative": 3.965991728314635e-08,
+          "joint_diagonalization_error": 1.4085494042398048e-08,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            20.508655612279387,
+            1.6228796616394012,
+            1.0206019634481815
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.5129259570426292e-09,
+          "moment_absolute_error": 5.223041810741171e-09,
+          "polynomial_relative_error": 3.840309336912622e-09,
+          "completion_relative_error": 1.9258862946027903e-09,
+          "nodes": [
+            [
+              {
+                "real": 0.2499999996019815,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7443588208549768,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.24999999907976955,
+                "imag": 0.0
+              },
+              {
+                "real": 0.5714794353393239,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.2499999607069634,
+                "imag": 0.0
+              },
+              {
+                "real": 2.053532166332255,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.1767125898333628,
+              "imag": 0.0
+            },
+            {
+              "real": 1.8138915668186129,
+              "imag": 0.0
+            },
+            {
+              "real": 0.009395844076352189,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        }
+      ]
+    },
+    {
+      "case": "signed_three",
+      "recoveries": [
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.489699735833687,
+            2.6552111175661754,
+            0.8490305182873833,
+            3.450244379680188e-11,
+            1.2239059088504727e-11,
+            2.746712183492121e-12,
+            7.504982348270438e-13,
+            5.129935390438273e-13,
+            4.0490795706491944e-13,
+            1.200989248957665e-13
+          ],
+          "interior_singular_values": [
+            3.636283252339863,
+            2.436500227154491,
+            0.7258130251853712,
+            3.678748115097791e-16,
+            5.908111657336285e-17,
+            2.351392600350592e-17
+          ],
+          "rank_tolerance": 4.489699735833687e-10,
+          "interior_rank_tolerance": 3.636283252339863e-10,
+          "extended_rank": 3,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 5.381340017632046,
+          "commutator_relative": 1.44448760866648e-16,
+          "joint_diagonalization_error": 1.3924212995109978e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0902831724881987,
+            1.5190948410626621,
+            0.978824490227677
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.8588759883515348e-16,
+          "moment_absolute_error": 5.566705740848049e-16,
+          "polynomial_relative_error": 1.5620754984401927e-16,
+          "completion_relative_error": 1.2107005175826568e-11,
+          "nodes": [
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999984,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.7000000000000001,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0000000000000004,
+              "imag": 0.0
+            },
+            {
+              "real": -1.4,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.48969973576246,
+            2.6552111175666058,
+            0.8490305182910929,
+            1.653579022134463e-10,
+            5.865873621344164e-11,
+            1.3164608755240415e-11,
+            3.5974699836475416e-12,
+            2.458346758975106e-12,
+            1.9398844452764454e-12,
+            5.755851196298375e-13
+          ],
+          "interior_singular_values": [
+            3.636283252339863,
+            2.436500227154491,
+            0.7258130251853712,
+            3.678748115097791e-16,
+            5.908111657336285e-17,
+            2.351392600350592e-17
+          ],
+          "rank_tolerance": 4.4896997357624597e-10,
+          "interior_rank_tolerance": 3.636283252339863e-10,
+          "extended_rank": 3,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 5.381340017632046,
+          "commutator_relative": 1.44448760866648e-16,
+          "joint_diagonalization_error": 1.3924212995109978e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0902831724881987,
+            1.5190948410626621,
+            0.978824490227677
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.8588759883515348e-16,
+          "moment_absolute_error": 5.566705740848049e-16,
+          "polynomial_relative_error": 1.5620754984401927e-16,
+          "completion_relative_error": 5.802468888257768e-11,
+          "nodes": [
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999984,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.7000000000000001,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0000000000000004,
+              "imag": 0.0
+            },
+            {
+              "real": -1.4,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.489699735828956,
+            2.655211117566204,
+            0.8490305182876298,
+            4.319483416212303e-11,
+            1.532256350789009e-11,
+            3.4388639123633936e-12,
+            9.396696717491234e-13,
+            6.421708777526423e-13,
+            5.06732053975394e-13,
+            1.503202199369856e-13
+          ],
+          "interior_singular_values": [
+            3.636283252339863,
+            2.436500227154491,
+            0.7258130251853712,
+            3.678748115097791e-16,
+            5.908111657336285e-17,
+            2.351392600350592e-17
+          ],
+          "rank_tolerance": 4.489699735828956e-10,
+          "interior_rank_tolerance": 3.636283252339863e-10,
+          "extended_rank": 3,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 5.381340017632046,
+          "commutator_relative": 1.44448760866648e-16,
+          "joint_diagonalization_error": 1.3924212995109978e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0902831724881987,
+            1.5190948410626621,
+            0.978824490227677
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.8588759883515348e-16,
+          "moment_absolute_error": 5.566705740848049e-16,
+          "polynomial_relative_error": 1.5620754984401927e-16,
+          "completion_relative_error": 1.5157275475616015e-11,
+          "nodes": [
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999984,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.7000000000000001,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0000000000000004,
+              "imag": 0.0
+            },
+            {
+              "real": -1.4,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.489699735821525,
+            2.6552111175662483,
+            0.8490305182880163,
+            5.6844859558279816e-11,
+            2.016504877020085e-11,
+            4.525355073329615e-12,
+            1.2365842364786906e-12,
+            8.451190597259377e-13,
+            6.669030466277907e-13,
+            1.9782227710970137e-13
+          ],
+          "interior_singular_values": [
+            3.636283252339863,
+            2.436500227154491,
+            0.7258130251853712,
+            3.678748115097791e-16,
+            5.908111657336285e-17,
+            2.351392600350592e-17
+          ],
+          "rank_tolerance": 4.4896997358215256e-10,
+          "interior_rank_tolerance": 3.636283252339863e-10,
+          "extended_rank": 3,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 5.381340017632046,
+          "commutator_relative": 1.44448760866648e-16,
+          "joint_diagonalization_error": 1.3924212995109978e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0902831724881987,
+            1.5190948410626621,
+            0.978824490227677
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.8588759883515348e-16,
+          "moment_absolute_error": 5.566705740848049e-16,
+          "polynomial_relative_error": 1.5620754984401927e-16,
+          "completion_relative_error": 1.994706988162767e-11,
+          "nodes": [
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999984,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.7000000000000001,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0000000000000004,
+              "imag": 0.0
+            },
+            {
+              "real": -1.4,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.489699735835779,
+            2.655211117566163,
+            0.8490305182872745,
+            3.06596074973683e-11,
+            1.087604034527535e-11,
+            2.4407110358282254e-12,
+            6.66920872803837e-13,
+            4.558129042829316e-13,
+            3.597476192547798e-13,
+            1.0666141666479662e-13
+          ],
+          "interior_singular_values": [
+            3.636283252339863,
+            2.436500227154491,
+            0.7258130251853712,
+            3.678748115097791e-16,
+            5.908111657336285e-17,
+            2.351392600350592e-17
+          ],
+          "rank_tolerance": 4.489699735835779e-10,
+          "interior_rank_tolerance": 3.636283252339863e-10,
+          "extended_rank": 3,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 5.381340017632046,
+          "commutator_relative": 1.44448760866648e-16,
+          "joint_diagonalization_error": 1.3924212995109978e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0902831724881987,
+            1.5190948410626621,
+            0.978824490227677
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.8588759883515348e-16,
+          "moment_absolute_error": 5.566705740848049e-16,
+          "polynomial_relative_error": 1.5620754984401927e-16,
+          "completion_relative_error": 1.0758576865573311e-11,
+          "nodes": [
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999984,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.7000000000000001,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0000000000000004,
+              "imag": 0.0
+            },
+            {
+              "real": -1.4,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.489699735833982,
+            2.655211117566173,
+            0.849030518287368,
+            3.3959807879829796e-11,
+            1.2046848319015045e-11,
+            2.7032930042301342e-12,
+            7.387131305059751e-13,
+            5.048704071196388e-13,
+            3.9846568949641783e-13,
+            1.182072312266192e-13
+          ],
+          "interior_singular_values": [
+            3.636283252339863,
+            2.436500227154491,
+            0.7258130251853712,
+            3.678748115097791e-16,
+            5.908111657336285e-17,
+            2.351392600350592e-17
+          ],
+          "rank_tolerance": 4.4896997358339824e-10,
+          "interior_rank_tolerance": 3.636283252339863e-10,
+          "extended_rank": 3,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 5.381340017632046,
+          "commutator_relative": 1.44448760866648e-16,
+          "joint_diagonalization_error": 1.3924212995109978e-15,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.0902831724881987,
+            1.5190948410626621,
+            0.978824490227677
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 1.8588759883515348e-16,
+          "moment_absolute_error": 5.566705740848049e-16,
+          "polynomial_relative_error": 1.5620754984401927e-16,
+          "completion_relative_error": 1.1916570886509294e-11,
+          "nodes": [
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.19999999999999984,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.8,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.19999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.7000000000000001,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.0000000000000004,
+              "imag": 0.0
+            },
+            {
+              "real": -1.4,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": true
+        }
+      ]
+    },
+    {
+      "case": "complex_weights_two",
+      "recoveries": [
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.1978774517329915,
+            1.5778871687888665,
+            3.090118078621339e-11,
+            5.997313133950225e-13,
+            4.247595999062698e-13,
+            4.44985869293488e-17
+          ],
+          "interior_singular_values": [
+            3.002192515576325,
+            1.41815834779389,
+            9.37433363034907e-17
+          ],
+          "rank_tolerance": 4.197877451732992e-10,
+          "interior_rank_tolerance": 3.002192515576325e-10,
+          "extended_rank": 2,
+          "interior_rank": 2,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 2.396293330983601,
+          "commutator_relative": 1.4382054748310513e-16,
+          "joint_diagonalization_error": 3.551627819472808e-16,
+          "node_imag_max": 1.908670232151146e-17,
+          "weight_rank": 2,
+          "weight_singular_values": [
+            1.8745692910809755,
+            1.309271160965584
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 2.0918575792155253e-16,
+          "moment_absolute_error": 6.694864048713159e-16,
+          "polynomial_relative_error": 1.7865683809008088e-16,
+          "completion_relative_error": 9.854068255801586e-12,
+          "nodes": [
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.20000000000000004,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.4000000000000001,
+              "imag": -0.2000000000000001
+            },
+            {
+              "real": 1.0000000000000002,
+              "imag": 0.2999999999999999
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.197877451730574,
+            1.5778871687888603,
+            3.714712420520965e-11,
+            7.208811564988959e-13,
+            5.106066893349017e-13,
+            1.6137171431444143e-17
+          ],
+          "interior_singular_values": [
+            3.002192515576325,
+            1.41815834779389,
+            9.37433363034907e-17
+          ],
+          "rank_tolerance": 4.197877451730574e-10,
+          "interior_rank_tolerance": 3.002192515576325e-10,
+          "extended_rank": 2,
+          "interior_rank": 2,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 2.396293330983601,
+          "commutator_relative": 1.4382054748310513e-16,
+          "joint_diagonalization_error": 3.551627819472808e-16,
+          "node_imag_max": 1.908670232151146e-17,
+          "weight_rank": 2,
+          "weight_singular_values": [
+            1.8745692910809755,
+            1.309271160965584
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 2.0918575792155253e-16,
+          "moment_absolute_error": 6.694864048713159e-16,
+          "polynomial_relative_error": 1.7865683809008088e-16,
+          "completion_relative_error": 1.1845849693276513e-11,
+          "nodes": [
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.20000000000000004,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.4000000000000001,
+              "imag": -0.2000000000000001
+            },
+            {
+              "real": 1.0000000000000002,
+              "imag": 0.2999999999999999
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.197877451730506,
+            1.5778871687888634,
+            3.763753694478068e-11,
+            7.303881796834239e-13,
+            5.173973654728064e-13,
+            4.714853377852702e-17
+          ],
+          "interior_singular_values": [
+            3.002192515576325,
+            1.41815834779389,
+            9.37433363034907e-17
+          ],
+          "rank_tolerance": 4.1978774517305067e-10,
+          "interior_rank_tolerance": 3.002192515576325e-10,
+          "extended_rank": 2,
+          "interior_rank": 2,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 2.396293330983601,
+          "commutator_relative": 1.4382054748310513e-16,
+          "joint_diagonalization_error": 3.551627819472808e-16,
+          "node_imag_max": 1.908670232151146e-17,
+          "weight_rank": 2,
+          "weight_singular_values": [
+            1.8745692910809755,
+            1.309271160965584
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 2.0918575792155253e-16,
+          "moment_absolute_error": 6.694864048713159e-16,
+          "polynomial_relative_error": 1.7865683809008088e-16,
+          "completion_relative_error": 1.2002233543799384e-11,
+          "nodes": [
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.20000000000000004,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.4000000000000001,
+              "imag": -0.2000000000000001
+            },
+            {
+              "real": 1.0000000000000002,
+              "imag": 0.2999999999999999
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.197877451735441,
+            1.5778871687888654,
+            3.209239191421399e-11,
+            6.227399611737903e-13,
+            4.411644921275913e-13,
+            2.753459505061887e-17
+          ],
+          "interior_singular_values": [
+            3.002192515576325,
+            1.41815834779389,
+            9.37433363034907e-17
+          ],
+          "rank_tolerance": 4.1978774517354414e-10,
+          "interior_rank_tolerance": 3.002192515576325e-10,
+          "extended_rank": 2,
+          "interior_rank": 2,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 2.396293330983601,
+          "commutator_relative": 1.4382054748310513e-16,
+          "joint_diagonalization_error": 3.551627819472808e-16,
+          "node_imag_max": 1.908670232151146e-17,
+          "weight_rank": 2,
+          "weight_singular_values": [
+            1.8745692910809755,
+            1.309271160965584
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 2.0918575792155253e-16,
+          "moment_absolute_error": 6.694864048713159e-16,
+          "polynomial_relative_error": 1.7865683809008088e-16,
+          "completion_relative_error": 1.02339797540226e-11,
+          "nodes": [
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.20000000000000004,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.4000000000000001,
+              "imag": -0.2000000000000001
+            },
+            {
+              "real": 1.0000000000000002,
+              "imag": 0.2999999999999999
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.197877451733636,
+            1.5778871687888716,
+            3.477825703723547e-11,
+            6.749710603766123e-13,
+            4.781250908214402e-13,
+            2.318340009567491e-17
+          ],
+          "interior_singular_values": [
+            3.002192515576325,
+            1.41815834779389,
+            9.37433363034907e-17
+          ],
+          "rank_tolerance": 4.1978774517336366e-10,
+          "interior_rank_tolerance": 3.002192515576325e-10,
+          "extended_rank": 2,
+          "interior_rank": 2,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 2.396293330983601,
+          "commutator_relative": 1.4382054748310513e-16,
+          "joint_diagonalization_error": 3.551627819472808e-16,
+          "node_imag_max": 1.908670232151146e-17,
+          "weight_rank": 2,
+          "weight_singular_values": [
+            1.8745692910809755,
+            1.309271160965584
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 2.0918575792155253e-16,
+          "moment_absolute_error": 6.694864048713159e-16,
+          "polynomial_relative_error": 1.7865683809008088e-16,
+          "completion_relative_error": 1.109042236416774e-11,
+          "nodes": [
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.20000000000000004,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.4000000000000001,
+              "imag": -0.2000000000000001
+            },
+            {
+              "real": 1.0000000000000002,
+              "imag": 0.2999999999999999
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": true
+        },
+        {
+          "success": true,
+          "reason": "verified",
+          "extended_singular_values": [
+            4.197877451733811,
+            1.5778871687888674,
+            2.884231845224837e-11,
+            5.597843540090222e-13,
+            3.9645611603280654e-13,
+            4.9069752921458993e-17
+          ],
+          "interior_singular_values": [
+            3.002192515576325,
+            1.41815834779389,
+            9.37433363034907e-17
+          ],
+          "rank_tolerance": 4.1978774517338113e-10,
+          "interior_rank_tolerance": 3.002192515576325e-10,
+          "extended_rank": 2,
+          "interior_rank": 2,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "basis_condition": 2.396293330983601,
+          "commutator_relative": 1.4382054748310513e-16,
+          "joint_diagonalization_error": 3.551627819472808e-16,
+          "node_imag_max": 1.908670232151146e-17,
+          "weight_rank": 2,
+          "weight_singular_values": [
+            1.8745692910809755,
+            1.309271160965584
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 2.0918575792155253e-16,
+          "moment_absolute_error": 6.694864048713159e-16,
+          "polynomial_relative_error": 1.7865683809008088e-16,
+          "completion_relative_error": 9.197510367659234e-12,
+          "nodes": [
+            [
+              {
+                "real": 0.6,
+                "imag": 0.0
+              },
+              {
+                "real": -0.7999999999999999,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6999999999999998,
+                "imag": 0.0
+              },
+              {
+                "real": 0.20000000000000004,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.4000000000000001,
+              "imag": -0.2000000000000001
+            },
+            {
+              "real": 1.0000000000000002,
+              "imag": 0.2999999999999999
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": true
+        }
+      ]
+    },
+    {
+      "case": "close_nodes_three",
+      "recoveries": [
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.165696486320053,
+            1.04899072637329,
+            0.43357869036763,
+            0.00040832728589514994,
+            0.00013100033625586754,
+            9.528475428245996e-05,
+            4.0498988616080016e-05,
+            2.69479053756893e-05,
+            2.14001011684614e-05,
+            1.798358581848822e-06
+          ],
+          "interior_singular_values": [
+            4.931280272203956,
+            0.920895404355322,
+            0.00036539544072127346,
+            1.4969193199850125e-16,
+            6.129057785078757e-17,
+            4.759739031359205e-19
+          ],
+          "rank_tolerance": 5.165696486320053e-10,
+          "interior_rank_tolerance": 4.931280272203957e-10,
+          "extended_rank": 10,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "basis_condition": 30817.935712081966,
+          "commutator_relative": 0.1477907118768517,
+          "joint_diagonalization_error": 0.06266290993180341,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            800165.8390165981,
+            1.7227326412755826,
+            0.950230437439675
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.0001051731075766082,
+          "moment_absolute_error": 0.000436645642049269,
+          "polynomial_relative_error": 0.00023744591044098985,
+          "completion_relative_error": 0.13975854012488748,
+          "nodes": [
+            [
+              {
+                "real": 0.19969922994511108,
+                "imag": 0.0
+              },
+              {
+                "real": 0.699821329006338,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.688555229161842,
+                "imag": 0.0
+              },
+              {
+                "real": 0.2114360786708893,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 29.597481910824385,
+                "imag": 0.0
+              },
+              {
+                "real": -8.328637534698961,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 0.9011425923592954,
+              "imag": 0.0
+            },
+            {
+              "real": 2.3990105224944673,
+              "imag": 0.0
+            },
+            {
+              "real": 1.9767032455320077e-10,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.1999108737899,
+            1.0997337760471697,
+            0.4632727130750606,
+            0.00022373612817613332,
+            0.0001343934308102573,
+            5.739162537987667e-05,
+            5.178001593686702e-05,
+            1.0841405392473473e-05,
+            6.475140513652826e-06,
+            1.8053047602251484e-06
+          ],
+          "interior_singular_values": [
+            4.931280272203956,
+            0.920895404355322,
+            0.00036539544072127346,
+            1.4969193199850125e-16,
+            6.129057785078757e-17,
+            4.759739031359205e-19
+          ],
+          "rank_tolerance": 5.1999108737899e-10,
+          "interior_rank_tolerance": 4.931280272203957e-10,
+          "extended_rank": 10,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "basis_condition": 30817.935712081966,
+          "commutator_relative": 0.03267318159566131,
+          "joint_diagonalization_error": 0.010157989097390885,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            15661729.484441094,
+            1.7244428071849032,
+            0.9560257380317917
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 8.725396016474404e-05,
+          "moment_absolute_error": 0.0003622509815993086,
+          "polynomial_relative_error": 0.00021660945283479528,
+          "completion_relative_error": 0.11763626162320653,
+          "nodes": [
+            [
+              {
+                "real": 0.19970307110391808,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6998354455908461,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6885541565238542,
+                "imag": 0.0
+              },
+              {
+                "real": 0.21144443030689436,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 61.75434354540715,
+                "imag": 0.0
+              },
+              {
+                "real": 22.900108914823235,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 0.901112329916709,
+              "imag": 0.0
+            },
+            {
+              "real": 2.3990188491313504,
+              "imag": 0.0
+            },
+            {
+              "real": 1.6336265673544403e-11,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.189130001001926,
+            1.1276202710126342,
+            0.5145907669934416,
+            0.0003945139011282368,
+            0.00015120129790307935,
+            0.00014214990898151934,
+            9.247432521890452e-05,
+            5.983932094992507e-05,
+            4.104464912866711e-05,
+            8.892049585894334e-06
+          ],
+          "interior_singular_values": [
+            4.931280272203956,
+            0.920895404355322,
+            0.00036539544072127346,
+            1.4969193199850125e-16,
+            6.129057785078757e-17,
+            4.759739031359205e-19
+          ],
+          "rank_tolerance": 5.189130001001926e-10,
+          "interior_rank_tolerance": 4.931280272203957e-10,
+          "extended_rank": 10,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "basis_condition": 30817.935712081966,
+          "commutator_relative": 0.43089430714157645,
+          "joint_diagonalization_error": 0.31430682414496325,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            2.252663237415844,
+            1.1730531640732262,
+            0.2542923211613395
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.00043686225668236985,
+          "moment_absolute_error": 0.001813714598260972,
+          "polynomial_relative_error": 0.0006132230206958351,
+          "completion_relative_error": 0.13291324936269272,
+          "nodes": [
+            [
+              {
+                "real": -0.6886361485167402,
+                "imag": 0.0
+              },
+              {
+                "real": 0.2113023941352326,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.19871703657319634,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6987700476205184,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.45896460869246114,
+                "imag": 0.0
+              },
+              {
+                "real": 0.7361842424101794,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 2.3978646114057325,
+              "imag": 0.0
+            },
+            {
+              "real": 0.9011420725994005,
+              "imag": 0.0
+            },
+            {
+              "real": 0.001840156601093379,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.1838816215939385,
+            1.0133561080633469,
+            0.9420701713599489,
+            0.00045093978283928317,
+            0.00012717270030867294,
+            0.00010740749061372789,
+            8.609222016227651e-05,
+            3.8789606807398414e-05,
+            2.8148133447033757e-05,
+            1.164921049853715e-06
+          ],
+          "interior_singular_values": [
+            4.931280272203956,
+            0.920895404355322,
+            0.00036539544072127346,
+            1.4969193199850125e-16,
+            6.129057785078757e-17,
+            4.759739031359205e-19
+          ],
+          "rank_tolerance": 5.183881621593938e-10,
+          "interior_rank_tolerance": 4.931280272203957e-10,
+          "extended_rank": 10,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "basis_condition": 30817.935712081966,
+          "commutator_relative": 0.4213969804878329,
+          "joint_diagonalization_error": 0.4434347720737852,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            6.654076635711617,
+            1.7088191676843287,
+            0.9625808884422073
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.000260793948255343,
+          "moment_absolute_error": 0.0010827343947745552,
+          "polynomial_relative_error": 0.00032628177211720095,
+          "completion_relative_error": 0.20869772018716592,
+          "nodes": [
+            [
+              {
+                "real": 0.1998976689128316,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6998537072208841,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.688347889277596,
+                "imag": 0.0
+              },
+              {
+                "real": 0.21147621851132803,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.676247059616943,
+                "imag": 0.0
+              },
+              {
+                "real": -1.4405250434992125,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 0.9004847873438273,
+              "imag": 0.0
+            },
+            {
+              "real": 2.39996438344205,
+              "imag": 0.0
+            },
+            {
+              "real": 9.343934936678622e-06,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 3,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.163340680769766,
+            1.0470976724376058,
+            0.4985840118372274,
+            0.0004125459920430966,
+            0.00012249460915490787,
+            8.855254489410694e-05,
+            3.820850503366994e-05,
+            2.5538169389721384e-05,
+            1.7246415023634407e-05,
+            1.0645443683289172e-06
+          ],
+          "interior_singular_values": [
+            4.931280272203956,
+            0.920895404355322,
+            0.00036539544072127346,
+            1.4969193199850125e-16,
+            6.129057785078757e-17,
+            4.759739031359205e-19
+          ],
+          "rank_tolerance": 5.163340680769766e-10,
+          "interior_rank_tolerance": 4.931280272203957e-10,
+          "extended_rank": 10,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "basis_condition": 30817.935712081966,
+          "commutator_relative": 0.16660499955218508,
+          "joint_diagonalization_error": 0.051731893809396294,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            1436515.9230134108,
+            1.7227551444475344,
+            0.9501879429227524
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.00010254490681318652,
+          "moment_absolute_error": 0.00042573417964009055,
+          "polynomial_relative_error": 0.00023389849743191913,
+          "completion_relative_error": 0.17341192712129724,
+          "nodes": [
+            [
+              {
+                "real": 0.19970020338858566,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6998254224378015,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6885549680565373,
+                "imag": 0.0
+              },
+              {
+                "real": 0.21143840547965562,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 34.4455011436192,
+                "imag": 0.0
+              },
+              {
+                "real": -6.786610333039918,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 0.9011345082675282,
+              "imag": 0.0
+            },
+            {
+              "real": 2.3990128528283337,
+              "imag": 0.0
+            },
+            {
+              "real": 1.17729825888091e-10,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": false
+        },
+        {
+          "success": false,
+          "reason": "reconstruction_or_structure_failed",
+          "extended_singular_values": [
+            5.151293761426207,
+            1.0457407553716385,
+            0.806683853899512,
+            0.00041720923192079424,
+            0.0001810569661930817,
+            0.00010311852609795842,
+            7.250994219398718e-05,
+            4.208651892141201e-05,
+            2.9062284508415844e-05,
+            1.6301750639328011e-06
+          ],
+          "interior_singular_values": [
+            4.931280272203956,
+            0.920895404355322,
+            0.00036539544072127346,
+            1.4969193199850125e-16,
+            6.129057785078757e-17,
+            4.759739031359205e-19
+          ],
+          "rank_tolerance": 5.151293761426207e-10,
+          "interior_rank_tolerance": 4.931280272203957e-10,
+          "extended_rank": 10,
+          "interior_rank": 3,
+          "basis": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "basis_condition": 30817.935712081966,
+          "commutator_relative": 0.05927520958534501,
+          "joint_diagonalization_error": 0.03660434590686346,
+          "node_imag_max": 0.0,
+          "weight_rank": 3,
+          "weight_singular_values": [
+            8635164.166131763,
+            1.7223545205198454,
+            0.9506424382266956
+          ],
+          "weight_rcond": 1e-12,
+          "moment_relative_error": 0.00010292847877728012,
+          "moment_absolute_error": 0.00042732664971531156,
+          "polynomial_relative_error": 0.0002104781751003598,
+          "completion_relative_error": 0.2862270471978066,
+          "nodes": [
+            [
+              {
+                "real": 52.59940221049996,
+                "imag": 0.0
+              },
+              {
+                "real": -24.348678567457203,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": 0.19969736880254924,
+                "imag": 0.0
+              },
+              {
+                "real": 0.6998326723071071,
+                "imag": 0.0
+              }
+            ],
+            [
+              {
+                "real": -0.6885411556051603,
+                "imag": 0.0
+              },
+              {
+                "real": 0.21145455695383336,
+                "imag": 0.0
+              }
+            ]
+          ],
+          "weights": [
+            {
+              "real": 1.8746715414849873e-11,
+              "imag": 0.0
+            },
+            {
+              "real": 0.901076903407342,
+              "imag": 0.0
+            },
+            {
+              "real": 2.3990715313661033,
+              "imag": 0.0
+            }
+          ],
+          "effective_terms": 2,
+          "decomposition_verified": false
+        }
+      ]
+    }
+  ],
+  "quadratic_check": {
+    "exact_polynomial": "19*x**2/5 - 31*x*y/50 + 34*x*z/25 + 1137*y**2/1000 + 217*y*z/500 + 439*z**2/250",
+    "exact_quadratic_rank": 3,
+    "exact_quadratic_determinant": "33110239/5000000",
+    "independent_symbolic_expansion_error": 2.2004747454428076e-11,
+    "recovered_nodes": [
+      [
+        {
+          "real": -0.27493819890951404,
+          "imag": 0.0
+        },
+        {
+          "real": -0.7854709905773655,
+          "imag": 0.0
+        }
+      ],
+      [
+        {
+          "real": 0.6089968810397963,
+          "imag": 0.0
+        },
+        {
+          "real": 0.5927219140239381,
+          "imag": 0.0
+        }
+      ],
+      [
+        {
+          "real": -0.6614735975560847,
+          "imag": 0.0
+        },
+        {
+          "real": 0.6590593985873411,
+          "imag": 0.0
+        }
+      ]
+    ],
+    "recovered_weights": [
+      {
+        "real": 1.2001039113775254,
+        "imag": 0.0
+      },
+      {
+        "real": 1.369348643869092,
+        "imag": 0.0
+      },
+      {
+        "real": 1.2305474448019533,
+        "imag": 0.0
+      }
+    ]
+  },
+  "oracle_controls": [
+    {
+      "case": "linear_two_to_one",
+      "success": true,
+      "reason": "verified"
+    },
+    {
+      "case": "quadratic_four_to_three",
+      "success": true,
+      "reason": "verified"
+    },
+    {
+      "case": "cubic_two",
+      "success": true,
+      "reason": "verified"
+    },
+    {
+      "case": "cubic_three",
+      "success": true,
+      "reason": "verified"
+    },
+    {
+      "case": "quartic_three",
+      "success": true,
+      "reason": "verified"
+    },
+    {
+      "case": "quartic_four",
+      "success": true,
+      "reason": "verified"
+    },
+    {
+      "case": "shared_b_three",
+      "success": true,
+      "reason": "verified"
+    },
+    {
+      "case": "signed_three",
+      "success": true,
+      "reason": "verified"
+    },
+    {
+      "case": "complex_weights_two",
+      "success": true,
+      "reason": "verified"
+    },
+    {
+      "case": "close_nodes_three",
+      "success": true,
+      "reason": "verified"
+    }
+  ]
+}

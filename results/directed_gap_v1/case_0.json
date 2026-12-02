@@ -1,0 +1,173 @@
+{
+  "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_affine_balanced_i0014",
+  "archive_row": {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_affine_balanced_i0014",
+    "structure_class": "general_waring",
+    "degree": "5",
+    "true_m": "4",
+    "true_n": "4",
+    "true_nnz": "4",
+    "selected_m": "4",
+    "selected_n": "4",
+    "recovered_nnz": "13",
+    "success": "True",
+    "moment_residual": "1.9383648525818853e-09",
+    "polynomial_residual": "2.124574203700364e-09",
+    "runtime_seconds": "113.75045643001795",
+    "successful_grid_count": "1",
+    "support_recovery_evaluable": "False",
+    "support_recovered": "",
+    "node_match_error": "9.863015588881055",
+    "weight_match_error": "",
+    "message": "Selected successful grid (4, 4) from 11 candidates: Automatic initialization 5 selected: A nonempty sparse support was recovered and independently reconstructed within residual tolerance.",
+    "failure_reason": "",
+    "difficulty_class": "closer_linear_forms",
+    "replicate": "14",
+    "rank_lower_bound": "4",
+    "rank_gap": "9",
+    "certified_optimal": "False",
+    "scale_class": "",
+    "benchmark_layer": "G1",
+    "profile_id": "G1_closer_linear_forms_broad_affine_balanced",
+    "cost_class": "expensive",
+    "search_max_m": "4",
+    "search_max_n": "4",
+    "planted_term_count": "4",
+    "chart_compatible": "True",
+    "selected_grid_matches_matching_grid": "True",
+    "initial_n_starts": "8",
+    "retry_n_starts": "16",
+    "first_stage_success": "True",
+    "retry_executed": "False",
+    "final_success": "True",
+    "first_stage_runtime_seconds": "113.75045643001795",
+    "retry_runtime_seconds": ""
+  },
+  "degree": 5,
+  "lower_bound": 4,
+  "baseline_terms": 4,
+  "baseline_valid": {
+    "success": true,
+    "moment_absolute": 6.201855080410819e-14,
+    "moment_relative": 6.548539196384567e-14,
+    "polynomial_relative": 8.252788670740793e-14,
+    "terms": 4,
+    "reason": "verified"
+  },
+  "nodes": [
+    [
+      -2.908753588477372,
+      -1.226404464294111
+    ],
+    [
+      -2.9030422911478673,
+      -1.1590589071435746
+    ],
+    [
+      -2.796063599686251,
+      -1.8413646483357584
+    ],
+    [
+      1.1299545817374774,
+      -1.451971238223211
+    ]
+  ],
+  "weights": [
+    0.006787230291100542,
+    -0.005273038389222971,
+    0.001451120215821407,
+    0.0452505902731655
+  ],
+  "target": [
+    {
+      "real": 0.04821590239085409,
+      "imag": 0.0
+    },
+    {
+      "real": 0.04263916037295059,
+      "imag": 0.0
+    },
+    {
+      "real": -0.07058672447160703,
+      "imag": 0.0
+    },
+    {
+      "real": 0.08210702484721949,
+      "imag": 0.0
+    },
+    {
+      "real": -0.060300266188854555,
+      "imag": 0.0
+    },
+    {
+      "real": 0.1034429866513383,
+      "imag": 0.0
+    },
+    {
+      "real": -0.004464729178536825,
+      "imag": 0.0
+    },
+    {
+      "real": -0.12369813340687172,
+      "imag": 0.0
+    },
+    {
+      "real": 0.08490941529613835,
+      "imag": 0.0
+    },
+    {
+      "real": -0.15188440700627284,
+      "imag": 0.0
+    },
+    {
+      "real": 0.2738122880670033,
+      "imag": 0.0
+    },
+    {
+      "real": 0.01894489720311985,
+      "imag": 0.0
+    },
+    {
+      "real": 0.1869417870366531,
+      "imag": 0.0
+    },
+    {
+      "real": -0.11860332397939644,
+      "imag": 0.0
+    },
+    {
+      "real": 0.2236406238670786,
+      "imag": 0.0
+    },
+    {
+      "real": -0.49066904857563454,
+      "imag": 0.0
+    },
+    {
+      "real": -0.43220939462417524,
+      "imag": 0.0
+    },
+    {
+      "real": -0.04784222485258041,
+      "imag": 0.0
+    },
+    {
+      "real": -0.28441685343667816,
+      "imag": 0.0
+    },
+    {
+      "real": 0.16357707520721046,
+      "imag": 0.0
+    },
+    {
+      "real": -0.3305399682749235,
+      "imag": 0.0
+    }
+  ],
+  "baseline_seconds": 209.03719100000126,
+  "selected_grid": [
+    4,
+    4
+  ],
+  "success": true
+}

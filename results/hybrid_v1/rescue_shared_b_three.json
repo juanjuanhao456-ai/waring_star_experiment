@@ -1,0 +1,288 @@
+{
+  "case": {
+    "name": "shared_b_three",
+    "degree": 4,
+    "nodes": [
+      [
+        0.25,
+        -0.8
+      ],
+      [
+        0.25,
+        0.1
+      ],
+      [
+        0.25,
+        0.7
+      ]
+    ],
+    "weights": [
+      1.0,
+      0.7,
+      1.3
+    ],
+    "expected": 3
+  },
+  "summary": {
+    "case": "shared_b_three",
+    "available": 6,
+    "before_success": 3,
+    "after_success": 6,
+    "rescued": 3,
+    "target": 3
+  },
+  "attempts": [
+    {
+      "start": 0,
+      "available": true,
+      "before": {
+        "success": false,
+        "moment_absolute": 0.17853946441182317,
+        "moment_relative": 0.05171641351015823,
+        "polynomial_relative": 0.08999559101756945,
+        "terms": 3,
+        "reason": "residual_failed"
+      },
+      "after": {
+        "success": true,
+        "moment_absolute": 2.4018930131234083e-15,
+        "moment_relative": 6.957413739481579e-16,
+        "polynomial_relative": 5.710917305133924e-16,
+        "terms": 3,
+        "reason": "verified",
+        "nodes": [
+          [
+            0.24999999999999997,
+            -0.7928725101696509
+          ],
+          [
+            0.24999999999999997,
+            0.16796884321707625
+          ],
+          [
+            0.25,
+            0.7151863058059846
+          ]
+        ],
+        "weights": [
+          1.025130239012936,
+          0.7667924575471856,
+          1.2080773034398762
+        ],
+        "nfev": 6,
+        "optimizer_success": true,
+        "initial_projected_residual": 0.17853946441182308
+      }
+    },
+    {
+      "start": 1,
+      "available": true,
+      "before": {
+        "success": false,
+        "moment_absolute": 0.17287719454031633,
+        "moment_relative": 0.0500762590992236,
+        "polynomial_relative": 0.0871433191827264,
+        "terms": 3,
+        "reason": "residual_failed"
+      },
+      "after": {
+        "success": true,
+        "moment_absolute": 3.5713823630715154e-16,
+        "moment_relative": 1.0345000624929705e-16,
+        "polynomial_relative": 2.309779776702127e-16,
+        "terms": 3,
+        "reason": "verified",
+        "nodes": [
+          [
+            0.25,
+            -0.7933862148951378
+          ],
+          [
+            0.25,
+            0.16277587588145861
+          ],
+          [
+            0.24999999999999997,
+            0.7138638019668624
+          ]
+        ],
+        "weights": [
+          1.0233343901860603,
+          0.7606238663487301,
+          1.2160417434652098
+        ],
+        "nfev": 6,
+        "optimizer_success": true,
+        "initial_projected_residual": 0.1728771945403162
+      }
+    },
+    {
+      "start": 2,
+      "available": true,
+      "before": {
+        "success": false,
+        "moment_absolute": 0.1790801655852627,
+        "moment_relative": 0.051873035047940635,
+        "polynomial_relative": 0.09032292851231016,
+        "terms": 3,
+        "reason": "residual_failed"
+      },
+      "after": {
+        "success": true,
+        "moment_absolute": 1.790363214010534e-15,
+        "moment_relative": 5.186033497645754e-16,
+        "polynomial_relative": 8.127885188263599e-16,
+        "terms": 3,
+        "reason": "verified",
+        "nodes": [
+          [
+            0.24999999999999994,
+            -0.7927978665266769
+          ],
+          [
+            0.24999999999999958,
+            0.16872722542740437
+          ],
+          [
+            0.2499999999999999,
+            0.7153820475420992
+          ]
+        ],
+        "weights": [
+          1.0253909681368538,
+          0.7677094638830549,
+          1.2068995679800907
+        ],
+        "nfev": 6,
+        "optimizer_success": true,
+        "initial_projected_residual": 0.17908016558526269
+      }
+    },
+    {
+      "start": 3,
+      "available": true,
+      "before": {
+        "success": true,
+        "moment_absolute": 1.352791571917601e-09,
+        "moment_relative": 3.9185470034217623e-10,
+        "polynomial_relative": 1.0503076146508492e-09,
+        "terms": 3,
+        "reason": "verified"
+      },
+      "after": {
+        "success": true,
+        "moment_absolute": 4.009330261009311e-15,
+        "moment_relative": 1.161357699600096e-15,
+        "polynomial_relative": 1.3731389411848078e-15,
+        "terms": 3,
+        "reason": "verified",
+        "nodes": [
+          [
+            0.25,
+            -0.7497487543929133
+          ],
+          [
+            0.24999999999999997,
+            0.5567820275986042
+          ],
+          [
+            0.25000000000000033,
+            1.615035943254746
+          ]
+        ],
+        "weights": [
+          1.1621787114505655,
+          1.8112906256582153,
+          0.026530662891222145
+        ],
+        "nfev": 2,
+        "optimizer_success": true,
+        "initial_projected_residual": 1.3527915546672931e-09
+      }
+    },
+    {
+      "start": 4,
+      "available": true,
+      "before": {
+        "success": true,
+        "moment_absolute": 3.0536731729908003e-09,
+        "moment_relative": 8.845384691812211e-10,
+        "polynomial_relative": 2.308219234294639e-09,
+        "terms": 3,
+        "reason": "verified"
+      },
+      "after": {
+        "success": true,
+        "moment_absolute": 3.0299839782875447e-15,
+        "moment_relative": 8.776765678473495e-16,
+        "polynomial_relative": 9.1565816060478e-16,
+        "terms": 3,
+        "reason": "verified",
+        "nodes": [
+          [
+            0.25,
+            -0.746588381627571
+          ],
+          [
+            0.25000000000000006,
+            0.5659736523508936
+          ],
+          [
+            0.24999999999999942,
+            1.8511181144719167
+          ]
+        ],
+        "weights": [
+          1.170787219454876,
+          1.814576373802214,
+          0.01463640674291048
+        ],
+        "nfev": 2,
+        "optimizer_success": true,
+        "initial_projected_residual": 3.0536731774327622e-09
+      }
+    },
+    {
+      "start": 5,
+      "available": true,
+      "before": {
+        "success": true,
+        "moment_absolute": 5.22304179345171e-09,
+        "moment_relative": 1.5129259520344987e-09,
+        "polynomial_relative": 3.840309336912622e-09,
+        "terms": 3,
+        "reason": "verified"
+      },
+      "after": {
+        "success": true,
+        "moment_absolute": 4.106249338887026e-15,
+        "moment_relative": 1.1894316446242933e-15,
+        "polynomial_relative": 1.223656287591265e-15,
+        "terms": 3,
+        "reason": "verified",
+        "nodes": [
+          [
+            0.25,
+            -0.7443588209767353
+          ],
+          [
+            0.24999999999999997,
+            0.5714794350578148
+          ],
+          [
+            0.2500000000000004,
+            2.05353215431206
+          ]
+        ],
+        "weights": [
+          1.1767125896062736,
+          1.813891566098138,
+          0.00939584429559162
+        ],
+        "nfev": 2,
+        "optimizer_success": true,
+        "initial_projected_residual": 5.223041806556001e-09
+      }
+    }
+  ]
+}

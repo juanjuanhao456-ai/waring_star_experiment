@@ -1,0 +1,1617 @@
+[
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_compact_isotropic_i0000",
+    "case_seed": 10988995050396467800,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 0,
+    "known_only_success": true,
+    "known_only_error": 1.1668788333546793e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.00591790000180481,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_standard_isotropic_i0001",
+    "case_seed": 17511599623136962800,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 1,
+    "known_only_success": true,
+    "known_only_error": 1.7258414015936162e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.006234699998458382,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_broad_isotropic_i0002",
+    "case_seed": 5254500006384639458,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 2,
+    "known_only_success": true,
+    "known_only_error": 7.01263332640333e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004476800000702497,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_compact_affine_balanced_i0003",
+    "case_seed": 14357514173706011307,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 3,
+    "known_only_success": true,
+    "known_only_error": 4.6520166296766136e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.007099900001776405,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_standard_affine_balanced_i0004",
+    "case_seed": 13885340907603607746,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 4,
+    "known_only_success": true,
+    "known_only_error": 6.302515593160383e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0030864000000292435,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_broad_affine_balanced_i0005",
+    "case_seed": 9898789309154380373,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 5,
+    "known_only_success": true,
+    "known_only_error": 8.485441721243885e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0036269000011088792,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_compact_anisotropic_i0006",
+    "case_seed": 8178547949853848285,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 6,
+    "known_only_success": true,
+    "known_only_error": 7.981631123207033e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0034304000000702217,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_standard_anisotropic_i0007",
+    "case_seed": 17943924014606075307,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 7,
+    "known_only_success": true,
+    "known_only_error": 1.3074539810784512e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.002981300000101328,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_broad_anisotropic_i0008",
+    "case_seed": 12060409409744681684,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 8,
+    "known_only_success": true,
+    "known_only_error": 1.3483674660381008e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0029797999995935243,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_compact_isotropic_i0009",
+    "case_seed": 7303656339393463684,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 9,
+    "known_only_success": true,
+    "known_only_error": 6.335278352990712e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0030323000028147362,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_standard_isotropic_i0010",
+    "case_seed": 5706375866263512553,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 10,
+    "known_only_success": true,
+    "known_only_error": 2.7123639170732165e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0028925999977218453,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_broad_isotropic_i0011",
+    "case_seed": 7760082298656484630,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 11,
+    "known_only_success": true,
+    "known_only_error": 1.987669080522909e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0032696999987820163,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_compact_affine_balanced_i0012",
+    "case_seed": 17059302761135473000,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 12,
+    "known_only_success": true,
+    "known_only_error": 7.185539113364528e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004386800002976088,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_standard_affine_balanced_i0013",
+    "case_seed": 13355492756101595085,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 13,
+    "known_only_success": true,
+    "known_only_error": 7.65368571168417e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004313299999921583,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_broad_affine_balanced_i0014",
+    "case_seed": 10949907397072597066,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 14,
+    "known_only_success": true,
+    "known_only_error": 2.058845463118375e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.00297340000179247,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_compact_anisotropic_i0015",
+    "case_seed": 838314799125865626,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 15,
+    "known_only_success": true,
+    "known_only_error": 1.074129088339009e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.002940799997304566,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_standard_anisotropic_i0016",
+    "case_seed": 11468433241621403962,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 16,
+    "known_only_success": true,
+    "known_only_error": 4.1369257385547066e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0036590000017895363,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_broad_anisotropic_i0017",
+    "case_seed": 13219563081820311529,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 17,
+    "known_only_success": true,
+    "known_only_error": 2.7528637418564927e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.00301690000196686,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_compact_isotropic_i0018",
+    "case_seed": 1571563221512150138,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 18,
+    "known_only_success": true,
+    "known_only_error": 6.740772602925627e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0029179000011936296,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_standard_isotropic_i0019",
+    "case_seed": 7589358502740612594,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 19,
+    "known_only_success": true,
+    "known_only_error": 7.662758353822097e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0029228999992483296,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_broad_isotropic_i0020",
+    "case_seed": 12155285340174578107,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 20,
+    "known_only_success": true,
+    "known_only_error": 1.936272825280962e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.00355660000059288,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_compact_affine_balanced_i0021",
+    "case_seed": 801119768974503584,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 21,
+    "known_only_success": true,
+    "known_only_error": 8.399019985536688e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003057599999010563,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_standard_affine_balanced_i0022",
+    "case_seed": 18376712701948325672,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 22,
+    "known_only_success": true,
+    "known_only_error": 2.0517902115708715e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.00293470000178786,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_broad_affine_balanced_i0023",
+    "case_seed": 16446767549002204460,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 23,
+    "known_only_success": true,
+    "known_only_error": 2.944038508113869e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0034149999992223457,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_compact_anisotropic_i0024",
+    "case_seed": 7761364141841890462,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 24,
+    "known_only_success": true,
+    "known_only_error": 3.301201291138469e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0036547999989124946,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_standard_anisotropic_i0025",
+    "case_seed": 17856590407372611644,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 25,
+    "known_only_success": true,
+    "known_only_error": 1.6788221748593545e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003034499997738749,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_broad_anisotropic_i0026",
+    "case_seed": 11536056540717617135,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 26,
+    "known_only_success": true,
+    "known_only_error": 1.5148027978050575e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0036359000005177222,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_compact_isotropic_i0027",
+    "case_seed": 9019234582889224118,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 27,
+    "known_only_success": true,
+    "known_only_error": 9.533524105133512e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003828500000963686,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_standard_isotropic_i0028",
+    "case_seed": 14738298018812152229,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 28,
+    "known_only_success": true,
+    "known_only_error": 2.4758950277828326e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004019899999548215,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_normal_broad_isotropic_i0029",
+    "case_seed": 14013623643151583478,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "normal",
+    "replicate": 29,
+    "known_only_success": true,
+    "known_only_error": 2.2080499506779116e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003586499999073567,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_isotropic_i0000",
+    "case_seed": 7652907772679518396,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 0,
+    "known_only_success": true,
+    "known_only_error": 1.3891722044993555e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.009686999997938983,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_isotropic_i0001",
+    "case_seed": 9564599476415645218,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 1,
+    "known_only_success": true,
+    "known_only_error": 4.82144466035354e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0033951000004890375,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_isotropic_i0002",
+    "case_seed": 2333450731983416464,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 2,
+    "known_only_success": true,
+    "known_only_error": 3.807066168981412e-13,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0040063999986159615,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_affine_balanced_i0003",
+    "case_seed": 240018215950484055,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 3,
+    "known_only_success": true,
+    "known_only_error": 8.460939193474756e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0035547999978007283,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_affine_balanced_i0004",
+    "case_seed": 7236405967249296956,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 4,
+    "known_only_success": true,
+    "known_only_error": 3.075264334788817e-13,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0031531999993603677,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_affine_balanced_i0005",
+    "case_seed": 9699282257695957315,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 5,
+    "known_only_success": true,
+    "known_only_error": 1.8229631168997845e-13,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0030041999998502433,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_anisotropic_i0006",
+    "case_seed": 7992349253543263055,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 6,
+    "known_only_success": true,
+    "known_only_error": 2.984897033240943e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004443800000444753,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_anisotropic_i0007",
+    "case_seed": 1463749654230015343,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 7,
+    "known_only_success": true,
+    "known_only_error": 2.3569745427891442e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0030922000005375594,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_anisotropic_i0008",
+    "case_seed": 17794196911751299635,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 8,
+    "known_only_success": true,
+    "known_only_error": 7.504557565623622e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0031799000025785062,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_isotropic_i0009",
+    "case_seed": 3218025040373329921,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 9,
+    "known_only_success": true,
+    "known_only_error": 1.1021167622803619e-13,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003220899998268578,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_isotropic_i0010",
+    "case_seed": 5154483412640461108,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 10,
+    "known_only_success": true,
+    "known_only_error": 1.4118365312491548e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.005093200001283549,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_isotropic_i0011",
+    "case_seed": 1700158637896711625,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 11,
+    "known_only_success": true,
+    "known_only_error": 6.955710997805295e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.005720199998904718,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_affine_balanced_i0012",
+    "case_seed": 3259758707596389771,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 12,
+    "known_only_success": true,
+    "known_only_error": 4.831677605578295e-13,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.005122799997479888,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_affine_balanced_i0013",
+    "case_seed": 17546728903123800022,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 13,
+    "known_only_success": true,
+    "known_only_error": 7.088209065909228e-13,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004114499999559484,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_affine_balanced_i0014",
+    "case_seed": 1105165952046141065,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 14,
+    "known_only_success": true,
+    "known_only_error": 4.242529418152783e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004505400000198279,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_anisotropic_i0015",
+    "case_seed": 9839745726952615608,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 15,
+    "known_only_success": true,
+    "known_only_error": 1.3889992425995103e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0033494999988761265,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_anisotropic_i0016",
+    "case_seed": 556859003355237596,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 16,
+    "known_only_success": true,
+    "known_only_error": 1.0067202323466013e-13,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0030245999987528194,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_anisotropic_i0017",
+    "case_seed": 3889265831421478453,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 17,
+    "known_only_success": true,
+    "known_only_error": 2.3895340255777515e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003938199999538483,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_isotropic_i0018",
+    "case_seed": 10980175641387870361,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 18,
+    "known_only_success": true,
+    "known_only_error": 5.730934663064988e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0038028999988455325,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_isotropic_i0019",
+    "case_seed": 17203353531240209129,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 19,
+    "known_only_success": true,
+    "known_only_error": 6.54705567872348e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0035246999977971427,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_isotropic_i0020",
+    "case_seed": 9166429191615582258,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 20,
+    "known_only_success": true,
+    "known_only_error": 1.1115271915593212e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0030566999994334765,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_affine_balanced_i0021",
+    "case_seed": 676296009096282080,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 21,
+    "known_only_success": true,
+    "known_only_error": 2.2571564631617804e-13,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.00389050000012503,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_affine_balanced_i0022",
+    "case_seed": 1616760172519467574,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 22,
+    "known_only_success": true,
+    "known_only_error": 8.801083520904973e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0032284000008075964,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_affine_balanced_i0023",
+    "case_seed": 7066502766783308780,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 23,
+    "known_only_success": true,
+    "known_only_error": 1.247753096197541e-13,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003037200000107987,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_anisotropic_i0024",
+    "case_seed": 8193641884388115499,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 24,
+    "known_only_success": true,
+    "known_only_error": 1.6855068464285965e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0029321000001800712,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_anisotropic_i0025",
+    "case_seed": 16016359719120010767,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 25,
+    "known_only_success": true,
+    "known_only_error": 2.5387870420802046e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004425700000865618,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_anisotropic_i0026",
+    "case_seed": 16017933663474771179,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 26,
+    "known_only_success": true,
+    "known_only_error": 2.876245805885924e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003037200000107987,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_isotropic_i0027",
+    "case_seed": 4726640797944147348,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 27,
+    "known_only_success": true,
+    "known_only_error": 1.4937273685086918e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003025299996807007,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_isotropic_i0028",
+    "case_seed": 6404474468462350119,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 28,
+    "known_only_success": true,
+    "known_only_error": 1.108426178690611e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.006711300000461051,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_isotropic_i0029",
+    "case_seed": 11563635980811441988,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 29,
+    "known_only_success": true,
+    "known_only_error": 3.3027596165038577e-13,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003670799997053109,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_affine_balanced_i0030",
+    "case_seed": 7449719798826979285,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 30,
+    "known_only_success": true,
+    "known_only_error": 4.108148336061726e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0036992999994254205,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_affine_balanced_i0031",
+    "case_seed": 14231168980210137230,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 31,
+    "known_only_success": true,
+    "known_only_error": 1.7649072603019007e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0057197999994968995,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_affine_balanced_i0032",
+    "case_seed": 398196897421401841,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 32,
+    "known_only_success": true,
+    "known_only_error": 1.5701936609978245e-12,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004472600001463434,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_anisotropic_i0033",
+    "case_seed": 18155105383573946518,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 33,
+    "known_only_success": true,
+    "known_only_error": 1.5366460722696117e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.005454899997857865,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_anisotropic_i0034",
+    "case_seed": 6278561719984248852,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 34,
+    "known_only_success": true,
+    "known_only_error": 1.1378206124548172e-13,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0054955999985395465,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_broad_anisotropic_i0035",
+    "case_seed": 17660666251948883648,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 35,
+    "known_only_success": true,
+    "known_only_error": 2.154141464984768e-13,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.005389899997680914,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_compact_isotropic_i0036",
+    "case_seed": 1598832911731299399,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 36,
+    "known_only_success": true,
+    "known_only_error": 3.9330629535901285e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004890100000920938,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_closer_linear_forms_standard_isotropic_i0037",
+    "case_seed": 501206036086761129,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "closer_linear_forms",
+    "replicate": 37,
+    "known_only_success": true,
+    "known_only_error": 2.734821572018868e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0034367000007478055,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_compact_isotropic_i0000",
+    "case_seed": 10229410878646643363,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 0,
+    "known_only_success": true,
+    "known_only_error": 7.016902593472614e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.006729300002916716,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_standard_isotropic_i0001",
+    "case_seed": 16310900249857203656,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 1,
+    "known_only_success": true,
+    "known_only_error": 4.830611199248132e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003441900000325404,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_broad_isotropic_i0002",
+    "case_seed": 18234222866622474470,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 2,
+    "known_only_success": true,
+    "known_only_error": 1.965479449073217e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.002969699999084696,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_compact_affine_balanced_i0003",
+    "case_seed": 671050606646555628,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 3,
+    "known_only_success": true,
+    "known_only_error": 6.282469917825631e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.005240200000116602,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_standard_affine_balanced_i0004",
+    "case_seed": 1642768734066352107,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 4,
+    "known_only_success": true,
+    "known_only_error": 6.117094396297507e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0030375999995158054,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_broad_affine_balanced_i0005",
+    "case_seed": 16937920263998961377,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 5,
+    "known_only_success": true,
+    "known_only_error": 1.5404777259280725e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0029347999989113305,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_compact_anisotropic_i0006",
+    "case_seed": 6142564721998505662,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 6,
+    "known_only_success": true,
+    "known_only_error": 1.0224653250170209e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004810899998119567,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_standard_anisotropic_i0007",
+    "case_seed": 1969683958905879978,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 7,
+    "known_only_success": true,
+    "known_only_error": 1.2727733023013694e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003444500001933193,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_broad_anisotropic_i0008",
+    "case_seed": 16208070122432079542,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 8,
+    "known_only_success": true,
+    "known_only_error": 4.089672425419244e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0038536000029125717,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_compact_isotropic_i0009",
+    "case_seed": 2391823522301441080,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 9,
+    "known_only_success": true,
+    "known_only_error": 4.891395437143835e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.005230299997492693,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_standard_isotropic_i0010",
+    "case_seed": 6854316787723874909,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 10,
+    "known_only_success": true,
+    "known_only_error": 1.0431354226052927e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.005951199997070944,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_broad_isotropic_i0011",
+    "case_seed": 4434745955774869407,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 11,
+    "known_only_success": true,
+    "known_only_error": 7.376256318486447e-14,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.006234000000404194,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_compact_affine_balanced_i0012",
+    "case_seed": 4387012101508437103,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 12,
+    "known_only_success": true,
+    "known_only_error": 5.593970445244222e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004376000000775093,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_standard_affine_balanced_i0013",
+    "case_seed": 6239039200508148732,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 13,
+    "known_only_success": true,
+    "known_only_error": 8.378308977779646e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004416899999341695,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_broad_affine_balanced_i0014",
+    "case_seed": 16376427605227087927,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 14,
+    "known_only_success": true,
+    "known_only_error": 9.546461386280269e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.005211700001382269,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_compact_anisotropic_i0015",
+    "case_seed": 1815239331468761914,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 15,
+    "known_only_success": true,
+    "known_only_error": 1.9690234461344723e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.003193000000464963,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_standard_anisotropic_i0016",
+    "case_seed": 17193006694943584869,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 16,
+    "known_only_success": true,
+    "known_only_error": 9.732516184660202e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004625199999281904,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_broad_anisotropic_i0017",
+    "case_seed": 5512975653971793657,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 17,
+    "known_only_success": true,
+    "known_only_error": 3.8527246840596637e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004171099997620331,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_compact_isotropic_i0018",
+    "case_seed": 7614711850497245562,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 18,
+    "known_only_success": true,
+    "known_only_error": 2.1303989693284406e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0032833000004757196,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_standard_isotropic_i0019",
+    "case_seed": 14506808900933598233,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 19,
+    "known_only_success": true,
+    "known_only_error": 1.2467382924187964e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.005704999999579741,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_broad_isotropic_i0020",
+    "case_seed": 5425850167148458427,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 20,
+    "known_only_success": true,
+    "known_only_error": 3.362773687971389e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.005535000000236323,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_compact_affine_balanced_i0021",
+    "case_seed": 12889785208775972234,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 21,
+    "known_only_success": true,
+    "known_only_error": 8.714920476019394e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0032195999992836732,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_standard_affine_balanced_i0022",
+    "case_seed": 3177066135290712408,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 22,
+    "known_only_success": true,
+    "known_only_error": 2.854973536095654e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0031643000002077315,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_broad_affine_balanced_i0023",
+    "case_seed": 8699432263060759235,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 23,
+    "known_only_success": true,
+    "known_only_error": 4.825647550648055e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0038954000010562595,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_compact_anisotropic_i0024",
+    "case_seed": 974814250449182947,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 24,
+    "known_only_success": true,
+    "known_only_error": 5.468503501068918e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.004626900001312606,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_standard_anisotropic_i0025",
+    "case_seed": 11068530641154994963,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 25,
+    "known_only_success": true,
+    "known_only_error": 1.8755467545401403e-15,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.00436739999713609,
+    "archive_grid": [
+      4,
+      4
+    ]
+  },
+  {
+    "case_id": "dv5000_v1_G1_d05_r04_weight_imbalance_broad_anisotropic_i0026",
+    "case_seed": 16354505588097340426,
+    "degree": 5,
+    "planted": 4,
+    "lb": 4,
+    "difficulty": "weight_imbalance",
+    "replicate": 26,
+    "known_only_success": true,
+    "known_only_error": 9.464517307668333e-16,
+    "recovery_reason": "reconstruction_or_structure_failed",
+    "seconds": 0.0030512000012095086,
+    "archive_grid": [
+      4,
+      4
+    ]
+  }
+]

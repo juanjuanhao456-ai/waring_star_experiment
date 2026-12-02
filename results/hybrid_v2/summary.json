@@ -1,0 +1,410 @@
+[
+  {
+    "index": 0,
+    "degree": 3,
+    "planted_terms": 3,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 3,
+    "baseline_seconds": 5.817206600011559,
+    "validation": {
+      "success": true,
+      "moment_absolute": 1.723565913588858e-11,
+      "moment_relative": 7.0006097504177414e-12,
+      "polynomial_relative": 1.1903354836835043e-11,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 1,
+    "degree": 3,
+    "planted_terms": 4,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 4,
+    "baseline_seconds": 54.18598430001293,
+    "validation": {
+      "success": true,
+      "moment_absolute": 8.309631827591803e-15,
+      "moment_relative": 1.8789791256576084e-15,
+      "polynomial_relative": 2.082401526582449e-15,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 2,
+    "degree": 4,
+    "planted_terms": 3,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 3,
+    "baseline_seconds": 16.293700499998522,
+    "validation": {
+      "success": true,
+      "moment_absolute": 1.0966466149723643e-12,
+      "moment_relative": 6.610352970617933e-13,
+      "polynomial_relative": 9.67409130346447e-13,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 3,
+    "degree": 4,
+    "planted_terms": 4,
+    "lower_bound": 4,
+    "original_success": true,
+    "original_terms": 4,
+    "baseline_seconds": 95.05289540000376,
+    "validation": {
+      "success": true,
+      "moment_absolute": 1.935203307173385e-13,
+      "moment_relative": 4.3411074098535515e-14,
+      "polynomial_relative": 1.177258248014495e-13,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 4,
+    "degree": 3,
+    "planted_terms": 3,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 3,
+    "baseline_seconds": 17.296938500003307,
+    "validation": {
+      "success": true,
+      "moment_absolute": 3.594575563009711e-14,
+      "moment_relative": 1.2317544597995636e-14,
+      "polynomial_relative": 1.317125938157999e-14,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 5,
+    "degree": 3,
+    "planted_terms": 4,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 4,
+    "baseline_seconds": 45.26606369999354,
+    "validation": {
+      "success": true,
+      "moment_absolute": 1.0623534945633305e-15,
+      "moment_relative": 3.264280744636775e-16,
+      "polynomial_relative": 2.4155762253351294e-16,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 6,
+    "degree": 4,
+    "planted_terms": 3,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 3,
+    "baseline_seconds": 20.397218600002816,
+    "validation": {
+      "success": true,
+      "moment_absolute": 7.124163689037905e-14,
+      "moment_relative": 1.3859313553503998e-14,
+      "polynomial_relative": 1.1538818538682412e-14,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 7,
+    "degree": 4,
+    "planted_terms": 4,
+    "lower_bound": 4,
+    "original_success": true,
+    "original_terms": 4,
+    "baseline_seconds": 109.92119860000093,
+    "validation": {
+      "success": true,
+      "moment_absolute": 2.3606743256755056e-12,
+      "moment_relative": 4.292589050716302e-13,
+      "polynomial_relative": 8.813354822244945e-13,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 8,
+    "degree": 3,
+    "planted_terms": 3,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 3,
+    "baseline_seconds": 8.825781000006828,
+    "validation": {
+      "success": true,
+      "moment_absolute": 2.6732165661788733e-09,
+      "moment_relative": 2.472864418881595e-09,
+      "polynomial_relative": 3.3723753558113757e-09,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 9,
+    "degree": 3,
+    "planted_terms": 4,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 4,
+    "baseline_seconds": 63.19480339999427,
+    "validation": {
+      "success": true,
+      "moment_absolute": 7.101197710237328e-15,
+      "moment_relative": 1.2538407219221938e-15,
+      "polynomial_relative": 1.3587538190237688e-15,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 10,
+    "degree": 4,
+    "planted_terms": 3,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 3,
+    "baseline_seconds": 16.979980099989916,
+    "validation": {
+      "success": true,
+      "moment_absolute": 2.3499685538095343e-13,
+      "moment_relative": 6.31961931012173e-14,
+      "polynomial_relative": 9.012404535911814e-14,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 11,
+    "degree": 4,
+    "planted_terms": 4,
+    "lower_bound": 4,
+    "original_success": true,
+    "original_terms": 4,
+    "baseline_seconds": 63.30217260000063,
+    "validation": {
+      "success": true,
+      "moment_absolute": 1.4693374203775077e-11,
+      "moment_relative": 4.208724029062707e-12,
+      "polynomial_relative": 6.5582201344102574e-12,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 12,
+    "degree": 3,
+    "planted_terms": 3,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 3,
+    "baseline_seconds": 4.70394629999646,
+    "validation": {
+      "success": true,
+      "moment_absolute": 4.2143941640946424e-12,
+      "moment_relative": 1.027221990489187e-12,
+      "polynomial_relative": 1.2123186385081418e-12,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 13,
+    "degree": 3,
+    "planted_terms": 4,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 4,
+    "baseline_seconds": 46.12521620000189,
+    "validation": {
+      "success": true,
+      "moment_absolute": 3.765767832263707e-15,
+      "moment_relative": 7.647692291092047e-16,
+      "polynomial_relative": 1.2592457377749913e-15,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 14,
+    "degree": 4,
+    "planted_terms": 3,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 3,
+    "baseline_seconds": 5.318973699992057,
+    "validation": {
+      "success": true,
+      "moment_absolute": 4.157544582381134e-14,
+      "moment_relative": 1.7642238732047725e-14,
+      "polynomial_relative": 2.261206646992566e-14,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 15,
+    "degree": 4,
+    "planted_terms": 4,
+    "lower_bound": 4,
+    "original_success": true,
+    "original_terms": 4,
+    "baseline_seconds": 99.29473729999154,
+    "validation": {
+      "success": true,
+      "moment_absolute": 2.368837159022682e-15,
+      "moment_relative": 5.020674352245846e-16,
+      "polynomial_relative": 5.622068673094985e-16,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 16,
+    "degree": 3,
+    "planted_terms": 3,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 3,
+    "baseline_seconds": 10.859642399998847,
+    "validation": {
+      "success": true,
+      "moment_absolute": 7.966255867622975e-13,
+      "moment_relative": 1.9243069953301887e-13,
+      "polynomial_relative": 2.239223464933938e-13,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 17,
+    "degree": 3,
+    "planted_terms": 4,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 4,
+    "baseline_seconds": 68.04926089999208,
+    "validation": {
+      "success": true,
+      "moment_absolute": 2.2728346717445275e-15,
+      "moment_relative": 1.0856300668380613e-15,
+      "polynomial_relative": 1.6661995135657894e-15,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 18,
+    "degree": 4,
+    "planted_terms": 3,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 3,
+    "baseline_seconds": 7.1812731999962125,
+    "validation": {
+      "success": true,
+      "moment_absolute": 8.764007046957054e-15,
+      "moment_relative": 2.1794810663374847e-15,
+      "polynomial_relative": 2.316949714293494e-15,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 19,
+    "degree": 4,
+    "planted_terms": 4,
+    "lower_bound": 4,
+    "original_success": true,
+    "original_terms": 4,
+    "baseline_seconds": 39.890317800003686,
+    "validation": {
+      "success": true,
+      "moment_absolute": 5.666013715918778e-15,
+      "moment_relative": 9.932055788944669e-16,
+      "polynomial_relative": 1.7303899006961075e-15,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 20,
+    "degree": 3,
+    "planted_terms": 3,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 3,
+    "baseline_seconds": 8.415334799996344,
+    "validation": {
+      "success": true,
+      "moment_absolute": 1.234488783882772e-13,
+      "moment_relative": 4.2553696380726155e-14,
+      "polynomial_relative": 5.36449297127429e-14,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 21,
+    "degree": 3,
+    "planted_terms": 4,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 4,
+    "baseline_seconds": 50.939597299991874,
+    "validation": {
+      "success": true,
+      "moment_absolute": 1.9181492553389518e-15,
+      "moment_relative": 4.563041652967014e-16,
+      "polynomial_relative": 6.435768446560884e-16,
+      "terms": 4,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 22,
+    "degree": 4,
+    "planted_terms": 3,
+    "lower_bound": 3,
+    "original_success": true,
+    "original_terms": 3,
+    "baseline_seconds": 6.194992999997339,
+    "validation": {
+      "success": true,
+      "moment_absolute": 1.6868578850909685e-10,
+      "moment_relative": 6.128716276330505e-11,
+      "polynomial_relative": 1.4076218511835528e-10,
+      "terms": 3,
+      "reason": "verified"
+    }
+  },
+  {
+    "index": 23,
+    "degree": 4,
+    "planted_terms": 4,
+    "lower_bound": 4,
+    "original_success": true,
+    "original_terms": 4,
+    "baseline_seconds": 76.21983469999395,
+    "validation": {
+      "success": true,
+      "moment_absolute": 6.98178606817798e-13,
+      "moment_relative": 2.1705153635453057e-13,
+      "polynomial_relative": 3.557610057723701e-13,
+      "terms": 4,
+      "reason": "verified"
+    }
+  }
+]

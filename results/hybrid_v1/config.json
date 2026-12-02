@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-13",
+  "stage_a": "all 60 saved pilot_v1 completions, no new initializations",
+  "stage_b_cases": 24,
+  "case_seed": "314159+index",
+  "original_seed": "271828+index",
+  "degree_planted_cycle": [
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "nodes": "uniform[-0.9,0.9]",
+  "weights": "uniform[0.4,1.5]; first weight negative when index%3==2",
+  "original": {
+    "max_m": 3,
+    "max_n": 3,
+    "n_starts": 1,
+    "optimizer_gtol": 1e-08,
+    "residual_tol": 1e-08,
+    "catalecticant_guided_pruning": true,
+    "adaptive_multistart": true
+  },
+  "hybrid": {
+    "target": "r-1 descending, stop on first unsuccessful target or numerical lower bound",
+    "completion_seed": "161803+index",
+    "starts": 3,
+    "checkpoints": [
+      0,
+      10,
+      50,
+      200,
+      1000
+    ],
+    "initial": "moments from verified original decomposition; perturb unknown moments only",
+    "vp": "original fixed-support implementation; k diagonal pairs; max_nfev=1000; gtol=1e-12",
+    "acceptance": "absolute moment error <=1e-8 AND ordinary coefficient relative error <=1e-8",
+    "failure": "preserve last verified result"
+  },
+  "interpretation": "exploratory, original uses restricted search budget; not a superiority test"
+}

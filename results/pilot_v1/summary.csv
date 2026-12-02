@@ -1,0 +1,11 @@
+﻿case,degree,supplied_terms,target_terms,catalecticant_lower_bound,hankel_order,unknown_moments,success,successes,starts,reduced_from_supplied,best_rank_tail,best_polynomial_error,best_moment_error,best_reason,oracle_recovery_success,below_target_success,below_target_excluded_by_lb,seconds
+linear_two_to_one,1,2,1,1,1,3,True,6,6,True,0.0,0.0,0.0,verified,False,,,0.04599009999947157
+quadratic_four_to_three,2,4,3,3,2,9,True,3,6,True,8.329244823894788e-12,2.2004738352445765e-11,2.2793359328879066e-11,verified,False,False,True,0.5539744999987306
+cubic_two,3,2,2,2,2,5,True,6,6,False,6.89201726680907e-12,3.485751270470452e-16,3.514101788602497e-16,verified,True,False,True,0.06825989999924786
+cubic_three,3,3,3,3,2,5,False,0,6,False,0.07203109744525564,1.5113811965892959e-15,1.2553028656480599e-15,reconstruction_or_structure_failed,True,False,True,0.9700661999959266
+quartic_three,4,3,3,3,3,13,True,3,6,False,8.82233298892785e-12,3.8774647373139766e-16,3.424878009290311e-16,verified,True,False,True,0.7575991999910912
+quartic_four,4,4,4,4,3,13,False,0,6,False,0.03847640011199438,0.07791443423228649,0.03273042602936052,reconstruction_or_structure_failed,True,False,True,1.4593842000031145
+shared_b_three,4,3,3,3,3,13,True,3,6,False,1.7509612337574326e-10,1.0503076146508492e-09,3.918546994526834e-10,verified,True,False,True,0.8476969000039389
+signed_three,4,3,3,3,3,13,True,6,6,False,6.949357886241444e-12,1.5620754984401927e-16,1.8588759883515348e-16,verified,True,False,True,0.10825369998929091
+complex_weights_two,3,2,2,2,2,5,True,6,6,False,6.892412784740663e-12,1.7865683809008088e-16,2.0918575792155253e-16,verified,True,False,True,0.07473760000721086
+close_nodes_three,4,3,3,3,3,13,False,0,6,False,5.10773011812472e-05,0.00021660945283479528,8.725396016474404e-05,reconstruction_or_structure_failed,True,False,True,1.3516113000077894

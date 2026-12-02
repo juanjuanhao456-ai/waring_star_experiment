@@ -1,0 +1,64 @@
+{
+  "cases": [
+    [
+      "archive",
+      0
+    ],
+    [
+      "archive",
+      3
+    ],
+    [
+      "restricted",
+      4
+    ],
+    [
+      "restricted",
+      8
+    ],
+    [
+      "restricted",
+      15
+    ],
+    [
+      "restricted",
+      19
+    ],
+    [
+      "strong",
+      1
+    ],
+    [
+      "strong",
+      5
+    ],
+    [
+      "strong",
+      9
+    ],
+    [
+      "strong",
+      13
+    ],
+    [
+      "strong",
+      17
+    ],
+    [
+      "strong",
+      21
+    ]
+  ],
+  "steps": [
+    0,
+    50,
+    200,
+    1000
+  ],
+  "random_repeats": 3,
+  "seed": 20261015,
+  "k": "original_terms - 1",
+  "controls": "same input solution, same observed coefficients, same recovery and VP budget",
+  "interpretation": "projection changes unknown moments only; random perturbations matched in Euclidean distance",
+  "acceptance": "original verify: absolute moments and relative ordinary coefficients <=1e-8"
+}

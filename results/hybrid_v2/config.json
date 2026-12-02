@@ -1,0 +1,12 @@
+{
+  "cases": 24,
+  "max_m": 4,
+  "max_n": 4,
+  "n_starts": 8,
+  "gtol": 1e-08,
+  "adaptive": true,
+  "guided": true,
+  "baseline_timeout_seconds": 120,
+  "extension_timeout_seconds": 120,
+  "description": "same 24 previous cases; independent hybrid and direct deletion VP arms; not equal compute budgets"
+}

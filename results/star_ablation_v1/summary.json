@@ -1,0 +1,344 @@
+[
+  {
+    "group": "archive",
+    "index": 0,
+    "R": 5,
+    "k": 4,
+    "success": [
+      [
+        "projection",
+        0
+      ],
+      [
+        "random_0",
+        200
+      ],
+      [
+        "random_0",
+        1000
+      ]
+    ]
+  },
+  {
+    "group": "archive",
+    "index": 3,
+    "R": 4,
+    "k": 3,
+    "success": [
+      [
+        "projection",
+        0
+      ],
+      [
+        "projection",
+        50
+      ],
+      [
+        "projection",
+        200
+      ],
+      [
+        "projection",
+        1000
+      ],
+      [
+        "random_0",
+        50
+      ],
+      [
+        "random_1",
+        50
+      ],
+      [
+        "random_2",
+        50
+      ],
+      [
+        "random_0",
+        200
+      ],
+      [
+        "random_1",
+        200
+      ],
+      [
+        "random_2",
+        200
+      ],
+      [
+        "random_0",
+        1000
+      ],
+      [
+        "random_1",
+        1000
+      ],
+      [
+        "random_2",
+        1000
+      ]
+    ]
+  },
+  {
+    "group": "restricted",
+    "index": 4,
+    "R": 5,
+    "k": 4,
+    "success": [
+      [
+        "projection",
+        0
+      ],
+      [
+        "projection",
+        50
+      ],
+      [
+        "projection",
+        200
+      ],
+      [
+        "projection",
+        1000
+      ],
+      [
+        "random_0",
+        50
+      ],
+      [
+        "random_1",
+        50
+      ],
+      [
+        "random_2",
+        50
+      ],
+      [
+        "random_0",
+        200
+      ],
+      [
+        "random_1",
+        200
+      ],
+      [
+        "random_2",
+        200
+      ],
+      [
+        "random_0",
+        1000
+      ],
+      [
+        "random_1",
+        1000
+      ],
+      [
+        "random_2",
+        1000
+      ]
+    ]
+  },
+  {
+    "group": "restricted",
+    "index": 8,
+    "R": 5,
+    "k": 4,
+    "success": [
+      [
+        "projection",
+        1000
+      ],
+      [
+        "random_0",
+        50
+      ],
+      [
+        "random_2",
+        50
+      ],
+      [
+        "random_0",
+        200
+      ],
+      [
+        "random_1",
+        200
+      ],
+      [
+        "random_2",
+        200
+      ],
+      [
+        "random_0",
+        1000
+      ],
+      [
+        "random_2",
+        1000
+      ]
+    ]
+  },
+  {
+    "group": "restricted",
+    "index": 15,
+    "R": 9,
+    "k": 8,
+    "success": [
+      [
+        "projection",
+        0
+      ],
+      [
+        "projection",
+        50
+      ],
+      [
+        "projection",
+        200
+      ],
+      [
+        "projection",
+        1000
+      ],
+      [
+        "random_0",
+        50
+      ],
+      [
+        "random_1",
+        50
+      ],
+      [
+        "random_2",
+        50
+      ],
+      [
+        "random_0",
+        200
+      ],
+      [
+        "random_1",
+        200
+      ],
+      [
+        "random_2",
+        200
+      ],
+      [
+        "random_0",
+        1000
+      ],
+      [
+        "random_1",
+        1000
+      ],
+      [
+        "random_2",
+        1000
+      ]
+    ]
+  },
+  {
+    "group": "restricted",
+    "index": 19,
+    "R": 9,
+    "k": 8,
+    "success": [
+      [
+        "projection",
+        0
+      ],
+      [
+        "projection",
+        50
+      ],
+      [
+        "projection",
+        200
+      ],
+      [
+        "projection",
+        1000
+      ],
+      [
+        "random_0",
+        50
+      ],
+      [
+        "random_1",
+        50
+      ],
+      [
+        "random_2",
+        50
+      ],
+      [
+        "random_0",
+        200
+      ],
+      [
+        "random_1",
+        200
+      ],
+      [
+        "random_2",
+        200
+      ],
+      [
+        "random_0",
+        1000
+      ],
+      [
+        "random_1",
+        1000
+      ],
+      [
+        "random_2",
+        1000
+      ]
+    ]
+  },
+  {
+    "group": "strong",
+    "index": 1,
+    "R": 4,
+    "k": 3,
+    "success": []
+  },
+  {
+    "group": "strong",
+    "index": 5,
+    "R": 4,
+    "k": 3,
+    "success": []
+  },
+  {
+    "group": "strong",
+    "index": 9,
+    "R": 4,
+    "k": 3,
+    "success": []
+  },
+  {
+    "group": "strong",
+    "index": 13,
+    "R": 4,
+    "k": 3,
+    "success": []
+  },
+  {
+    "group": "strong",
+    "index": 17,
+    "R": 4,
+    "k": 3,
+    "success": []
+  },
+  {
+    "group": "strong",
+    "index": 21,
+    "R": 4,
+    "k": 3,
+    "success": []
+  }
+]

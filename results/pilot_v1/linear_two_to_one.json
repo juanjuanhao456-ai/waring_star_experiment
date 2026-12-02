@@ -1,0 +1,801 @@
+{
+  "case": {
+    "name": "linear_two_to_one",
+    "degree": 1,
+    "nodes": [
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        -1
+      ]
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "expected": 1
+  },
+  "summary": {
+    "case": "linear_two_to_one",
+    "degree": 1,
+    "supplied_terms": 2,
+    "target_terms": 1,
+    "catalecticant_lower_bound": 1,
+    "hankel_order": 1,
+    "unknown_moments": 3,
+    "success": true,
+    "successes": 6,
+    "starts": 6,
+    "reduced_from_supplied": true,
+    "best_rank_tail": 0.0,
+    "best_polynomial_error": 0.0,
+    "best_moment_error": 0.0,
+    "best_reason": "verified",
+    "oracle_recovery_success": false,
+    "below_target_success": null,
+    "below_target_excluded_by_lb": null,
+    "seconds": 0.04599009999947157
+  },
+  "lower_bound_diagnostics": [
+    {
+      "p": 0,
+      "singular_values": [
+        1.0
+      ],
+      "tolerance": 1e-10,
+      "rank": 1
+    },
+    {
+      "p": 1,
+      "singular_values": [
+        1.0
+      ],
+      "tolerance": 1e-10,
+      "rank": 1
+    }
+  ],
+  "oracle_recovery": {
+    "success": false,
+    "reason": "interior_too_small_for_supplied_terms"
+  },
+  "attempts": [
+    {
+      "success": true,
+      "iterations": 0,
+      "relative_rank_tail": 0.0,
+      "known_max_error": 0.0,
+      "history": [
+        {
+          "iteration": 0,
+          "relative_rank_tail": 0.0
+        }
+      ],
+      "recovery": {
+        "success": true,
+        "reason": "verified",
+        "extended_singular_values": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "interior_singular_values": [
+          1.0
+        ],
+        "rank_tolerance": 1e-10,
+        "interior_rank_tolerance": 1e-10,
+        "extended_rank": 1,
+        "interior_rank": 1,
+        "basis": [
+          [
+            0,
+            0
+          ]
+        ],
+        "basis_condition": 1.0,
+        "commutator_relative": 0.0,
+        "joint_diagonalization_error": 0.0,
+        "node_imag_max": 0.0,
+        "weight_rank": 1,
+        "weight_singular_values": [
+          1.0
+        ],
+        "weight_rcond": 1e-12,
+        "moment_relative_error": 0.0,
+        "moment_absolute_error": 0.0,
+        "polynomial_relative_error": 0.0,
+        "completion_relative_error": 0.0,
+        "nodes": [
+          [
+            {
+              "real": 0.0,
+              "imag": 0.0
+            },
+            {
+              "real": 0.0,
+              "imag": 0.0
+            }
+          ]
+        ],
+        "weights": [
+          {
+            "real": 1.0,
+            "imag": 0.0
+          }
+        ],
+        "effective_terms": 1
+      },
+      "completed_moments": [
+        {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        }
+      ],
+      "start": 0,
+      "initial_moments": [
+        {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        }
+      ]
+    },
+    {
+      "success": true,
+      "iterations": 1,
+      "relative_rank_tail": 0.0,
+      "known_max_error": 0.0,
+      "history": [
+        {
+          "iteration": 0,
+          "relative_rank_tail": 0.12355490320563658
+        },
+        {
+          "iteration": 1,
+          "relative_rank_tail": 0.0
+        }
+      ],
+      "recovery": {
+        "success": true,
+        "reason": "verified",
+        "extended_singular_values": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "interior_singular_values": [
+          1.0
+        ],
+        "rank_tolerance": 1e-10,
+        "interior_rank_tolerance": 1e-10,
+        "extended_rank": 1,
+        "interior_rank": 1,
+        "basis": [
+          [
+            0,
+            0
+          ]
+        ],
+        "basis_condition": 1.0,
+        "commutator_relative": 0.0,
+        "joint_diagonalization_error": 0.0,
+        "node_imag_max": 0.0,
+        "weight_rank": 1,
+        "weight_singular_values": [
+          1.0
+        ],
+        "weight_rcond": 1e-12,
+        "moment_relative_error": 0.0,
+        "moment_absolute_error": 0.0,
+        "polynomial_relative_error": 0.0,
+        "completion_relative_error": 0.0,
+        "nodes": [
+          [
+            {
+              "real": 0.0,
+              "imag": 0.0
+            },
+            {
+              "real": 0.0,
+              "imag": 0.0
+            }
+          ]
+        ],
+        "weights": [
+          {
+            "real": 1.0,
+            "imag": 0.0
+          }
+        ],
+        "effective_terms": 1
+      },
+      "completed_moments": [
+        {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        }
+      ],
+      "start": 1,
+      "initial_moments": [
+        {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.11848923767742964,
+          "imag": 0.0
+        },
+        {
+          "real": -0.02241295035700648,
+          "imag": 0.0
+        },
+        {
+          "real": 0.021403079883783996,
+          "imag": 0.0
+        }
+      ]
+    },
+    {
+      "success": true,
+      "iterations": 1,
+      "relative_rank_tail": 0.0,
+      "known_max_error": 0.0,
+      "history": [
+        {
+          "iteration": 0,
+          "relative_rank_tail": 0.19407264971513372
+        },
+        {
+          "iteration": 1,
+          "relative_rank_tail": 0.0
+        }
+      ],
+      "recovery": {
+        "success": true,
+        "reason": "verified",
+        "extended_singular_values": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "interior_singular_values": [
+          1.0
+        ],
+        "rank_tolerance": 1e-10,
+        "interior_rank_tolerance": 1e-10,
+        "extended_rank": 1,
+        "interior_rank": 1,
+        "basis": [
+          [
+            0,
+            0
+          ]
+        ],
+        "basis_condition": 1.0,
+        "commutator_relative": 0.0,
+        "joint_diagonalization_error": 0.0,
+        "node_imag_max": 0.0,
+        "weight_rank": 1,
+        "weight_singular_values": [
+          1.0
+        ],
+        "weight_rcond": 1e-12,
+        "moment_relative_error": 0.0,
+        "moment_absolute_error": 0.0,
+        "polynomial_relative_error": 0.0,
+        "completion_relative_error": 0.0,
+        "nodes": [
+          [
+            {
+              "real": 0.0,
+              "imag": 0.0
+            },
+            {
+              "real": 0.0,
+              "imag": 0.0
+            }
+          ]
+        ],
+        "weights": [
+          {
+            "real": 1.0,
+            "imag": 0.0
+          }
+        ],
+        "effective_terms": 1
+      },
+      "completed_moments": [
+        {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        }
+      ],
+      "start": 2,
+      "initial_moments": [
+        {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.11876942848402748,
+          "imag": 0.0
+        },
+        {
+          "real": -0.09167760661737809,
+          "imag": 0.0
+        },
+        {
+          "real": -0.09067834274917105,
+          "imag": 0.0
+        }
+      ]
+    },
+    {
+      "success": true,
+      "iterations": 1,
+      "relative_rank_tail": 0.0,
+      "known_max_error": 0.0,
+      "history": [
+        {
+          "iteration": 0,
+          "relative_rank_tail": 0.27870459184222446
+        },
+        {
+          "iteration": 1,
+          "relative_rank_tail": 0.0
+        }
+      ],
+      "recovery": {
+        "success": true,
+        "reason": "verified",
+        "extended_singular_values": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "interior_singular_values": [
+          1.0
+        ],
+        "rank_tolerance": 1e-10,
+        "interior_rank_tolerance": 1e-10,
+        "extended_rank": 1,
+        "interior_rank": 1,
+        "basis": [
+          [
+            0,
+            0
+          ]
+        ],
+        "basis_condition": 1.0,
+        "commutator_relative": 0.0,
+        "joint_diagonalization_error": 0.0,
+        "node_imag_max": 0.0,
+        "weight_rank": 1,
+        "weight_singular_values": [
+          1.0
+        ],
+        "weight_rcond": 1e-12,
+        "moment_relative_error": 0.0,
+        "moment_absolute_error": 0.0,
+        "polynomial_relative_error": 0.0,
+        "completion_relative_error": 0.0,
+        "nodes": [
+          [
+            {
+              "real": 0.0,
+              "imag": 0.0
+            },
+            {
+              "real": 0.0,
+              "imag": 0.0
+            }
+          ]
+        ],
+        "weights": [
+          {
+            "real": 1.0,
+            "imag": 0.0
+          }
+        ],
+        "effective_terms": 1
+      },
+      "completed_moments": [
+        {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        }
+      ],
+      "start": 3,
+      "initial_moments": [
+        {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.12382377776961018,
+          "imag": 0.0
+        },
+        {
+          "real": 0.17939118306423024,
+          "imag": 0.0
+        },
+        {
+          "real": -0.06725522888656146,
+          "imag": 0.0
+        }
+      ]
+    },
+    {
+      "success": true,
+      "iterations": 1,
+      "relative_rank_tail": 0.0,
+      "known_max_error": 0.0,
+      "history": [
+        {
+          "iteration": 0,
+          "relative_rank_tail": 0.23119940355748808
+        },
+        {
+          "iteration": 1,
+          "relative_rank_tail": 0.0
+        }
+      ],
+      "recovery": {
+        "success": true,
+        "reason": "verified",
+        "extended_singular_values": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "interior_singular_values": [
+          1.0
+        ],
+        "rank_tolerance": 1e-10,
+        "interior_rank_tolerance": 1e-10,
+        "extended_rank": 1,
+        "interior_rank": 1,
+        "basis": [
+          [
+            0,
+            0
+          ]
+        ],
+        "basis_condition": 1.0,
+        "commutator_relative": 0.0,
+        "joint_diagonalization_error": 0.0,
+        "node_imag_max": 0.0,
+        "weight_rank": 1,
+        "weight_singular_values": [
+          1.0
+        ],
+        "weight_rcond": 1e-12,
+        "moment_relative_error": 0.0,
+        "moment_absolute_error": 0.0,
+        "polynomial_relative_error": 0.0,
+        "completion_relative_error": 0.0,
+        "nodes": [
+          [
+            {
+              "real": 0.0,
+              "imag": 0.0
+            },
+            {
+              "real": 0.0,
+              "imag": 0.0
+            }
+          ]
+        ],
+        "weights": [
+          {
+            "real": 1.0,
+            "imag": 0.0
+          }
+        ],
+        "effective_terms": 1
+      },
+      "completed_moments": [
+        {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        }
+      ],
+      "start": 4,
+      "initial_moments": [
+        {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.12197699891814633,
+          "imag": 0.0
+        },
+        {
+          "real": 0.07845302644631665,
+          "imag": 0.0
+        },
+        {
+          "real": -0.1711245610562115,
+          "imag": 0.0
+        }
+      ]
+    },
+    {
+      "success": true,
+      "iterations": 1,
+      "relative_rank_tail": 0.0,
+      "known_max_error": 0.0,
+      "history": [
+        {
+          "iteration": 0,
+          "relative_rank_tail": 0.21198419271606914
+        },
+        {
+          "iteration": 1,
+          "relative_rank_tail": 0.0
+        }
+      ],
+      "recovery": {
+        "success": true,
+        "reason": "verified",
+        "extended_singular_values": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "interior_singular_values": [
+          1.0
+        ],
+        "rank_tolerance": 1e-10,
+        "interior_rank_tolerance": 1e-10,
+        "extended_rank": 1,
+        "interior_rank": 1,
+        "basis": [
+          [
+            0,
+            0
+          ]
+        ],
+        "basis_condition": 1.0,
+        "commutator_relative": 0.0,
+        "joint_diagonalization_error": 0.0,
+        "node_imag_max": 0.0,
+        "weight_rank": 1,
+        "weight_singular_values": [
+          1.0
+        ],
+        "weight_rcond": 1e-12,
+        "moment_relative_error": 0.0,
+        "moment_absolute_error": 0.0,
+        "polynomial_relative_error": 0.0,
+        "completion_relative_error": 0.0,
+        "nodes": [
+          [
+            {
+              "real": 0.0,
+              "imag": 0.0
+            },
+            {
+              "real": 0.0,
+              "imag": 0.0
+            }
+          ]
+        ],
+        "weights": [
+          {
+            "real": 1.0,
+            "imag": 0.0
+          }
+        ],
+        "effective_terms": 1
+      },
+      "completed_moments": [
+        {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        }
+      ],
+      "start": 5,
+      "initial_moments": [
+        {
+          "real": 1.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": 0.0,
+          "imag": 0.0
+        },
+        {
+          "real": -0.18398872002471767,
+          "imag": 0.0
+        },
+        {
+          "real": -0.08121725625790646,
+          "imag": 0.0
+        },
+        {
+          "real": -0.0027089641404193805,
+          "imag": 0.0
+        }
+      ]
+    }
+  ],
+  "below_target_control": null
+}
